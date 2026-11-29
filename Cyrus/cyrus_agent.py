@@ -157,6 +157,7 @@ class CyrusAgent(Agent):
         self.frontier_root_hash: Optional[str] = None
         self.frontier_replay_target: Optional[str] = None
         self.frontier_replay_misses = 0
+        self.frontier_replay_miss_count = 0
         self.frontier_mode_enabled = os.getenv(
             "CYRUS_FRONTIER_MODE", "0"
         ).strip().lower() in {"1", "true", "yes", "on"}
@@ -1310,6 +1311,7 @@ class CyrusAgent(Agent):
                         return replay_action
                 if getattr(self, "search_order_enabled", False):
                     self.frontier_replay_misses += 1
+                    self.frontier_replay_miss_count += 1
                     if self.frontier_replay_misses >= 3:
                         abandoned_target = self.frontier_replay_target
                         self.frontier_replay_target = None

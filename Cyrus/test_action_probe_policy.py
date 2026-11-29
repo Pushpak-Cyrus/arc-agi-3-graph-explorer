@@ -10,12 +10,14 @@ from unittest.mock import Mock
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "vendor" / "ARC-AGI-3-Agents"))
 sys.path.insert(0, str(ROOT / "Cyrus"))
 
 from agents.agent import GameAction
 from cyrus_agent import CyrusAgent
 from graph_memory import GraphMemory
+from scripts.reachability_system1 import reset_trace_metrics, run_invariants
 
 
 def _agent_for_policy():
@@ -28,6 +30,7 @@ def _agent_for_policy():
     agent.empty_click_progress = False
     agent.click_class_changed = set()
     agent.click_class_noop_states = {}
+    agent.frontier_replay_miss_count = 0
     agent.graph = GraphMemory()
     return agent
 
@@ -54,6 +57,33 @@ def _state():
 
 
 class ActionProbePolicyTests(unittest.TestCase):
+    def test_run_invariants_detect_consecutive_resets(self):
+        metrics = reset_trace_metrics([
+            {"action_id": 1, "state": "NOT_FINISHED", "levels_completed": 0},
+            {"action_id": 0, "state": "NOT_FINISHED", "levels_completed": 0},
+            {"action_id": 0, "state": "NOT_FINISHED", "levels_completed": 0},
+        ])
+
+        invariants = run_invariants(metrics)
+
+        self.assertEqual(metrics["consecutive_reset_count"], 1)
+        self.assertEqual(metrics["zero_length_attempt_count"], 1)
+        self.assertFalse(invariants["no_reset_after_reset"])
+        self.assertFalse(invariants["zero_zero_length_attempts"])
+
+    def test_run_invariants_detect_full_game_reset_flag(self):
+        metrics = reset_trace_metrics([
+            {
+                "action_id": 1,
+                "state": "NOT_FINISHED",
+                "levels_completed": 0,
+                "full_reset": True,
+            },
+        ])
+
+        self.assertEqual(metrics["full_game_resets"], 1)
+        self.assertFalse(run_invariants(metrics)["zero_full_game_resets"])
+
     def test_system1_learned_ranking_has_an_independent_gate(self):
         agent = _agent_for_policy()
 
@@ -214,6 +244,83 @@ class ActionProbePolicyTests(unittest.TestCase):
         self.assertEqual(agent.zero_length_frontier_attempts, 0)
         self.assertEqual(agent.frontier_attempts, [])
 
+    def test_game_over_returns_reset_and_clears_episode_action_context(self):
+        agent = _agent_for_policy()
+        agent.budget = SimpleNamespace(record_step=Mock())
+        agent.last_state_hash = "previous-state"
+        agent.last_action_signature = (1, None, None)
+        agent.previous_state = {"hash": "previous-state"}
+        agent.frontier_reset_due = True
+        agent.actions_since_reset = 12
+        agent.actions_since_level_start = 8
+        agent.game_over_resets = 0
+        agent._just_reset_after_game_over = False
+        agent.last_selection_reason = ""
+        frame = SimpleNamespace(state=SimpleNamespace(name="GAME_OVER"))
+
+        action = agent.choose_action([], frame)
+
+        self.assertIs(action, GameAction.RESET)
+        agent.budget.record_step.assert_called_once_with()
+        self.assertIsNone(agent.last_state_hash)
+        self.assertIsNone(agent.last_action_signature)
+        self.assertIsNone(agent.previous_state)
+        self.assertFalse(agent.frontier_reset_due)
+        self.assertEqual(agent.actions_since_reset, 0)
+        self.assertEqual(agent.actions_since_level_start, 0)
+        self.assertEqual(agent.game_over_resets, 1)
+        self.assertTrue(agent._just_reset_after_game_over)
+        self.assertEqual(agent.last_selection_reason, "game_over_reset")
+
+    def test_successful_frontier_replay_resets_consecutive_miss_count(self):
+        agent = _agent_for_policy()
+        agent.search_order_enabled = True
+        agent.frontier_replay_target = "frontier"
+        agent.frontier_replay_misses = 2
+        agent._last_selection_was_replay = False
+        root = agent.graph.add_state("root")
+        route_action = (1, None, None)
+        root.add_action(route_action, 0)
+        agent.graph.record_transition("root", route_action, "frontier")
+        frame = SimpleNamespace(available_actions=[1], levels_completed=0)
+
+        action = agent._select_action("root", root, _state(), frame)
+
+        self.assertEqual(action, route_action)
+        self.assertEqual(agent.frontier_replay_misses, 0)
+        self.assertTrue(agent._last_selection_was_replay)
+
+    def test_excluded_frontier_can_be_traversed_to_reach_another_frontier(self):
+        graph = GraphMemory()
+        root = graph.add_state("root")
+        excluded = graph.add_state("excluded")
+        alternate = graph.add_state("alternate")
+        root_action = (1, None, None)
+        excluded_action = (2, None, None)
+        root.add_action(root_action, 0)
+        graph.record_transition("root", root_action, "excluded")
+        excluded.add_action(excluded_action, 0)
+        graph.record_transition("excluded", excluded_action, "alternate")
+        alternate.add_action((3, None, None), 0)
+        excluded.add_action((4, None, None), 0)
+
+        frontier = graph.get_shallowest_frontier(
+            "root", excluded_hashes={"excluded"}
+        )
+
+        self.assertEqual(frontier, ("alternate", ["root", "excluded", "alternate"]))
+
+    def test_excluding_the_only_frontier_returns_no_candidate(self):
+        graph = GraphMemory()
+        only_frontier = graph.add_state("only-frontier")
+        only_frontier.add_action((1, None, None), 0)
+
+        frontier = graph.get_shallowest_frontier(
+            "only-frontier", excluded_hashes={"only-frontier"}
+        )
+
+        self.assertIsNone(frontier)
+
     def test_search_exhaustion_does_not_suppress_required_game_over_reset(self):
         agent = _agent_for_policy()
         agent.frontier_search_exhausted = True
@@ -252,6 +359,7 @@ class ActionProbePolicyTests(unittest.TestCase):
         self.assertEqual(action, (1, None, None))
         self.assertEqual(agent.frontier_replay_target, "unreachable")
         self.assertEqual(agent.frontier_replay_misses, 1)
+        self.assertEqual(agent.frontier_replay_miss_count, 1)
         self.assertTrue(agent._replaying_to_frontier("root"))
 
     def test_unreachable_frontier_is_replaced_after_three_missed_replays(self):
@@ -265,12 +373,15 @@ class ActionProbePolicyTests(unittest.TestCase):
         agent.frontier_root_hash = "root"
         agent.frontier_replay_target = "unreachable"
         agent.frontier_replay_misses = 0
+        agent.frontier_replay_miss_count = 0
         agent.action_noop_states = {}
         agent.noop_deprioritize_after = 3
         agent.learned_ranking_enabled = False
         agent.learned_ranking_decisions = 0
         agent.learned_ranking_choice_changes = 0
         agent.last_action_signature = (1, None, None)
+        original_search = agent.graph.get_shallowest_frontier
+        agent.graph.get_shallowest_frontier = Mock(wraps=original_search)
 
         root = agent.graph.add_state("root")
         alternate = agent.graph.add_state("alternate")
@@ -287,6 +398,11 @@ class ActionProbePolicyTests(unittest.TestCase):
 
         self.assertEqual(agent.frontier_replay_target, "alternate")
         self.assertEqual(agent.frontier_replay_misses, 0)
+        self.assertEqual(agent.frontier_replay_miss_count, 3)
+        self.assertEqual(
+            agent.graph.get_shallowest_frontier.call_args.kwargs["excluded_hashes"],
+            {"unreachable"},
+        )
 
     def test_unreachable_frontier_uses_previous_clear_behavior_when_flag_off(self):
         agent = _agent_for_policy()

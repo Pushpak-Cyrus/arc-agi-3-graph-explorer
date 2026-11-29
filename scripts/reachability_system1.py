@@ -103,16 +103,21 @@ def reset_trace_metrics(trace):
     previous_state = None
     previous_level = 0
     actions_since_level_start = 0
+    consecutive_reset_count = 0
     for row in trace:
         action_id = int(row.get("action_id", -1))
         levels_completed = int(row.get("levels_completed") or 0)
+        if (bool(row.get("full_reset"))
+                or (action_id == 0 and previous_level > 0
+                    and levels_completed == 0)):
+            full_game_resets += 1
         if action_id == 0:
+            if previous_action == 0:
+                consecutive_reset_count += 1
             if (previous_action is not None
                     and previous_state != "GAME_OVER"
                     and (previous_action == 0 or actions_since_level_start == 0)):
                 zero_length_attempts += 1
-            if previous_level > 0 and levels_completed == 0:
-                full_game_resets += 1
             actions_since_level_start = 0
         elif levels_completed > previous_level:
             actions_since_level_start = 0
@@ -126,6 +131,15 @@ def reset_trace_metrics(trace):
         "frontier_resets": int(frontier_resets),
         "zero_length_attempt_count": int(zero_length_attempts),
         "full_game_resets": int(full_game_resets),
+        "consecutive_reset_count": int(consecutive_reset_count),
+    }
+
+
+def run_invariants(metrics):
+    return {
+        "zero_zero_length_attempts": metrics["zero_length_attempt_count"] == 0,
+        "zero_full_game_resets": metrics["full_game_resets"] == 0,
+        "no_reset_after_reset": metrics["consecutive_reset_count"] == 0,
     }
 
 
@@ -239,6 +253,7 @@ def run_one(arcade, infos, agent_class, game_id, budget):
     score = float(official_environment.score)
     reset_count = sum(1 for row in trace if row.get("action_id") == 0)
     reset_metrics = reset_trace_metrics(trace)
+    invariants = run_invariants(reset_metrics)
     peak_levels_completed = max(
         (int(row.get("levels_completed") or 0) for row in trace), default=0
     )
@@ -288,6 +303,15 @@ def run_one(arcade, infos, agent_class, game_id, budget):
         "actions_including_resets": int(agent.action_counter),
         "resets": reset_count,
         **reset_metrics,
+        "replay_misses": int(
+            getattr(agent, "frontier_replay_miss_count", 0)
+        ),
+        "invariants_checked": True,
+        "invariants": invariants,
+        "invariants_passed": all(invariants.values()),
+        "invariant_violations": [
+            name for name, passed in invariants.items() if not passed
+        ],
         "average_replay_length_per_attempt": (
             sum(replay_lengths_by_reset) / len(replay_lengths_by_reset)
             if replay_lengths_by_reset else 0.0
@@ -387,6 +411,16 @@ def main():
                     "scorecard_score": None,
                     "actions_including_resets": None,
                     "resets": None,
+                    "replay_misses": None,
+                    "zero_length_attempt_count": None,
+                    "full_game_resets": None,
+                    "consecutive_reset_count": None,
+                    "invariants_checked": False,
+                    "invariants": {},
+                    "invariants_passed": False,
+                    "invariant_violations": [
+                        "run_failed_before_invariant_metrics"
+                    ],
                     "final_state": None,
                     "end_reason": "exception",
                     "exception": f"{type(exc).__name__}: {exc}",
@@ -420,6 +454,22 @@ def main():
         "headline_metric": "environment-confirmed levels_completed and scorecard_score",
         "resets_count_toward_scorecard_actions": True,
         "system2_learning_observers_disabled": True,
+        "invariant_summary": {
+            "checked_runs": sum(
+                bool(row.get("invariants_checked")) for row in results
+            ),
+            "passed": all(
+                bool(row.get("invariants_passed")) for row in results
+            ),
+            "failures": [
+                {
+                    "game_id": row["game_id"],
+                    "violations": row.get("invariant_violations", []),
+                }
+                for row in results
+                if not row.get("invariants_passed")
+            ],
+        },
         "results": results,
     }
     (RUN_DIR / "summary.json").write_text(
@@ -451,6 +501,11 @@ def main():
         encoding="utf-8",
     )
     print(f"REPORT_DIR={RUN_DIR}", flush=True)
+    if not summary["invariant_summary"]["passed"]:
+        raise RuntimeError(
+            "Run invariants failed: "
+            f"{summary['invariant_summary']['failures']}"
+        )
 
 
 if __name__ == "__main__":
