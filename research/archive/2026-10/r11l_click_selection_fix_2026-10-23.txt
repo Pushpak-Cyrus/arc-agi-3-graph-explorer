@@ -1,0 +1,206 @@
+INFO:arc_agi.scorecard:Initialized ScorecardManager with idle_for=0:15:00 and max_open_for=3 days, 0:00:00
+2026-10-23 00:15:17 | INFO | Got anonymous API key: REDACTED
+2026-10-23 00:15:17 | INFO | You can register for an API key at https://three.arcprize.org
+Got anonymous API key: REDACTED
+You can register for an API key at https://three.arcprize.org
+2026-10-23 00:15:20 | INFO | Successfully fetched 25 environment(s) from API
+Successfully fetched 25 environment(s) from API
+Created new scorecard: 8a46f9bc-26f6-4f7b-a45a-5e7c9b3e8dff
+=== [1/1] r11l ===
+2026-10-23 00:15:20 | INFO | Created new scorecard: 8a46f9bc-26f6-4f7b-a45a-5e7c9b3e8dff
+2026-10-23 00:15:21 | INFO | Successfully fetched metadata for game r11l
+Successfully fetched metadata for game r11l
+2026-10-23 00:15:22 | INFO | Successfully loaded game class R11l from environment_files\r11l\495a7899\r11l.py
+Successfully loaded game class R11l from environment_files\r11l\495a7899\r11l.py
+r11l - ACTION6: count 0, levels completed 0, avg fps 0.0)
+r11l - ACTION6: count 1, levels completed 0, avg fps 0.98)
+r11l - ACTION6: count 2, levels completed 0, avg fps 1.89)
+r11l - ACTION6: count 3, levels completed 1, avg fps 2.75)
+r11l - ACTION6: count 4, levels completed 1, avg fps 2.84)
+r11l - ACTION6: count 5, levels completed 1, avg fps 3.42)
+r11l - ACTION6: count 6, levels completed 1, avg fps 3.92)
+r11l - ACTION6: count 7, levels completed 1, avg fps 4.38)
+r11l - ACTION6: count 8, levels completed 1, avg fps 4.82)
+r11l - ACTION6: count 9, levels completed 1, avg fps 5.23)
+r11l - ACTION6: count 10, levels completed 1, avg fps 5.56)
+r11l - ACTION6: count 11, levels completed 1, avg fps 5.85)
+r11l - ACTION6: count 12, levels completed 1, avg fps 6.12)
+r11l - ACTION6: count 13, levels completed 1, avg fps 6.4)
+r11l - ACTION6: count 14, levels completed 1, avg fps 6.6)
+r11l - ACTION6: count 15, levels completed 1, avg fps 6.85)
+r11l - ACTION6: count 16, levels completed 1, avg fps 7.05)
+r11l - ACTION6: count 17, levels completed 1, avg fps 7.26)
+r11l - ACTION6: count 18, levels completed 1, avg fps 7.23)
+r11l - ACTION6: count 19, levels completed 1, avg fps 7.36)
+r11l - ACTION6: count 20, levels completed 1, avg fps 7.49)
+r11l - ACTION6: count 21, levels completed 1, avg fps 7.61)
+r11l - ACTION6: count 22, levels completed 1, avg fps 7.77)
+r11l - ACTION6: count 23, levels completed 1, avg fps 7.96)
+r11l - ACTION6: count 24, levels completed 1, avg fps 8.08)
+r11l - ACTION6: count 25, levels completed 1, avg fps 7.91)
+r11l - ACTION6: count 26, levels completed 1, avg fps 8.0)
+r11l - ACTION6: count 27, levels completed 1, avg fps 8.11)
+r11l - ACTION6: count 28, levels completed 1, avg fps 8.28)
+r11l - ACTION6: count 29, levels completed 1, avg fps 8.45)
+r11l - ACTION6: count 30, levels completed 1, avg fps 8.43)
+r11l - ACTION6: count 31, levels completed 1, avg fps 8.56)
+r11l - ACTION6: count 32, levels completed 1, avg fps 8.67)
+r11l - ACTION6: count 33, levels completed 1, avg fps 8.82)
+r11l - ACTION6: count 34, levels completed 1, avg fps 8.95)
+r11l - ACTION6: count 35, levels completed 2, avg fps 9.07)
+r11l - ACTION6: count 36, levels completed 2, avg fps 8.78)
+r11l - ACTION6: count 37, levels completed 2, avg fps 8.71)
+r11l - ACTION6: count 38, levels completed 2, avg fps 8.64)
+r11l - ACTION6: count 39, levels completed 2, avg fps 8.59)
+r11l - ACTION6: count 40, levels completed 2, avg fps 8.58)
+r11l - ACTION6: count 41, levels completed 2, avg fps 8.52)
+r11l - ACTION6: count 42, levels completed 2, avg fps 8.47)
+r11l - ACTION6: count 43, levels completed 2, avg fps 8.45)
+r11l - ACTION6: count 44, levels completed 2, avg fps 8.45)
+r11l - ACTION6: count 45, levels completed 2, avg fps 8.41)
+r11l - ACTION6: count 46, levels completed 2, avg fps 8.38)
+r11l - ACTION6: count 47, levels completed 2, avg fps 8.32)
+r11l - ACTION6: count 48, levels completed 2, avg fps 8.3)
+r11l - ACTION6: count 49, levels completed 2, avg fps 8.25)
+r11l - ACTION6: count 50, levels completed 2, avg fps 8.08)
+r11l - ACTION6: count 51, levels completed 2, avg fps 7.99)
+r11l - ACTION6: count 52, levels completed 2, avg fps 7.93)
+r11l - ACTION6: count 53, levels completed 2, avg fps 7.9)
+r11l - ACTION6: count 54, levels completed 2, avg fps 7.87)
+r11l - ACTION6: count 55, levels completed 2, avg fps 7.82)
+r11l - ACTION6: count 56, levels completed 2, avg fps 7.78)
+r11l - ACTION6: count 57, levels completed 2, avg fps 7.76)
+r11l - ACTION6: count 58, levels completed 2, avg fps 7.74)
+r11l - ACTION6: count 59, levels completed 2, avg fps 7.64)
+r11l - ACTION6: count 60, levels completed 2, avg fps 7.63)
+r11l - ACTION6: count 61, levels completed 2, avg fps 7.62)
+Finishing: agent took 62 actions, took 8.14 seconds (7.62 average fps)
+[CYRUS][relational-plan] level=0 actions=[(6, 7, 36), (6, 27, 15), (6, 27, 59), (6, 51, 27)]
+[CYRUS] Visual relational planner action: (6, 7, 36)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 27, 15)
+[CYRUS][relational-feedback] index=1 action=(6, 27, 15) moved=True
+[CYRUS] Visual relational planner action: (6, 27, 59)
+[CYRUS] Visual relational planner action: (6, 51, 27)
+[CYRUS] Progress signal: level advanced
+[CYRUS][relational-route] no_piece_step carrier=(39.0, 41.0) path_len=14 group_size=3
+[CYRUS][relational-route] no_piece_step carrier=(23.0, 51.0) path_len=12 group_size=2
+[CYRUS][relational-plan] level=1 actions=[(6, 49, 9), (6, 50, 27), (6, 17, 6), (6, 35, 9), (6, 35, 9), (6, 53, 9), (6, 53, 9), (6, 59, 12), (6, 8, 21), (6, 14, 27), (6, 50, 27), (6, 50, 48), (6, 59, 12), (6, 59, 24), (6, 50, 48), (6, 50, 57), (6, 14, 27), (6, 14, 36), (6, 45, 35), (6, 44, 24), (6, 44, 24), (6, 44, 10), (6, 44, 10), (6, 46, 2), (6, 54, 48), (6, 56, 44)]
+[CYRUS] Visual relational planner action: (6, 49, 9)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 50, 27)
+[CYRUS][relational-feedback] index=1 action=(6, 50, 27) moved=True
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 17, 6)
+[CYRUS] Visual relational planner action: (6, 35, 9)
+[CYRUS][relational-feedback] index=3 action=(6, 35, 9) moved=True
+[CYRUS] Visual relational planner action: (6, 35, 9)
+[CYRUS] Visual relational planner action: (6, 53, 9)
+[CYRUS][relational-feedback] index=5 action=(6, 53, 9) moved=True
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 53, 9)
+[CYRUS] Visual relational planner action: (6, 59, 12)
+[CYRUS][relational-feedback] index=7 action=(6, 59, 12) moved=True
+[CYRUS] Visual relational planner action: (6, 8, 21)
+[CYRUS] Visual relational planner action: (6, 14, 27)
+[CYRUS][relational-feedback] index=9 action=(6, 14, 27) moved=True
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 50, 27)
+[CYRUS] Visual relational planner action: (6, 50, 48)
+[CYRUS][relational-feedback] index=11 action=(6, 50, 48) moved=True
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 59, 12)
+[CYRUS] Visual relational planner action: (6, 59, 24)
+[CYRUS][relational-feedback] index=13 action=(6, 59, 24) moved=True
+[CYRUS] Visual relational planner action: (6, 50, 48)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 50, 57)
+[CYRUS][relational-feedback] index=15 action=(6, 50, 57) moved=True
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 14, 27)
+[CYRUS] Visual relational planner action: (6, 14, 36)
+[CYRUS][relational-feedback] index=17 action=(6, 14, 36) moved=True
+[CYRUS] Visual relational planner action: (6, 45, 35)
+[CYRUS] Visual relational planner action: (6, 44, 24)
+[CYRUS][relational-feedback] index=19 action=(6, 44, 24) moved=True
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 44, 24)
+[CYRUS] Visual relational planner action: (6, 44, 10)
+[CYRUS][relational-feedback] index=21 action=(6, 44, 10) moved=True
+[CYRUS] Visual relational planner action: (6, 44, 10)
+[CYRUS] Visual relational planner action: (6, 46, 2)
+[CYRUS][relational-feedback] index=23 action=(6, 46, 2) moved=True
+[CYRUS] Visual relational planner action: (6, 54, 48)
+[CYRUS] Visual relational planner action: (6, 56, 44)
+[CYRUS][relational-feedback] index=25 action=(6, 56, 44) moved=True
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS][relational-route] no_piece_step carrier=(21.0, 53.0) path_len=8 group_size=2
+[CYRUS][relational-plan] level=1 actions=[(6, 56, 44), (6, 60, 40), (6, 59, 24), (6, 49, 46), (6, 14, 36), (6, 31, 46), (6, 50, 57), (6, 40, 61)]
+[CYRUS] Visual relational planner action: (6, 56, 44)
+[CYRUS] Visual relational planner action: (6, 60, 40)
+[CYRUS][relational-feedback] index=1 action=(6, 60, 40) moved=True
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 59, 24)
+[CYRUS] Visual relational planner action: (6, 49, 46)
+[CYRUS][relational-feedback] index=3 action=(6, 49, 46) moved=True
+[CYRUS] Visual relational planner action: (6, 14, 36)
+[CYRUS] Visual relational planner action: (6, 31, 46)
+[CYRUS] Progress signal: level advanced
+[CYRUS][relational-plan] level=2 actions=[]
+[CYRUS] Exploring experiment: (6, 39, 2)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 3, 6)
+[CYRUS] Exploring experiment: (6, 51, 29)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 44, 37)
+[CYRUS] Exploring experiment: (6, 35, 20)
+[CYRUS] Exploring experiment: (6, 34, 9)
+[CYRUS] Exploring experiment: (6, 0, 34)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 24, 22)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 18, 25)
+[CYRUS] Exploring experiment: (6, 12, 28)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 6, 31)
+[CYRUS] Exploring experiment: (6, 20, 44)
+[CYRUS] Exploring experiment: (6, 5, 16)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 11, 18)
+[CYRUS] Exploring experiment: (6, 34, 32)
+[CYRUS] Exploring experiment: (6, 52, 40)
+[CYRUS] Exploring experiment: (6, 0, 40)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 18, 37)
+[CYRUS] Exploring experiment: (6, 27, 35)
+[CYRUS] Exploring experiment: (6, 9, 58)
+[CYRUS] Exploring experiment: (6, 24, 8)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 27, 14)
+[CYRUS] Exploring experiment: (6, 33, 26)
+[CYRUS] Exploring experiment: (6, 40, 8)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 35, 45)
+[CYRUS] Exploring experiment: (6, 24, 56)
+[CYRUS] Observation signal: new blob(s) appeared
+
+--- CYRUS diagnostic ---
+Total steps taken:     62
+Unique states seen:    63
+Total actions tracked: 4582
+Tested actions:        44
+High-value actions:    0
+Untested actions:      4538
+Experiment records:    62 completed, 2 confirmed progress, 23 visual observations
+Evidence diagnostics:  0 negative, 0 resets, 0 dropped from memory
+States-per-step ratio: 1.02
+WARNING: almost every step produced a brand-new state.
+This may indicate that the state hash still contains a changing element.
+------------------------
+
+  -> state=GameState.GAME_OVER, levels_completed=2, actions=62
+
+========= SUMMARY =========
+  r11l     levels=  2  actions=   62  state=GameState.GAME_OVER
+
+Aggregate scorecard score: 14.285714285714285

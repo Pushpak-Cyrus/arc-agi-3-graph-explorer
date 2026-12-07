@@ -1,0 +1,101 @@
+INFO:arc_agi.scorecard:Initialized ScorecardManager with idle_for=0:15:00 and max_open_for=3 days, 0:00:00
+2026-10-23 00:08:11 | INFO | Got anonymous API key: REDACTED
+2026-10-23 00:08:11 | INFO | You can register for an API key at https://three.arcprize.org
+Got anonymous API key: REDACTED
+You can register for an API key at https://three.arcprize.org
+2026-10-23 00:08:12 | INFO | Successfully fetched 25 environment(s) from API
+Successfully fetched 25 environment(s) from API
+=== [1/1] r11l ===
+2026-10-23 00:08:13 | INFO | Created new scorecard: 58f70f83-a8f3-4a68-b8a7-2e509fa19e5b
+Created new scorecard: 58f70f83-a8f3-4a68-b8a7-2e509fa19e5b
+2026-10-23 00:08:14 | INFO | Successfully fetched metadata for game r11l
+Successfully fetched metadata for game r11l
+2026-10-23 00:08:14 | INFO | Successfully loaded game class R11l from environment_files\r11l\495a7899\r11l.py
+Successfully loaded game class R11l from environment_files\r11l\495a7899\r11l.py
+r11l - ACTION6: count 0, levels completed 0, avg fps 0.0)
+r11l - ACTION6: count 1, levels completed 0, avg fps 0.9)
+r11l - ACTION6: count 2, levels completed 0, avg fps 1.74)
+r11l - ACTION6: count 3, levels completed 1, avg fps 2.52)
+r11l - ACTION6: count 4, levels completed 1, avg fps 2.72)
+r11l - ACTION6: count 5, levels completed 1, avg fps 3.21)
+r11l - ACTION6: count 6, levels completed 1, avg fps 3.31)
+r11l - ACTION6: count 7, levels completed 1, avg fps 3.57)
+r11l - ACTION6: count 8, levels completed 1, avg fps 3.7)
+r11l - ACTION6: count 9, levels completed 1, avg fps 3.64)
+r11l - ACTION6: count 10, levels completed 1, avg fps 3.83)
+r11l - ACTION6: count 11, levels completed 1, avg fps 3.82)
+r11l - ACTION6: count 12, levels completed 1, avg fps 3.91)
+r11l - ACTION6: count 13, levels completed 1, avg fps 4.1)
+r11l - ACTION6: count 14, levels completed 1, avg fps 4.27)
+r11l - ACTION6: count 15, levels completed 1, avg fps 4.4)
+r11l - ACTION6: count 16, levels completed 1, avg fps 4.52)
+r11l - ACTION6: count 17, levels completed 1, avg fps 4.57)
+r11l - ACTION6: count 18, levels completed 1, avg fps 4.57)
+r11l - ACTION6: count 19, levels completed 1, avg fps 4.61)
+r11l - ACTION6: count 20, levels completed 1, avg fps 4.63)
+r11l - ACTION6: count 21, levels completed 1, avg fps 4.63)
+r11l - ACTION6: count 22, levels completed 1, avg fps 4.59)
+r11l - ACTION6: count 23, levels completed 1, avg fps 4.57)
+r11l - ACTION6: count 24, levels completed 1, avg fps 4.55)
+r11l - ACTION6: count 25, levels completed 1, avg fps 4.49)
+Finishing: agent took 26 actions, took 5.75 seconds (4.52 average fps)
+[CYRUS][relational-plan] level=0 actions=[(6, 7, 36), (6, 27, 15), (6, 27, 59), (6, 51, 27)]
+[CYRUS] Visual relational planner action: (6, 7, 36)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 27, 15)
+[CYRUS][relational-feedback] index=1 action=(6, 27, 15) moved=True
+[CYRUS] Visual relational planner action: (6, 27, 59)
+[CYRUS] Visual relational planner action: (6, 51, 27)
+[CYRUS] Progress signal: level advanced
+[CYRUS][relational-plan] level=1 actions=[]
+[CYRUS] Exploring experiment: (6, 9, 56)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 3, 3)
+[CYRUS] Exploring experiment: (6, 33, 28)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 19, 20)
+[CYRUS] Exploring experiment: (6, 45, 10)
+[CYRUS] Exploring experiment: (6, 0, 34)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 13, 21)
+[CYRUS] Exploring experiment: (6, 24, 8)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 34, 11)
+[CYRUS] Exploring experiment: (6, 56, 8)
+[CYRUS] Exploring experiment: (6, 27, 15)
+[CYRUS] Exploring experiment: (6, 40, 24)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 34, 20)
+[CYRUS] Exploring experiment: (6, 25, 26)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 56, 24)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 46, 21)
+[CYRUS] Exploring experiment: (6, 0, 40)
+[CYRUS] Exploring experiment: (6, 8, 40)
+[CYRUS] Exploring experiment: (6, 40, 40)
+[CYRUS] Exploring experiment: (6, 15, 0)
+[CYRUS] Exploring experiment: (6, 56, 40)
+[CYRUS] Exploring experiment: (6, 24, 56)
+[CYRUS] Observation signal: new blob(s) appeared
+
+--- CYRUS diagnostic ---
+Total steps taken:     26
+Unique states seen:    27
+Total actions tracked: 1770
+Tested actions:        24
+High-value actions:    0
+Untested actions:      1746
+Experiment records:    26 completed, 1 confirmed progress, 10 visual observations
+Evidence diagnostics:  0 negative, 0 resets, 0 dropped from memory
+States-per-step ratio: 1.04
+WARNING: almost every step produced a brand-new state.
+This may indicate that the state hash still contains a changing element.
+------------------------
+
+  -> state=GameState.GAME_OVER, levels_completed=1, actions=26
+
+========= SUMMARY =========
+  r11l     levels=  1  actions=   26  state=GameState.GAME_OVER
+
+Aggregate scorecard score: 4.761904761904762

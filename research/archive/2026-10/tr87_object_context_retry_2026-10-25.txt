@@ -1,0 +1,320 @@
+INFO:arc_agi.scorecard:Initialized ScorecardManager with idle_for=0:15:00 and max_open_for=3 days, 0:00:00
+2026-10-25 17:50:05 | INFO | Got anonymous API key: REDACTED
+2026-10-25 17:50:05 | INFO | You can register for an API key at https://three.arcprize.org
+Got anonymous API key: REDACTED
+You can register for an API key at https://three.arcprize.org
+Successfully fetched 25 environment(s) from API
+2026-10-25 17:50:07 | INFO | Successfully fetched 25 environment(s) from API
+=== [1/1] tr87 ===
+Created new scorecard: c4a3f99e-f760-4fd7-ac9b-23c01400beb0
+2026-10-25 17:50:07 | INFO | Created new scorecard: c4a3f99e-f760-4fd7-ac9b-23c01400beb0
+Successfully fetched metadata for game tr87
+2026-10-25 17:50:09 | INFO | Successfully fetched metadata for game tr87
+2026-10-25 17:50:09 | INFO | Successfully loaded game class Tr87 from environment_files\tr87\cd924810\tr87.py
+Successfully loaded game class Tr87 from environment_files\tr87\cd924810\tr87.py
+tr87 - ACTION1: count 0, levels completed 0, avg fps 0.0)
+tr87 - ACTION2: count 1, levels completed 0, avg fps 1.67)
+tr87 - ACTION3: count 2, levels completed 0, avg fps 2.35)
+tr87 - ACTION4: count 3, levels completed 0, avg fps 2.88)
+tr87 - ACTION2: count 4, levels completed 0, avg fps 3.25)
+tr87 - ACTION1: count 5, levels completed 0, avg fps 3.62)
+tr87 - ACTION4: count 6, levels completed 0, avg fps 3.85)
+tr87 - ACTION3: count 7, levels completed 0, avg fps 4.05)
+tr87 - ACTION2: count 8, levels completed 0, avg fps 4.21)
+tr87 - ACTION1: count 9, levels completed 0, avg fps 4.31)
+tr87 - ACTION3: count 10, levels completed 0, avg fps 4.42)
+tr87 - ACTION4: count 11, levels completed 0, avg fps 4.51)
+tr87 - ACTION2: count 12, levels completed 0, avg fps 4.55)
+tr87 - ACTION1: count 13, levels completed 0, avg fps 4.64)
+tr87 - ACTION4: count 14, levels completed 0, avg fps 4.73)
+tr87 - ACTION3: count 15, levels completed 0, avg fps 4.75)
+tr87 - ACTION2: count 16, levels completed 0, avg fps 4.8)
+tr87 - ACTION1: count 17, levels completed 0, avg fps 4.84)
+tr87 - ACTION3: count 18, levels completed 0, avg fps 4.85)
+tr87 - ACTION4: count 19, levels completed 0, avg fps 4.9)
+tr87 - ACTION2: count 20, levels completed 0, avg fps 4.93)
+tr87 - ACTION1: count 21, levels completed 0, avg fps 4.98)
+tr87 - ACTION4: count 22, levels completed 0, avg fps 5.03)
+tr87 - ACTION3: count 23, levels completed 0, avg fps 5.05)
+tr87 - ACTION2: count 24, levels completed 0, avg fps 5.1)
+tr87 - ACTION1: count 25, levels completed 0, avg fps 5.09)
+tr87 - ACTION3: count 26, levels completed 0, avg fps 5.11)
+tr87 - ACTION4: count 27, levels completed 0, avg fps 5.12)
+tr87 - ACTION2: count 28, levels completed 0, avg fps 5.14)
+tr87 - ACTION1: count 29, levels completed 0, avg fps 5.14)
+tr87 - ACTION1: count 30, levels completed 0, avg fps 5.05)
+tr87 - ACTION4: count 31, levels completed 0, avg fps 5.07)
+tr87 - ACTION4: count 32, levels completed 0, avg fps 5.04)
+tr87 - ACTION3: count 33, levels completed 0, avg fps 5.01)
+tr87 - ACTION3: count 34, levels completed 0, avg fps 5.01)
+tr87 - ACTION2: count 35, levels completed 0, avg fps 4.99)
+tr87 - ACTION4: count 36, levels completed 0, avg fps 4.97)
+tr87 - ACTION1: count 37, levels completed 0, avg fps 4.94)
+tr87 - ACTION2: count 38, levels completed 0, avg fps 4.93)
+tr87 - ACTION2: count 39, levels completed 0, avg fps 4.94)
+tr87 - ACTION3: count 40, levels completed 0, avg fps 4.94)
+tr87 - ACTION2: count 41, levels completed 0, avg fps 4.93)
+tr87 - ACTION1: count 42, levels completed 0, avg fps 4.94)
+tr87 - ACTION3: count 43, levels completed 0, avg fps 4.93)
+tr87 - ACTION4: count 44, levels completed 0, avg fps 4.92)
+tr87 - ACTION2: count 45, levels completed 0, avg fps 4.92)
+tr87 - ACTION1: count 46, levels completed 0, avg fps 4.91)
+tr87 - ACTION4: count 47, levels completed 0, avg fps 4.89)
+tr87 - ACTION3: count 48, levels completed 0, avg fps 4.88)
+tr87 - ACTION2: count 49, levels completed 0, avg fps 4.88)
+tr87 - ACTION1: count 50, levels completed 0, avg fps 4.88)
+tr87 - ACTION3: count 51, levels completed 0, avg fps 4.89)
+tr87 - ACTION4: count 52, levels completed 0, avg fps 4.88)
+tr87 - ACTION2: count 53, levels completed 0, avg fps 4.88)
+tr87 - ACTION1: count 54, levels completed 0, avg fps 4.89)
+tr87 - ACTION4: count 55, levels completed 0, avg fps 4.88)
+tr87 - ACTION3: count 56, levels completed 0, avg fps 4.87)
+tr87 - ACTION2: count 57, levels completed 0, avg fps 4.89)
+tr87 - ACTION1: count 58, levels completed 0, avg fps 4.88)
+tr87 - ACTION3: count 59, levels completed 0, avg fps 4.87)
+tr87 - ACTION1: count 60, levels completed 0, avg fps 4.88)
+tr87 - ACTION4: count 61, levels completed 0, avg fps 4.88)
+tr87 - ACTION4: count 62, levels completed 0, avg fps 4.88)
+tr87 - ACTION4: count 63, levels completed 0, avg fps 4.85)
+tr87 - ACTION4: count 64, levels completed 0, avg fps 4.85)
+tr87 - ACTION3: count 65, levels completed 0, avg fps 4.85)
+tr87 - ACTION2: count 66, levels completed 0, avg fps 4.85)
+tr87 - ACTION2: count 67, levels completed 0, avg fps 4.84)
+tr87 - ACTION4: count 68, levels completed 0, avg fps 4.84)
+tr87 - ACTION1: count 69, levels completed 0, avg fps 4.84)
+tr87 - ACTION1: count 70, levels completed 0, avg fps 4.84)
+tr87 - ACTION3: count 71, levels completed 0, avg fps 4.84)
+tr87 - ACTION2: count 72, levels completed 0, avg fps 4.84)
+tr87 - ACTION3: count 73, levels completed 0, avg fps 4.85)
+tr87 - ACTION2: count 74, levels completed 0, avg fps 4.85)
+tr87 - ACTION1: count 75, levels completed 0, avg fps 4.85)
+tr87 - ACTION3: count 76, levels completed 0, avg fps 4.84)
+tr87 - ACTION2: count 77, levels completed 0, avg fps 4.84)
+tr87 - ACTION2: count 78, levels completed 0, avg fps 4.84)
+tr87 - ACTION1: count 79, levels completed 0, avg fps 4.84)
+tr87 - ACTION4: count 80, levels completed 0, avg fps 4.85)
+tr87 - ACTION3: count 81, levels completed 0, avg fps 4.84)
+tr87 - ACTION2: count 82, levels completed 0, avg fps 4.83)
+tr87 - ACTION1: count 83, levels completed 0, avg fps 4.83)
+tr87 - ACTION3: count 84, levels completed 0, avg fps 4.84)
+tr87 - ACTION4: count 85, levels completed 0, avg fps 4.83)
+tr87 - ACTION2: count 86, levels completed 0, avg fps 4.83)
+tr87 - ACTION1: count 87, levels completed 0, avg fps 4.84)
+tr87 - ACTION4: count 88, levels completed 0, avg fps 4.83)
+tr87 - ACTION3: count 89, levels completed 0, avg fps 4.83)
+tr87 - ACTION2: count 90, levels completed 0, avg fps 4.83)
+tr87 - ACTION4: count 91, levels completed 0, avg fps 4.84)
+tr87 - ACTION4: count 92, levels completed 0, avg fps 4.84)
+tr87 - ACTION2: count 93, levels completed 0, avg fps 4.84)
+tr87 - ACTION3: count 94, levels completed 0, avg fps 4.84)
+tr87 - ACTION2: count 95, levels completed 0, avg fps 4.84)
+tr87 - ACTION1: count 96, levels completed 0, avg fps 4.84)
+tr87 - ACTION1: count 97, levels completed 0, avg fps 4.84)
+tr87 - ACTION4: count 98, levels completed 0, avg fps 4.84)
+tr87 - ACTION2: count 99, levels completed 0, avg fps 4.84)
+tr87 - ACTION3: count 100, levels completed 0, avg fps 4.83)
+tr87 - ACTION4: count 101, levels completed 0, avg fps 4.83)
+tr87 - ACTION1: count 102, levels completed 0, avg fps 4.83)
+tr87 - ACTION1: count 103, levels completed 0, avg fps 4.83)
+tr87 - ACTION3: count 104, levels completed 0, avg fps 4.83)
+tr87 - ACTION4: count 105, levels completed 0, avg fps 4.83)
+tr87 - ACTION3: count 106, levels completed 0, avg fps 4.83)
+tr87 - ACTION2: count 107, levels completed 0, avg fps 4.82)
+tr87 - ACTION1: count 108, levels completed 0, avg fps 4.81)
+tr87 - ACTION3: count 109, levels completed 0, avg fps 4.81)
+tr87 - ACTION2: count 110, levels completed 0, avg fps 4.81)
+tr87 - ACTION2: count 111, levels completed 0, avg fps 4.81)
+tr87 - ACTION1: count 112, levels completed 0, avg fps 4.81)
+tr87 - ACTION4: count 113, levels completed 0, avg fps 4.81)
+tr87 - ACTION3: count 114, levels completed 0, avg fps 4.81)
+tr87 - ACTION2: count 115, levels completed 0, avg fps 4.81)
+tr87 - ACTION1: count 116, levels completed 0, avg fps 4.81)
+tr87 - ACTION3: count 117, levels completed 0, avg fps 4.8)
+tr87 - ACTION4: count 118, levels completed 0, avg fps 4.8)
+tr87 - ACTION2: count 119, levels completed 0, avg fps 4.8)
+tr87 - ACTION1: count 120, levels completed 0, avg fps 4.79)
+tr87 - ACTION4: count 121, levels completed 0, avg fps 4.79)
+tr87 - ACTION2: count 122, levels completed 0, avg fps 4.78)
+tr87 - ACTION1: count 123, levels completed 0, avg fps 4.78)
+tr87 - ACTION4: count 124, levels completed 0, avg fps 4.78)
+tr87 - ACTION1: count 125, levels completed 0, avg fps 4.78)
+tr87 - ACTION4: count 126, levels completed 0, avg fps 4.78)
+tr87 - ACTION2: count 127, levels completed 0, avg fps 4.77)
+Finishing: agent took 128 actions, took 26.79 seconds (4.78 average fps)
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob value appeared
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] System 2 selected experiment: (1, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (3, None, None)
+[CYRUS] System 2 selected experiment: (3, None, None)
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (1, None, None)
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] System 2 selected experiment: (1, None, None)
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (3, None, None)
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (1, None, None)
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] System 2 selected experiment: (3, None, None)
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] System 2 selected experiment: (1, None, None)
+[CYRUS] System 2 selected experiment: (1, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] System 2 selected experiment: (1, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] System 2 selected experiment: (1, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (1, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] System 2 selected experiment: (4, None, None)
+[CYRUS] System 2 selected experiment: (2, None, None)
+
+--- CYRUS diagnostic ---
+Total steps taken:     128
+Unique states seen:    129
+Total actions tracked: 512
+Tested actions:        128
+High-value actions:    0
+Untested actions:      384
+Experiment records:    128 completed, 0 confirmed progress, 27 visual observations
+Evidence diagnostics:  0 negative, 0 resets, 0 dropped from memory
+Experiment JSONL:     research/system2/tr87_object_context_retry_experiments_2026-10-25.jsonl
+States-per-step ratio: 1.01
+WARNING: almost every step produced a brand-new state.
+This may indicate that the state hash still contains a changing element.
+------------------------
+
+  -> state=GameState.GAME_OVER, levels_completed=0, actions=128
+
+========= SUMMARY =========
+  tr87     levels=  0  actions=  128  state=GameState.GAME_OVER
+
+Aggregate scorecard score: 0.0

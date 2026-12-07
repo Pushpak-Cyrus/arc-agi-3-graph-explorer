@@ -1,249 +1,144 @@
-# ARC Prize 2026 — Local Dev Starter
+# ARC-AGI-3 Graph Explorer (CYRUS)
 
-**Go from zero to your first Kaggle submission in about 10 minutes, without
-ever opening the Kaggle notebook editor.**
+A research prototype for [ARC-AGI-3](https://arxiv.org/abs/2603.24621): an agent that learns to play unseen interactive grid games by building a graph of the states it has observed and searching it systematically, with no per-game or per-level strategies.
 
-This is a starter kit for the [ARC Prize 2026 — ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3)
-competition. You'll edit one Python file on your laptop, see it actually play
-the real game environments locally, and push it to Kaggle as a submission with
-a single command.
+**Status: finished research prototype, with negative results.** The agent solves the first level in 5 of 25 local games, usually inefficiently. It does not generalise, and this repository is mainly an honest record of what was built, what the diagnostics showed, and what went wrong.
 
-No Docker. No `submission.json` to hand-write. No copy-pasting between your
-editor and a notebook.
+> These results come from 25 cached game layouts, one seed each, run locally. They are not online competition results and give no evidence of generalisation to unseen layouts.
 
----
+## Contents
 
-## What you need before you start
+- [Results at a glance](#results-at-a-glance)
+- [What we learned](#what-we-learned)
+- [How it works](#how-it-works)
+- [Quick start](#quick-start)
+- [Reproducing the results](#reproducing-the-results)
+- [Repository layout](#repository-layout)
+- [Evaluation protocol and scoring](#evaluation-protocol-and-scoring)
+- [Limitations](#limitations)
+- [References](#references)
+- [License](#license)
 
-- **Python 3.12** (the competition's `arc-agi` package requires it)
-  - macOS: `brew install python@3.12`
-  - Ubuntu: `sudo apt install python3.12 python3.12-venv`
-  - Windows: install from [python.org](https://www.python.org/downloads/)
-- **git** (to clone the official agent framework)
-- **A Kaggle account** with the competition rules accepted
-  ([accept here](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/rules))
+## Results at a glance
 
-That's it. No GPU required for the starter agent.
+Final paired runs: seed 0, fresh memory for every game, 5,000 actions per game (RESET actions count). Both runs used the same source snapshot (HEAD `c5fe794`, working tree not clean; source hashes are recorded in `research/system2/BUILDS.md`).
 
----
+| Setting | Levels solved (of 25 games) | Mean scorecard |
+|---|---:|---:|
+| Frontier search (default) | 5 | 0.0556% |
+| Frontier search + iterative deepening (`--search-order`) | 5 | 0.0032% |
+
+Games where a level was confirmed (first-level action index in brackets; `-` means none):
+
+| Game | Default | With `--search-order` |
+|---|---|---|
+| lf52 | 1 level (96) | 1 level (159) |
+| r11l | 1 level (48) | 1 level (845) |
+| tn36 | 1 level (140) | - |
+| lp85 | 1 level (672) | 1 level (679) |
+| vc33 | 1 level (2,099) | 1 level (961) |
+| sp80 | - | 1 level (4,187) |
+
+The other 19 games completed no level in either setting. Full per-game tables, including scores, are in [`research/system2/BUILDS.md`](research/system2/BUILDS.md).
+
+The scorecard rewards efficiency: each level's score is `(baseline_actions / actions_taken)²`. Levels found by wandering at hundreds or thousands of actions score close to zero, which is why five solved games produce a mean under 0.06%.
+
+Three acceptance checks were set in advance (first level in at most 862 actions for cd82, 714 for sp80, 1,751 for tu93). **All three failed.**
+
+## What we learned
+
+1. **Short solutions exist, and the agent doesn't find them efficiently.** A breadth-first oracle (using game-state cloning, which a real agent can't do) found first-level solutions of 5 actions (cd82), 4 (sp80), 18 (tu93) and 13 (ls20). An earlier random-walk build needed 1,429 to 3,503 actions to stumble on solutions in three of these games.
+2. **A control-flow bug silently broke 8 of 25 games.** After a RESET, an exhausted search could issue another RESET before replaying to a frontier. In ft09, lp85, ls20, re86, sc25, sk48, tr87 and tu93, nearly every RESET was a duplicate, so those runs measured the bug, not the method. Fixing it raised the count of solved games from 3 to 5.
+3. **The engine treats a RESET at action count 0 as a full-game restart.** In the installed `arcengine`, RESET only restores the current level when at least one action has been taken since the level began. Sending RESET right after another RESET, or as the first action after a level advance, returns the game to level 0 with score 0. This explains a level count that dropped from 1 to 0 in vc33. The behaviour depends on the engine's `ONLY_RESET_LEVELS` setting, and the official evaluation's setting is unverified.
+4. **The search-order change did not help.** Iterative deepening and simple-actions-first solved sp80 (late) but lost tn36 and made r11l 17 times slower. Short attempts raise replay cost. With only five solved games, read this as "didn't help here", not as a general result.
+5. **Candidate generation was not the failure.** Every action in the oracle's winning paths was in the agent's candidate set at the right state. The failing link is selection order and frontier control.
+6. **An unexplained gap in tu93.** The agent visited about 1,700 unique states, while the oracle's search through depth 14 found only 349 on the same game. Either the agent wanders far deeper than the solution, or the frame hash changes between visits to the same position. This is unresolved.
+
+## How it works
+
+**System 1 (graph explorer).** The method follows the graph-exploration approach of [arXiv:2512.24156](https://arxiv.org/abs/2512.24156): frames are turned into state representations, each (state, action) pair is a graph edge, and the agent prefers untested actions and navigates to the shallowest observed frontier by replaying known action paths after a RESET. Coordinate (click) actions are stored as distinct experiments, grouped by object class (colour, size, normalised shape) so one representative is tried first.
+
+**Optional search order (`CYRUS_SEARCH_ORDER=1`).** Iterative deepening (attempt depth 6, 12, 24, then 50) and iterative widening (simple actions before clicks at each state). Off by default.
+
+**System 2 (optional, disabled in all reported results).** `Cyrus/system2/` contains hypothesis, interaction-model and goal-inference components. System 2 takeover, learned ranking and the relational planner were switched off for the results above.
+
+**Oracle (diagnostic only).** `tools/oracle_dev_search.py` runs a breadth-first search over state hashes using game-state cloning. It exists to measure how short the solutions are. The agent never imports or calls it, and it contributes nothing to the evaluation.
 
 ## Quick start
 
-```bash
-# 1.  Clone this repo and step in
-git clone https://github.com/arcprize/ARC-AGI-3-Kaggle-Starter.git
-cd ARC-AGI-3-Kaggle-Starter
+Requires Python 3.12 and the ARC-AGI-3 framework.
 
-# 2.  Drop your Kaggle API token (kaggle.com → Settings → Create New Token)
-#     into the project-local .kaggle/ folder (NOT your home directory)
-mkdir -p .kaggle && echo "KGAT_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" > .kaggle/access_token
-chmod 600 .kaggle/access_token
-
-# 3.  One-time setup: venv, dependencies, framework
+```
 make setup
-
-# 4.  Open agent/my_agent.py to see the random-action starter, then edit
-#     it to make a better submission. This is the only file you change.
-
-# 5.  Run it locally against every game in the competition (takes seconds)
-make play-local
-
-# 6.  Push it to Kaggle as a submission notebook
-make submit
-
-# 7.  Watch the run
-make status
-
-# 8.  When status shows "complete", open the notebook on kaggle.com,
-#     find your kernel, click "Submit to Competition" in the top
-#     right, and pick `submission.parquet` from the Output File
-#     dropdown. That's one of your 5 daily submissions.
+make play-local GAME=ls20
 ```
 
-That's the entire loop. Steps 4–7 are what you'll repeat as you iterate;
-step 8 is the deliberate moment when you spend a daily submission.
+Run the policy tests:
 
----
-
-## The one file you edit: `agent/my_agent.py`
-
-This is the only file you normally touch. It defines a class called `MyAgent`
-with two methods:
-
-```python
-class MyAgent(Agent):
-    def is_done(self, frames, latest_frame) -> bool:
-        """Return True when your agent wants to stop playing."""
-        ...
-
-    def choose_action(self, frames, latest_frame) -> GameAction:
-        """Look at the game state and return the next action."""
-        ...
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s Cyrus -p "test_*.py"
 ```
 
-The starter version picks random actions — a baseline that proves your whole
-pipeline works end-to-end. Replace the body of `choose_action` with your
-strategy. Everything else (Kaggle plumbing, submission file format, game
-orchestration) is handled for you.
+## Reproducing the results
 
----
+PowerShell (Windows). Each run writes to a timestamped folder under `CYRUS_REACHABILITY_OUT`.
 
-## What happens when you run `make submit`
+```powershell
+$games = "ar25,bp35,cd82,cn04,dc22,ft09,g50t,ka59,lf52,lp85,ls20,m0r0,r11l,re86,s5i5,sb26,sc25,sk48,sp80,su15,tn36,tr87,tu93,vc33,wa30"
 
-The competition is a *code* competition: you submit a notebook, Kaggle runs it
-twice.
+# Default setting
+$env:CYRUS_REACHABILITY_OUT = "research\system2\local_runs\flag_off"
+.\.venv\Scripts\python.exe scripts\reachability_system1.py --games $games --budgets 5000
 
-```diagram
-   make submit
-       │
-       ▼
-   ┌─────────────────────────────────────┐
-   │  Kaggle Phase A: Save & Run All     │
-   │  ─ Runs your notebook in their      │
-   │    real environment                 │
-   │  ─ Validates that your code         │
-   │    executes without errors          │
-   │  ─ make status shows "complete"     │
-   └─────────────────┬───────────────────┘
-                     │
-                     │  You click "Submit to Competition"
-                     │  on the kernel page
-                     ▼
-   ┌─────────────────────────────────────┐
-   │  Kaggle Phase B: Competition Rerun  │
-   │  ─ Your agent actually plays the    │
-   │    hidden game set                  │
-   │  ─ Your leaderboard score appears   │
-   └─────────────────────────────────────┘
+# With iterative deepening / widening
+$env:CYRUS_REACHABILITY_OUT = "research\system2\local_runs\flag_on"
+.\.venv\Scripts\python.exe scripts\reachability_system1.py --games $games --budgets 5000 --search-order
 ```
 
-`make submit` builds and uploads the notebook (Phase A). After
-`make status` reports `complete`, open the kernel on kaggle.com and click
-**"Submit to Competition"** to enter Phase B and get a leaderboard score.
+Runs are deterministic: two runs of the same code at seed 0 gave matching results. Per-run output includes final and peak levels, first-level action, resets, experiments per reset, replay fraction, zero-length attempts and full-game resets (the last two were zero in all 50 game-runs).
 
-> **You only get 5 official submissions per day**, so it pays to be
-> confident before you submit: get `make play-local` passing, then submit.
+## Repository layout
 
-> **Heads up:** Before your first `make submit`, open
-> [`notebooks/kernel-metadata.json`](notebooks/kernel-metadata.json) and
-> replace `REPLACE_WITH_YOUR_USERNAME` with your Kaggle handle. The Makefile
-> will refuse to push until you do.
-
-### Choosing an accelerator
-
-The notebook is generated with a **T4 GPU** by default (matches Kaggle's
-sample submission). To change it, open
-[`scripts/build_notebook.py`](scripts/build_notebook.py) and edit **one
-line** near the top:
-
-```python
-ACCELERATOR = "t4"     # change "t4" to one of: cpu, t4, p100, rtx6000
-```
-
-Then re-run `make submit`. That's it — both the notebook metadata and
-[`notebooks/kernel-metadata.json`](notebooks/kernel-metadata.json) get
-updated automatically.
-
-| Value | Hardware | When to use |
-|---|---|---|
-| `"cpu"` | No GPU | The random starter, or any non-ML agent |
-| `"t4"` | Nvidia T4 ×2 | **Default.** Small models, fast iteration |
-| `"p100"` | Nvidia P100 | Single big-memory GPU |
-| `"rtx6000"` | Nvidia RTX 6000 (`g4-standard-48`) | Heavy ML; **ARC-AGI-3 exclusive**, burns GPU quota faster |
-
-RTX 6000 is reserved for ARC-AGI-3 notebooks only — don't use it for early
-iteration. All accelerated Kaggle sessions have internet disabled, which is
-already the default in this kit.
-
----
-
-## All the commands
-
-| Command | What it does |
+| Path | Purpose |
 |---|---|
-| `make setup` | One-time install: Python venv, `arc-agi`, `kaggle` CLI, clones the framework |
-| `make play-local` | Runs your agent against every game in the dataset, locally |
-| `make play-local GAME=ls20` | Same, but only one game (faster while debugging) |
-| `make verify-local` | 30-second smoke test on two games |
-| `make list-games` | Print every game id available |
-| `make pull-sample` | Download the official sample agent for reference |
-| `make notebook` | Build the Kaggle notebook from your agent (no push) |
-| `make submit` | Build the notebook **and** push it to Kaggle |
-| `make status` | Check the status of your most recent Kaggle run |
-| `make clean` | Remove the venv, downloads, and generated notebook |
+| `agent/my_agent.py` | Entry point exposing the agent to the ARC agent framework |
+| `Cyrus/frame_processor.py` | Observation to state representation and progress signals |
+| `Cyrus/graph_memory.py` | State graph, action signatures, transitions, frontier search |
+| `Cyrus/cyrus_agent.py` | Attempt and reset control, action selection |
+| `Cyrus/system2/` | Optional hypothesis and goal-inference components (disabled in reported results) |
+| `scripts/reachability_system1.py` | The 25-game evaluation runner |
+| `tools/oracle_dev_search.py` | Offline oracle for diagnostics (never used by the agent) |
+| `research/system2/BUILDS.md` | Build and run ledger with per-game tables and source hashes |
+| `vendor/ARC-AGI-3-Agents/` | Vendored ARC agent framework (MIT licence) |
+
+## Evaluation protocol and scoring
+
+- **Setup:** 25 cached game layouts, one layout per game, seed 0, fresh memory per game, 5,000 actions per game including RESET.
+- **Score:** the locally installed ARC environment scorecard, shown as a percentage. For each level the raw score is `min((baseline_actions / actions_taken)² × 100, 115)`, weighted by the one-based level number, averaged over the game's total level weights, and capped by the completed-level weight fraction. It is not the percentage of games solved.
+- **Per game versus mean:** a per-game percentage and a 25-game mean are different numbers. Earlier project notes mixed them up (for example, 4.76% for r11l was one run of one game that finished level 1 in 4 actions). All figures in this README are per-game scorecards or, where stated, the 25-game mean.
+- **Levels within a run:** the scorecard uses the final level count of a run, so progress lost to a full-game reset is lost for scoring.
+- **Dev and acceptance games:** ar25, cn04, dc22, ls20 and re86 were used for development, and cd82, sp80 and tu93 for design and acceptance tests. No game is a true held-out set.
+
+## Limitations
+
+- One cached layout and one seed per game. Seeds gave identical layouts, so there are no independent trials.
+- All 25 games were visible during development, so there is no clean held-out evaluation.
+- Results are local. They are not online competition results.
+- Five levels solved across 25 games is too few to conclude that one search setting is better than another.
+- ft09 and sc25 exhausted the search before 5,000 actions. This does not show that those games can't be solved.
+- The engine's full-reset behaviour is from the locally installed `arcengine`. The official evaluation's setting is unverified.
+- The tu93 state-count discrepancy (point 6 above) is unexplained.
+- The experimental LLM heuristic pipeline was unsuccessful and is archived in [`archive/llm_pipeline/`](archive/llm_pipeline/README.md).
+
+## References
+
+- ARC-AGI-3 benchmark: [arXiv:2603.24621](https://arxiv.org/abs/2603.24621)
+- Graph-Based Exploration for ARC-AGI-3 Interactive Reasoning Tasks: [arXiv:2512.24156](https://arxiv.org/abs/2512.24156). That paper reports a median of 30 solved levels out of 52 across six games on the ARC-AGI-3 Preview Challenge. Its game set and protocol differ from this repository's, so the results are not comparable.
+
+## License
+
+There is no project-wide license yet. The vendored `vendor/ARC-AGI-3-Agents/` is MIT-licensed and keeps its own `LICENSE` file. Add a license before reusing this code.
 
 ---
 
-## Why this setup, instead of editing in the Kaggle notebook?
-
-Three reasons:
-
-1. **Iteration speed.** Editing in your normal IDE, then `make play-local`,
-   gives you a real-game-engine feedback loop in seconds. The Kaggle editor's
-   loop is *minutes* per change.
-2. **No environment surprises.** The local `arc-agi` PyPI package hosts the
-   same game engine the Kaggle gateway runs. If it works locally, it works on
-   Kaggle.
-3. **Your code stays in git.** Notebooks are awful for diffs and code review.
-   Here your real work lives in [`agent/my_agent.py`](agent/my_agent.py); the
-   notebook is just an auto-generated deployment artifact.
-
----
-
-## Project layout
-
-```
-.
-├── agent/
-│   └── my_agent.py             ★ The file you edit
-├── scripts/
-│   ├── play_local.py           Runs your agent against real games
-│   ├── build_notebook.py       Packages your agent into a Kaggle notebook
-│   └── slim_framework.py       Trims framework deps so install is light
-├── notebooks/
-│   ├── kernel-metadata.json    Edit once: your Kaggle username
-│   └── submission.ipynb        Auto-generated, never edit by hand
-├── vendor/                     Cloned framework (gitignored)
-├── .venv/                      Python 3.12 venv (gitignored)
-├── .kaggle/                    Your project-local Kaggle token (gitignored)
-└── Makefile
-```
-
----
-
-## Troubleshooting
-
-**`make setup` fails: `python3.12: command not found`**
-Install Python 3.12 — the `arc-agi` package requires it. macOS:
-`brew install python@3.12`.
-
-**`make submit` says "edit kernel-metadata.json"**
-You haven't replaced `REPLACE_WITH_YOUR_USERNAME` in
-[`notebooks/kernel-metadata.json`](notebooks/kernel-metadata.json) yet.
-
-**`make submit` says `401 Unauthorized`**
-Your Kaggle token is missing or invalid. Generate a fresh one from your
-[Kaggle Settings page](https://www.kaggle.com/settings) and overwrite
-`.kaggle/access_token`.
-
-**`make play-local` says "Could not create environment"**
-Your machine couldn't reach the ARC-AGI API to download the game source on
-first run. Check your internet, then try again — once downloaded, games are
-cached in `environment_files/` and you're fully offline.
-
-**My local score is 0.0**
-That's expected for the random starter agent. Your job is to make it
-non-zero. 🙂
-
----
-
-## Where to go next
-
-- Read the [ARC-AGI-3 docs](https://docs.arcprize.org/) to understand the
-  benchmark.
-- `make pull-sample` to study Kaggle's reference agent (the same one
-  currently sitting on the leaderboard).
-- The competition's [discussion forum](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion)
-  for community Q&A.
-
-Good luck. Looking forward to seeing what you build.
+Built by Pushpak as an independent research project. Detailed run history is in [`research/system2/BUILDS.md`](research/system2/BUILDS.md).

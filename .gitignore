@@ -15,6 +15,7 @@ logs.log
 # Generated artefacts
 notebooks/submission.ipynb
 reference/
+/*.jsonl
 
 # OS / editors
 .DS_Store

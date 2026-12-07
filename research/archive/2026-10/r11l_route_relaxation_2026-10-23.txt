@@ -1,0 +1,84 @@
+INFO:arc_agi.scorecard:Initialized ScorecardManager with idle_for=0:15:00 and max_open_for=3 days, 0:00:00
+2026-10-23 00:05:52 | INFO | Got anonymous API key: REDACTED
+2026-10-23 00:05:52 | INFO | You can register for an API key at https://three.arcprize.org
+Got anonymous API key: REDACTED
+You can register for an API key at https://three.arcprize.org
+Successfully fetched 25 environment(s) from API
+2026-10-23 00:05:53 | INFO | Successfully fetched 25 environment(s) from API
+Created new scorecard: 2314ff7f-71da-48c9-a0d5-b1569603b8e0
+=== [1/1] r11l ===
+2026-10-23 00:05:53 | INFO | Created new scorecard: 2314ff7f-71da-48c9-a0d5-b1569603b8e0
+2026-10-23 00:05:54 | INFO | Successfully fetched metadata for game r11l
+Successfully fetched metadata for game r11l
+2026-10-23 00:05:54 | INFO | Successfully loaded game class R11l from environment_files\r11l\495a7899\r11l.py
+Successfully loaded game class R11l from environment_files\r11l\495a7899\r11l.py
+r11l - ACTION6: count 0, levels completed 0, avg fps 0.0)
+r11l - ACTION6: count 1, levels completed 0, avg fps 1.12)
+r11l - ACTION6: count 2, levels completed 0, avg fps 2.15)
+r11l - ACTION6: count 3, levels completed 1, avg fps 3.12)
+r11l - ACTION6: count 4, levels completed 1, avg fps 3.25)
+r11l - ACTION6: count 5, levels completed 1, avg fps 3.94)
+r11l - ACTION6: count 6, levels completed 1, avg fps 4.51)
+r11l - ACTION6: count 7, levels completed 1, avg fps 5.07)
+r11l - ACTION6: count 8, levels completed 1, avg fps 5.52)
+r11l - ACTION6: count 9, levels completed 1, avg fps 5.88)
+r11l - ACTION6: count 10, levels completed 1, avg fps 6.21)
+r11l - ACTION6: count 11, levels completed 1, avg fps 6.55)
+r11l - ACTION6: count 12, levels completed 1, avg fps 6.82)
+r11l - ACTION6: count 13, levels completed 1, avg fps 7.07)
+r11l - ACTION6: count 14, levels completed 1, avg fps 7.04)
+r11l - ACTION6: count 15, levels completed 1, avg fps 7.21)
+r11l - ACTION6: count 16, levels completed 1, avg fps 7.31)
+r11l - ACTION6: count 17, levels completed 1, avg fps 7.39)
+r11l - ACTION6: count 18, levels completed 1, avg fps 7.47)
+r11l - ACTION6: count 19, levels completed 1, avg fps 7.48)
+r11l - ACTION6: count 20, levels completed 1, avg fps 7.43)
+Finishing: agent took 21 actions, took 2.87 seconds (7.32 average fps)
+[CYRUS] Visual relational planner action: (6, 7, 36)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 27, 15)
+[CYRUS] Visual relational planner action: (6, 27, 59)
+[CYRUS] Visual relational planner action: (6, 51, 27)
+[CYRUS] Progress signal: level advanced
+[CYRUS] Visual relational planner action: (6, 49, 9)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 50, 27)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 17, 6)
+[CYRUS] Visual relational planner action: (6, 35, 9)
+[CYRUS] Visual relational planner action: (6, 35, 9)
+[CYRUS] Visual relational planner action: (6, 53, 9)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Visual relational planner action: (6, 53, 9)
+[CYRUS] Visual relational planner action: (6, 62, 15)
+[CYRUS] Visual relational planner action: (6, 62, 15)
+[CYRUS] Exploring experiment: (6, 33, 28)
+[CYRUS] Exploring experiment: (6, 9, 56)
+[CYRUS] Exploring experiment: (6, 3, 3)
+[CYRUS] Exploring experiment: (6, 0, 38)
+[CYRUS] Exploring experiment: (6, 12, 43)
+[CYRUS] Exploring experiment: (6, 24, 8)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 27, 18)
+[CYRUS] Exploring experiment: (6, 8, 24)
+
+--- CYRUS diagnostic ---
+Total steps taken:     21
+Unique states seen:    22
+Total actions tracked: 1444
+Tested actions:        15
+High-value actions:    0
+Untested actions:      1429
+Experiment records:    21 completed, 1 confirmed progress, 6 visual observations
+Evidence diagnostics:  0 negative, 0 resets, 0 dropped from memory
+States-per-step ratio: 1.05
+WARNING: almost every step produced a brand-new state.
+This may indicate that the state hash still contains a changing element.
+------------------------
+
+  -> state=GameState.GAME_OVER, levels_completed=1, actions=21
+
+========= SUMMARY =========
+  r11l     levels=  1  actions=   21  state=GameState.GAME_OVER
+
+Aggregate scorecard score: 4.761904761904762

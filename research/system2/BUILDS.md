@@ -38,3 +38,24 @@ This ledger records identifiable implementation milestones and saved evaluation/
 - **Results:** flag off = 5 levels and mean official scorecard 0.055630%; flag on = 5 levels and 0.003169%. No run raised an exception; zero-length frontier attempts were 0/50. The dev set had no level advances. Acceptance thresholds failed: cd82 0, sp80 only on at 4,187 actions (threshold 714), tu93 0; ls20 0 in both conditions.
 - **Artifacts:** `research/system2/2026-11-06/final/FINAL_REPORT.md`, `all25_comparison.csv`, `all25_comparison.json`, `condition_summary.csv`, and `paper_citation_manifest.csv` plus per-game traces and batch records under the run folders.
 - **Freeze:** the agent source remains the tagged commit above. Post-run changes only document/aggregate results.
+
+## CYRUS E5 close-out — 2026-12-07
+
+| Reported result | Source commit | Tag | Provenance |
+|---|---|---|---|
+| Final flag-off baseline: 5 levels, mean scorecard 0.0556303% | `edd9495` (`cyrus-baseline-2026-11-08^{}`); reference state captured from the recorded `c5fe794` source plus its uncommitted changes | `cyrus-baseline-2026-11-08` | Baseline run artifacts and reference-state notes. The run did not record a commit hash; the tag freezes the documented source state. |
+| Flag-on search-order comparison: 5 levels, mean scorecard 0.003169% | `5a70a692278e11b90afc836430c934ae1263f3b1` | `cyrus-final-2026-11-06` | Frozen paired evaluation in the 2026-11-06 run ledger. |
+| Separate 2026-11-07 flag-on paired artifacts | Not recorded in `runs.jsonl` | None | `research/system2/2026-11-07/paired/flag_on/20261107T191917Z`; do not infer its source from the current branch tip. |
+| E5 as run: estimator fell back to 50; 5 levels, 3 within 200 actions | `8a53551a44a6443e12f68d16e4e7bd1de78f9341` | `e5-asrun-null` | The requested as-run snapshot, committed before detector correction. |
+| E5 detector manipulation check: 10/15 within 10%; required 12/15; E5b not run | `4eacca4553f29862b42f82ba6a048470880ccbac` | `e5-detector-fail` | Detector-only fix and regression test; the gate failed, so no E5b evaluation was performed. |
+| Part C replay divergence diagnostics (six games) | Not embedded in the diagnostic artifact; the contemporaneous configuration was `cyrus-v3/predictive-explorer` | None | `research/system2/2026-12-02/v3-replay-diagnostic/20261202T181018Z/replay_diagnostic_summary.json`. The run artifact stores hashes and divergence data, not a source revision; no commit is asserted here. |
+
+The baseline tag points to the committed snapshot of the source state described in the original run notes; it does not retroactively add a commit hash to the run artifact. The 2026-11-07 paired flag-on and Part C artifacts likewise do not contain source revision metadata. Those provenance gaps remain explicit rather than assigning a potentially incorrect commit.
+
+### Close-out repository hygiene
+
+- The final branch for this close-out is `cyrus-v3/e5-adaptive-budget`; it is not merged into `main`.
+- The optional local LLM advisor source is preserved at `research/archive/llm/local_llm_advisor.py` and is no longer imported or wired into the agent. This removes only the opt-in `CYRUS_LOCAL_LLM_ENABLED` path; the recorded evaluations used it disabled.
+- October root-level experiment logs are archived under `research/archive/2026-10/`. The `/*.jsonl` ignore pattern is root-only; JSONL research artifacts below `research/` remain trackable.
+- `agent/my_agent.py` is committed and present in the pushed `origin/main` history.
+- `vendor/ARC-AGI-3-Agents` is vendored as plain files from local snapshot `163c65d64d0792d936605ac8d09fd65e86149eda`, based on upstream `4743e7d0aaae0ded0d98a89a7e282e63564cd58b` plus one local commit. The resulting framework files are included in this repository rather than relying on a nested Git checkout.
