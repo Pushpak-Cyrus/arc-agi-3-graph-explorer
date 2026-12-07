@@ -39,6 +39,9 @@ RUN_DIR = OUT / RUN_ID
 SEARCH_ORDER = os.getenv("CYRUS_SEARCH_ORDER", "0").strip().lower() in {
     "1", "true", "yes", "on"
 }
+E5_ADAPTIVE_BUDGET = os.getenv(
+    "CYRUS_E5_ADAPTIVE_BUDGET", "0"
+).strip().lower() in {"1", "true", "yes", "on"}
 
 
 def load_agent():
@@ -99,6 +102,7 @@ def reset_trace_metrics(trace):
     )
     zero_length_attempts = 0
     full_game_resets = 0
+    reset_after_reset_count = 0
     previous_action = None
     previous_state = None
     previous_level = 0
@@ -107,6 +111,8 @@ def reset_trace_metrics(trace):
         action_id = int(row.get("action_id", -1))
         levels_completed = int(row.get("levels_completed") or 0)
         if action_id == 0:
+            if previous_action == 0:
+                reset_after_reset_count += 1
             if (previous_action is not None
                     and previous_state != "GAME_OVER"
                     and (previous_action == 0 or actions_since_level_start == 0)):
@@ -126,6 +132,7 @@ def reset_trace_metrics(trace):
         "frontier_resets": int(frontier_resets),
         "zero_length_attempt_count": int(zero_length_attempts),
         "full_game_resets": int(full_game_resets),
+        "reset_after_reset_count": int(reset_after_reset_count),
     }
 
 
@@ -148,6 +155,7 @@ def run_one(arcade, infos, agent_class, game_id, budget):
         "CYRUS_SYSTEM2_LOG": str(memory / "system2.jsonl"),
         "CYRUS_NOOP_DEPRIORITIZE_AFTER": "3",
         "CYRUS_SEARCH_ORDER": "1" if SEARCH_ORDER else "0",
+        "CYRUS_E5_ADAPTIVE_BUDGET": "1" if E5_ADAPTIVE_BUDGET else "0",
         # The optional search order starts at D=6 and widens to 12/24/50.
         # Bug-fix-only runs retain the previous D=50 attempt cap.
         "CYRUS_FRONTIER_ATTEMPT_CAP": "6" if SEARCH_ORDER else "50",
@@ -198,6 +206,10 @@ def run_one(arcade, infos, agent_class, game_id, budget):
             agent.main()
         except Exception as exc:  # preserve run evidence and continue the matrix
             exception = f"{type(exc).__name__}: {exc}"
+        if E5_ADAPTIVE_BUDGET:
+            agent._e5_finalize_level_estimate(
+                "fallback_insufficient_observations"
+            )
 
     runtime_seconds = time.monotonic() - started
     final = agent.frames[-1]
@@ -240,6 +252,20 @@ def run_one(arcade, infos, agent_class, game_id, budget):
     score = float(official_environment.score)
     reset_count = sum(1 for row in trace if row.get("action_id") == 0)
     reset_metrics = reset_trace_metrics(trace)
+    reset_invariant_violations = {
+        name: reset_metrics[name]
+        for name in (
+            "zero_length_attempt_count",
+            "full_game_resets",
+            "reset_after_reset_count",
+        )
+        if reset_metrics[name] != 0
+    }
+    if reset_invariant_violations:
+        raise RuntimeError(
+            f"Reset safety invariants failed for {game_id}: "
+            f"{reset_invariant_violations}"
+        )
     peak_levels_completed = max(
         (int(row.get("levels_completed") or 0) for row in trace), default=0
     )
@@ -279,6 +305,7 @@ def run_one(arcade, infos, agent_class, game_id, budget):
         "system2_takeover": False,
         "frontier_mode": True,
         "search_order": SEARCH_ORDER,
+        "e5_adaptive_budget": E5_ADAPTIVE_BUDGET,
         "learned_ranking": False,
         "relational_planner": False,
         "levels_completed": int(final.levels_completed),
@@ -329,6 +356,19 @@ def run_one(arcade, infos, agent_class, game_id, budget):
         ),
         "no_op_action_signatures": len(agent.action_noop_states),
         "frontier_root_hash": agent.frontier_root_hash,
+        "e5_level_action_estimates": [
+            {
+                **estimate,
+                "game_over_count": int(
+                    agent.e5_game_over_counts.get(estimate["level"], 0)
+                ),
+            }
+            for estimate in agent.e5_level_action_estimates
+        ] if E5_ADAPTIVE_BUDGET else [],
+        "e5_game_over_counts": {
+            str(level): int(count)
+            for level, count in agent.e5_game_over_counts.items()
+        } if E5_ADAPTIVE_BUDGET else {},
     }
     return result
 
@@ -415,6 +455,7 @@ def main():
         "created_utc": datetime.now(timezone.utc).isoformat(),
         "seed": SEED,
         "search_order": SEARCH_ORDER,
+        "e5_adaptive_budget": E5_ADAPTIVE_BUDGET,
         "budgets": list(budgets),
         "games": games,
         "development_games": ["ar25", "cn04", "dc22", "ls20", "re86"],
@@ -443,6 +484,9 @@ def main():
         "- Fresh memory per game; RESET actions count toward budget and scorecard.\n"
         "- `CYRUS_FRONTIER_MODE=1` uses multi-action attempts and resets only "
         "at a local dead end or the per-attempt cap.\n"
+        f"- E5 adaptive budget: {E5_ADAPTIVE_BUDGET}; when enabled, the cap "
+        "is estimated from the first three shrinking edge-bar observations "
+        "and defaults to 50 when undetected.\n"
         f"- Command: `python scripts/reachability_system1.py --games "
         f"{','.join(games)} --budgets {','.join(map(str, budgets))}`\n"
         "- Acceptance fixed before evaluation: first-level completion within "

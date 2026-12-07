@@ -160,6 +160,9 @@ class CyrusAgent(Agent):
         self.frontier_mode_enabled = os.getenv(
             "CYRUS_FRONTIER_MODE", "0"
         ).strip().lower() in {"1", "true", "yes", "on"}
+        self.e5_adaptive_budget_enabled = os.getenv(
+            "CYRUS_E5_ADAPTIVE_BUDGET", "0"
+        ).strip().lower() in {"1", "true", "yes", "on"}
         self.search_order_enabled = os.getenv(
             "CYRUS_SEARCH_ORDER", "0"
         ).strip().lower() in {"1", "true", "yes", "on"}
@@ -180,6 +183,13 @@ class CyrusAgent(Agent):
         self.actions_since_level_start = 0
         self.actions_since_reset = 0
         self._attempt_start_hash = None
+        self.e5_current_level = 1
+        self.e5_actions_since_level_start = 0
+        self.e5_actions_since_attempt_start = 0
+        self.e5_level_frames = {}
+        self.e5_level_action_limit = None
+        self.e5_level_action_estimates = []
+        self.e5_game_over_counts = Counter()
         self.last_selection_reason = ""
         self.click_class_noop_states = {}
         self.click_class_changed = set()
@@ -465,18 +475,161 @@ class CyrusAgent(Agent):
             else:
                 self.click_class_trials[click_class] += 1
 
+    @staticmethod
+    def _edge_bar_lengths(frame):
+        grid = np.asarray(frame)
+        if grid.ndim == 3 and grid.shape[0] == 1:
+            grid = grid[0]
+        if grid.ndim == 3 and grid.shape[-1] == 1:
+            grid = grid[..., 0]
+        if grid.ndim != 2 or not grid.size:
+            return {}
+
+        edges = {
+            "top": grid[0, :],
+            "bottom": grid[-1, :],
+            "left": grid[:, 0],
+            "right": grid[:, -1],
+        }
+        lengths = {}
+        for side, line in edges.items():
+            colors, counts = np.unique(line, return_counts=True)
+            background = colors[int(np.argmax(counts))]
+            for color in colors:
+                if color == background:
+                    continue
+                mask = line == color
+                boundaries = np.flatnonzero(
+                    np.diff(np.r_[False, mask, False].astype(np.int8))
+                )
+                longest = max(
+                    (end - start for start, end in zip(boundaries[::2], boundaries[1::2])),
+                    default=0,
+                )
+                if longest >= 3:
+                    color_key = color.item() if hasattr(color, "item") else color
+                    lengths[(side, color_key)] = int(longest)
+        return lengths
+
+    @classmethod
+    def _estimate_action_limit_from_frames(cls, frames):
+        if len(frames) < 4:
+            return None
+        profiles = [cls._edge_bar_lengths(frame) for frame in frames[:4]]
+        estimates = []
+        for edge_color, initial_length in profiles[0].items():
+            samples = [profile.get(edge_color) for profile in profiles]
+            if any(length is None for length in samples):
+                continue
+            if any(after > before for before, after in zip(samples, samples[1:])):
+                continue
+            total_shrink = initial_length - samples[-1]
+            if total_shrink <= 0:
+                continue
+            mean_shrink = total_shrink / 3.0
+            limit = initial_length / mean_shrink
+            estimates.append({
+                "edge": edge_color[0],
+                "color": edge_color[1],
+                "initial_bar_length": initial_length,
+                "mean_shrink_per_action": mean_shrink,
+                "estimated_limit": int(math.ceil(limit)),
+                "sample_lengths": [int(length) for length in samples],
+            })
+        if not estimates:
+            return None
+        return max(estimates, key=lambda estimate: estimate["initial_bar_length"])
+
+    def _e5_finalize_level_estimate(self, fallback_reason=None):
+        if not getattr(self, "e5_adaptive_budget_enabled", False):
+            return
+        if self.e5_level_action_limit is not None:
+            return
+
+        estimate = self._estimate_action_limit_from_frames(
+            [self.e5_level_frames[index] for index in range(4)]
+        ) if all(index in self.e5_level_frames for index in range(4)) else None
+        if estimate is None:
+            limit = 50
+            source = fallback_reason or "fallback_no_shrinking_edge_bar"
+            details = {
+                "estimated_limit": limit,
+                "source": source,
+                "sample_count": len(self.e5_level_frames),
+            }
+        else:
+            limit = estimate["estimated_limit"]
+            source = "shrinking_edge_bar"
+            details = {**estimate, "source": source}
+
+        self.e5_level_action_limit = max(1, int(limit))
+        if getattr(self, "frontier_mode_enabled", False):
+            self.frontier_attempt_cap = self.e5_level_action_limit
+        record = {
+            "level": int(self.e5_current_level),
+            **details,
+        }
+        self.e5_level_action_estimates.append(record)
+        print(
+            "[CYRUS][E5] level action limit: "
+            f"level={record['level']} limit={self.e5_level_action_limit} "
+            f"source={source}"
+        )
+
+    def _e5_observe_frame(self, latest_frame):
+        if not getattr(self, "e5_adaptive_budget_enabled", False):
+            return
+        levels_completed = int(getattr(latest_frame, "levels_completed", 0))
+        if levels_completed > self.last_levels_completed:
+            self._e5_finalize_level_estimate("fallback_insufficient_observations")
+            self.e5_current_level = levels_completed + 1
+            self.e5_actions_since_level_start = 0
+            self.e5_actions_since_attempt_start = 0
+            self.e5_level_frames = {}
+            self.e5_level_action_limit = None
+        elif self.last_action_signature is not None:
+            if int(self.last_action_signature[0]) == GameAction.RESET.value:
+                self.e5_actions_since_attempt_start = 0
+            else:
+                self.e5_actions_since_level_start += 1
+                self.e5_actions_since_attempt_start += 1
+
+        step = self.e5_actions_since_level_start
+        if step <= 3 and self.e5_level_action_limit is None:
+            self.e5_level_frames[step] = np.array(latest_frame.frame).copy()
+            if step == 3:
+                self._e5_finalize_level_estimate()
+
     def _find_frontier_with_iterative_deepening(
-            self, root_hash, excluded_hashes=None):
+            self, root_hash, excluded_hashes=None, current_state_hash=None):
         """Find the shallowest frontier below D, widening D only on exhaustion."""
+        excluded = set(excluded_hashes or ())
         while self.frontier_depth_index < len(self.frontier_depth_schedule):
             depth_limit = self.frontier_depth_schedule[self.frontier_depth_index]
             frontier = self.graph.get_shallowest_frontier(
                 root_hash, max_depth=depth_limit,
-                excluded_hashes=excluded_hashes,
+                excluded_hashes=excluded,
             )
             if frontier is not None:
+                if (getattr(self, "e5_adaptive_budget_enabled", False)
+                        and self.e5_level_action_limit is not None):
+                    remaining = max(
+                        0,
+                        self.e5_level_action_limit
+                        - self.e5_actions_since_attempt_start,
+                    )
+                    route_start = current_state_hash or root_hash
+                    route = self.graph.get_shortest_path(route_start, frontier[0])
+                    if not route or len(route) > remaining:
+                        excluded.add(frontier[0])
+                        continue
                 self.frontier_depth_limit = depth_limit
-                self.frontier_attempt_cap = depth_limit
+                self.frontier_attempt_cap = (
+                    self.e5_level_action_limit
+                    if (getattr(self, "e5_adaptive_budget_enabled", False)
+                        and self.e5_level_action_limit is not None)
+                    else depth_limit
+                )
                 self.frontier_replay_target = frontier[0]
                 self.frontier_replay_misses = 0
                 return frontier
@@ -530,7 +683,15 @@ class CyrusAgent(Agent):
     def choose_action(self, frames, latest_frame) -> GameAction:
         """Run one System 1/System 2 decision step."""
 
+        self._e5_observe_frame(latest_frame)
+
         if latest_frame.state.name == "GAME_OVER":
+            if getattr(self, "e5_adaptive_budget_enabled", False):
+                self.e5_game_over_counts[self.e5_current_level] += 1
+                self._e5_finalize_level_estimate(
+                    "fallback_insufficient_observations"
+                )
+                self.e5_actions_since_attempt_start = 0
             self.budget.record_step()
             self.last_state_hash = None
             self.last_action_signature = None
@@ -613,7 +774,12 @@ class CyrusAgent(Agent):
             self.frontier_replay_misses = 0
             self.frontier_depth_index = 0
             self.frontier_depth_limit = self.frontier_depth_schedule[0]
-            self.frontier_attempt_cap = self.frontier_depth_limit
+            self.frontier_attempt_cap = (
+                self.e5_level_action_limit
+                if (getattr(self, "e5_adaptive_budget_enabled", False)
+                    and self.e5_level_action_limit is not None)
+                else self.frontier_depth_limit
+            )
             self.actions_since_level_start = 0
 
         reset_was_action = bool(
@@ -624,7 +790,8 @@ class CyrusAgent(Agent):
             self.frontier_mode_enabled and reset_was_action
         ):
             frontier = self._find_frontier_with_iterative_deepening(
-                self.frontier_root_hash or state_hash
+                self.frontier_root_hash or state_hash,
+                current_state_hash=state_hash,
             )
             if frontier:
                 print(
@@ -650,8 +817,16 @@ class CyrusAgent(Agent):
         if self.frontier_mode_enabled and not level_advanced:
             current_untested = node.get_untested_actions()
             cap_reached = (
-                self._attempt_start_hash is not None
-                and self.frontier_attempt_actions >= self.frontier_attempt_cap
+                (
+                    self._attempt_start_hash is not None
+                    and self.frontier_attempt_actions >= self.frontier_attempt_cap
+                )
+                or (
+                    getattr(self, "e5_adaptive_budget_enabled", False)
+                    and self.e5_level_action_limit is not None
+                    and self.e5_actions_since_attempt_start
+                    >= self.e5_level_action_limit
+                )
             )
             if ((not current_untested or cap_reached)
                     and not self._replaying_to_frontier(state_hash)):
@@ -659,9 +834,17 @@ class CyrusAgent(Agent):
                 self._close_frontier_attempt(state_hash, reason)
                 self.frontier_reset_due = False
                 frontier = self._find_frontier_with_iterative_deepening(
-                    self.frontier_root_hash or state_hash
+                    self.frontier_root_hash or state_hash,
+                    current_state_hash=state_hash,
                 )
-                if (frontier is not None and frontier[0] != state_hash
+                e5_cap_reached = (
+                    getattr(self, "e5_adaptive_budget_enabled", False)
+                    and self.e5_level_action_limit is not None
+                    and self.e5_actions_since_attempt_start
+                    >= self.e5_level_action_limit
+                )
+                if (frontier is not None
+                        and (frontier[0] != state_hash or e5_cap_reached)
                         and self._frontier_reset_allowed()):
                     reset_sig = (GameAction.RESET.value, None, None)
                     self.last_state_hash = state_hash
@@ -1296,6 +1479,27 @@ class CyrusAgent(Agent):
                 replay_path = self.graph.get_shortest_path(
                     state_hash, self.frontier_replay_target
                 )
+                if (getattr(self, "e5_adaptive_budget_enabled", False)
+                        and self.e5_level_action_limit is not None):
+                    remaining = max(
+                        0,
+                        self.e5_level_action_limit
+                        - self.e5_actions_since_attempt_start,
+                    )
+                    if not replay_path or len(replay_path) > remaining:
+                        excluded = {self.frontier_replay_target}
+                        frontier = self._find_frontier_with_iterative_deepening(
+                            self.frontier_root_hash or state_hash,
+                            excluded_hashes=excluded,
+                            current_state_hash=state_hash,
+                        )
+                        if frontier is None:
+                            replay_path = None
+                        else:
+                            self.frontier_replay_target = frontier[0]
+                            replay_path = self.graph.get_shortest_path(
+                                state_hash, self.frontier_replay_target
+                            )
                 if replay_path and len(replay_path) > 1:
                     replay_action = self._find_action_to_state(
                         replay_path[0], replay_path[1]

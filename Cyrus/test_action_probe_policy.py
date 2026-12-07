@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT / "Cyrus"))
 from agents.agent import GameAction
 from cyrus_agent import CyrusAgent
 from graph_memory import GraphMemory
+from scripts.reachability_system1 import reset_trace_metrics
 
 
 def _agent_for_policy():
@@ -54,6 +55,19 @@ def _state():
 
 
 class ActionProbePolicyTests(unittest.TestCase):
+    def test_run_reset_invariants_detect_consecutive_resets(self):
+        safe_trace = [
+            {"action_id": 1, "state": "NOT_FINISHED", "levels_completed": 0},
+            {"action_id": 0, "state": "GAME_OVER", "levels_completed": 0},
+            {"action_id": 1, "state": "NOT_FINISHED", "levels_completed": 0},
+        ]
+        unsafe_trace = safe_trace[:2] + [
+            {"action_id": 0, "state": "NOT_FINISHED", "levels_completed": 0}
+        ]
+
+        self.assertEqual(reset_trace_metrics(safe_trace)["reset_after_reset_count"], 0)
+        self.assertEqual(reset_trace_metrics(unsafe_trace)["reset_after_reset_count"], 1)
+
     def test_system1_learned_ranking_has_an_independent_gate(self):
         agent = _agent_for_policy()
 
@@ -308,6 +322,137 @@ class ActionProbePolicyTests(unittest.TestCase):
 
         self.assertIsNone(agent.frontier_replay_target)
         self.assertEqual(agent.frontier_replay_misses, 0)
+
+    def test_e5_estimates_limit_from_first_three_bar_shrinks(self):
+        frames = []
+        for length in (10, 8, 6, 4):
+            frame = np.zeros((1, 64, 64), dtype=np.int16)
+            frame[0, :length, 0] = 5
+            frames.append(frame)
+
+        estimate = CyrusAgent._estimate_action_limit_from_frames(frames)
+
+        self.assertEqual(estimate["edge"], "left")
+        self.assertEqual(estimate["initial_bar_length"], 10)
+        self.assertEqual(estimate["sample_lengths"], [10, 8, 6, 4])
+        self.assertEqual(estimate["mean_shrink_per_action"], 2.0)
+        self.assertEqual(estimate["estimated_limit"], 5)
+
+    def test_e5_uses_fixed_fallback_when_no_shrinking_edge_bar_is_detected(self):
+        frames = [np.zeros((1, 64, 64), dtype=np.int16) for _ in range(4)]
+
+        self.assertIsNone(CyrusAgent._estimate_action_limit_from_frames(frames))
+        agent = _agent_for_policy()
+        agent.e5_adaptive_budget_enabled = True
+        agent.e5_current_level = 1
+        agent.e5_level_frames = dict(enumerate(frames))
+        agent.e5_level_action_limit = None
+        agent.e5_level_action_estimates = []
+        agent.frontier_mode_enabled = True
+        agent.frontier_attempt_cap = 20
+
+        agent._e5_finalize_level_estimate()
+
+        self.assertEqual(agent.e5_level_action_limit, 50)
+        self.assertEqual(agent.frontier_attempt_cap, 50)
+        self.assertEqual(
+            agent.e5_level_action_estimates[0]["source"],
+            "fallback_no_shrinking_edge_bar",
+        )
+
+    def test_e5_applies_estimated_limit_after_three_actions(self):
+        agent = _agent_for_policy()
+        agent.e5_adaptive_budget_enabled = True
+        agent.e5_current_level = 1
+        agent.e5_actions_since_level_start = 0
+        agent.e5_actions_since_attempt_start = 0
+        agent.e5_level_frames = {}
+        agent.e5_level_action_limit = None
+        agent.e5_level_action_estimates = []
+        agent.last_levels_completed = 0
+        agent.last_action_signature = None
+        agent.frontier_mode_enabled = True
+        agent.frontier_attempt_cap = 50
+
+        for action_count, length in enumerate((10, 8, 6, 4)):
+            frame = np.zeros((1, 64, 64), dtype=np.int16)
+            frame[0, :length, 0] = 5
+            agent.last_action_signature = (
+                None if action_count == 0 else (1, None, None)
+            )
+            agent._e5_observe_frame(
+                SimpleNamespace(frame=frame, levels_completed=0)
+            )
+
+        self.assertEqual(agent.e5_level_action_limit, 5)
+        self.assertEqual(agent.frontier_attempt_cap, 5)
+        self.assertEqual(len(agent.e5_level_action_estimates), 1)
+
+        agent.last_action_signature = (GameAction.RESET.value, None, None)
+        agent._e5_observe_frame(
+            SimpleNamespace(frame=frame, levels_completed=0)
+        )
+        self.assertEqual(agent.e5_actions_since_attempt_start, 0)
+        self.assertEqual(agent.e5_actions_since_level_start, 3)
+
+    def test_e5_flag_off_observation_is_a_no_op(self):
+        agent = _agent_for_policy()
+        agent.e5_adaptive_budget_enabled = False
+
+        agent._e5_observe_frame(SimpleNamespace(frame=np.zeros((1, 64, 64))))
+
+        self.assertFalse(hasattr(agent, "e5_level_action_limit"))
+
+    def test_e5_skips_frontier_replay_longer_than_remaining_budget(self):
+        agent = _agent_for_policy()
+        agent.frontier_depth_schedule = (6,)
+        agent.frontier_depth_index = 0
+        agent.frontier_depth_limit = 6
+        agent.frontier_attempt_cap = 6
+        agent.frontier_replay_target = None
+        agent.frontier_replay_misses = 0
+        agent.e5_adaptive_budget_enabled = True
+        agent.e5_level_action_limit = 2
+        agent.e5_actions_since_level_start = 0
+        agent.e5_actions_since_attempt_start = 0
+
+        root = agent.graph.add_state("root")
+        mid = agent.graph.add_state("mid")
+        near = agent.graph.add_state("near")
+        start = agent.graph.add_state("start")
+        a = agent.graph.add_state("a")
+        b = agent.graph.add_state("b")
+        too_far = agent.graph.add_state("too-far")
+        root.add_action((1, None, None), 0)
+        agent.graph.record_transition("root", (1, None, None), "too-far")
+        root.add_action((2, None, None), 0)
+        agent.graph.record_transition("root", (2, None, None), "mid")
+        mid.add_action((2, None, None), 0)
+        agent.graph.record_transition("mid", (2, None, None), "near")
+        start.add_action((1, None, None), 0)
+        agent.graph.record_transition("start", (1, None, None), "a")
+        a.add_action((1, None, None), 0)
+        agent.graph.record_transition("a", (1, None, None), "b")
+        b.add_action((1, None, None), 0)
+        agent.graph.record_transition("b", (1, None, None), "too-far")
+        start.add_action((2, None, None), 0)
+        agent.graph.record_transition("start", (2, None, None), "near")
+        too_far.add_action((3, None, None), 0)
+        near.add_action((3, None, None), 0)
+
+        frontier = agent._find_frontier_with_iterative_deepening(
+            "root", current_state_hash="start"
+        )
+
+        self.assertEqual(frontier[0], "near")
+        self.assertEqual(agent.frontier_replay_target, "near")
+
+        agent.e5_level_action_limit = 1
+        self.assertIsNone(
+            agent._find_frontier_with_iterative_deepening(
+                "root", current_state_hash="start"
+            )
+        )
 
 
 if __name__ == "__main__":
