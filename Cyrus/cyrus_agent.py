@@ -478,7 +478,10 @@ class CyrusAgent(Agent):
     @staticmethod
     def _edge_bar_lengths(frame):
         grid = np.asarray(frame)
-        if grid.ndim == 3 and grid.shape[0] == 1:
+        if (grid.ndim == 3
+                and grid.shape[-2:] == (64, 64)):
+            grid = grid[-1]
+        elif grid.ndim == 3 and grid.shape[0] == 1:
             grid = grid[0]
         if grid.ndim == 3 and grid.shape[-1] == 1:
             grid = grid[..., 0]
@@ -493,11 +496,8 @@ class CyrusAgent(Agent):
         }
         lengths = {}
         for side, line in edges.items():
-            colors, counts = np.unique(line, return_counts=True)
-            background = colors[int(np.argmax(counts))]
+            colors = np.unique(line)
             for color in colors:
-                if color == background:
-                    continue
                 mask = line == color
                 boundaries = np.flatnonzero(
                     np.diff(np.r_[False, mask, False].astype(np.int8))

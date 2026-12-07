@@ -338,6 +338,22 @@ class ActionProbePolicyTests(unittest.TestCase):
         self.assertEqual(estimate["mean_shrink_per_action"], 2.0)
         self.assertEqual(estimate["estimated_limit"], 5)
 
+    def test_e5_detects_shrinking_majority_color_on_edge(self):
+        frames = []
+        for remaining in (10, 8, 6, 4):
+            frame = np.zeros((1, 64, 64), dtype=np.int16)
+            frame[0, :, 0] = 11
+            frame[0, :64 - remaining, 0] = 5
+            animation_frame = np.full((1, 64, 64), 3, dtype=np.int16)
+            frames.append(np.concatenate((animation_frame, frame), axis=0))
+
+        estimate = CyrusAgent._estimate_action_limit_from_frames(frames)
+
+        self.assertEqual(estimate["edge"], "left")
+        self.assertEqual(estimate["color"], 11)
+        self.assertEqual(estimate["sample_lengths"], [10, 8, 6, 4])
+        self.assertEqual(estimate["estimated_limit"], 5)
+
     def test_e5_uses_fixed_fallback_when_no_shrinking_edge_bar_is_detected(self):
         frames = [np.zeros((1, 64, 64), dtype=np.int16) for _ in range(4)]
 
