@@ -21,7 +21,7 @@ A research prototype for [ARC-AGI-3](https://arxiv.org/abs/2603.24621): an agent
 
 ## Results at a glance
 
-Final paired runs: seed 0, fresh memory for every game, 5,000 actions per game (RESET actions count). Both runs used the same source snapshot (HEAD `c5fe794`, working tree not clean; source hashes are recorded in `research/system2/BUILDS.md`).
+Final paired runs: seed 0, fresh memory for every game, 5,000 actions per game (RESET actions count). The flag-on run used commit `5a70a692278e11b90afc836430c934ae1263f3b1` (tag `cyrus-final-2026-11-06`). The flag-off run artifact did not record its commit. The build ledger reconstructs its source state as `edd9495ad0f6289ff24239229611718417a7ce26` (tag `cyrus-baseline-2026-11-08`), rebuilt from the recorded `c5fe794` source plus uncommitted changes. `c5fe794` alone is therefore not the complete baseline source identity. Treat the conditions as protocol-matched; the available run records do not establish that both were run from the same commit.
 
 | Setting | Levels solved (of 25 games) | Mean scorecard |
 |---|---:|---:|
@@ -40,6 +40,8 @@ Games where a level was confirmed (first-level action index in brackets; `-` mea
 | sp80 | - | 1 level (4,187) |
 
 The other 19 games completed no level in either setting. Full per-game tables, including scores, are in [`research/system2/BUILDS.md`](research/system2/BUILDS.md).
+
+The separate replay-divergence diagnostic was configured from branch `cyrus-v3/predictive-explorer`, but its artifact records no source revision. No commit is attributed to that run; see the provenance note in [`research/system2/BUILDS.md`](research/system2/BUILDS.md).
 
 The scorecard rewards efficiency: each level's score is `(baseline_actions / actions_taken)²`. Levels found by wandering at hundreds or thousands of actions score close to zero, which is why five solved games produce a mean under 0.06%.
 
