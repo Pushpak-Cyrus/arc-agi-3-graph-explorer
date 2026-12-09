@@ -1,0 +1,49 @@
+You are writing a compact heuristic for an offline visual-puzzle evaluation. Use only the Level 1 description below; do not infer facts from another level or game.
+
+TEXT FORMAT:
+The input is compact text: colour-grouped four-connected objects encoded as cN/sS/bWxH/dx,dy@positions. Bboxes are inclusive; centroids are offsets from bbox origins. Actions use IDs, and clicks are 6xy. Sections describe the start inventory, winning action sequence, components before and after the final action, and observed changes. Coordinates use the documented Base64URL alphabet. The text contains no raw pixel dump and no goal interpretation.
+
+Return exactly one JSON object with these fields:
+1. goal: one sentence stating the observed goal, without extra claims.
+2. code: Python source defining h(objects) -> float, where lower means closer to the stated goal. It may import math only and use only object fields colour, size, bbox, centroid. Do not use eval, exec, file, process, network, or environment access. Return finite numbers.
+3. confidence: a number from 0 to 1.
+Use temperature 0. No markdown fences or additional keys.
+
+GAME: sp80
+LEVEL 1 DESCRIPTION:
+game=sp80 level=1
+x=column,y=row; inclusive bbox; centroid=origin+offset.
+cN/sS/bWxH/dx,dy@positions; Base64URL x then y chars; 4-neighbour equal-colour.
+Start:
+c1/s256/b64x4/d31.5,1.5@0y
+c4/s12/b4x3/d1.5,1@a1
+c6/s16/b4x4/d1.5,1.5@a4
+c9/s80/b20x4/d9.5,1.5@CG
+c11/s80/b12x8/d5.5,3.9@Gqeq
+c12/s3508/b64x59/d31.59,28.31@01
+c14/s64/b64x1/d31.5,0@00
+Actions (6xy=click; other tokens are action IDs): 4 4 4 5
+Before final (apply +/- to prior inventory):
++c0/s6/b6x1/d2.5,0@w0
+-c9/s80/b20x4/d9.5,1.5@CG
++c9/s80/b20x4/d9.5,1.5@OG
++c12/s3508/b64x59/d31.32,28.31@01
+-c12/s3508/b64x59/d31.59,28.31@01
++c14/s58/b58x1/d28.5,0@00
+-c14/s64/b64x1/d31.5,0@00
+After final (apply +/- to prior inventory):
+-c0/s6/b6x1/d2.5,0@w0
++c0/s9/b9x1/d4,0@t0
+-c6/s16/b4x4/d1.5,1.5@a4
++c6/s464/b28x52/d13.78,24.26@K4
++c8/s80/b20x4/d9.5,1.5@OG
+-c9/s80/b20x4/d9.5,1.5@OG
+-c11/s80/b12x8/d5.5,3.9@Gqeq
++c12/s736/b20x40/d9.5,18.11@OK
++c12/s1000/b24x59/d14.64,26.07@e1
++c12/s1324/b36x59/d11.7,25.19@01
+-c12/s3508/b64x59/d31.32,28.31@01
++c13/s80/b12x8/d5.5,3.9@Gqeq
++c14/s55/b55x1/d27,0@00
+-c14/s58/b58x1/d28.5,0@00
+Changes: moved:none;appeared:0x1,12x2,14x1,6x1;disappeared:0x1,14x1,6x1;recolour:11>13x2,9>8x1;overlap-cell-evidence:1

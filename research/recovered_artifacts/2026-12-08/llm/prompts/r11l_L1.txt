@@ -1,0 +1,64 @@
+You are writing a compact heuristic for an offline visual-puzzle evaluation. Use only the Level 1 description below; do not infer facts from another level or game.
+
+TEXT FORMAT:
+The input is compact text: colour-grouped four-connected objects encoded as cN/sS/bWxH/dx,dy@positions. Bboxes are inclusive; centroids are offsets from bbox origins. Actions use IDs, and clicks are 6xy. Sections describe the start inventory, winning action sequence, components before and after the final action, and observed changes. Coordinates use the documented Base64URL alphabet. The text contains no raw pixel dump and no goal interpretation.
+
+Return exactly one JSON object with these fields:
+1. goal: one sentence stating the observed goal, without extra claims.
+2. code: Python source defining h(objects) -> float, where lower means closer to the stated goal. It may import math only and use only object fields colour, size, bbox, centroid. Do not use eval, exec, file, process, network, or environment access. Return finite numbers.
+3. confidence: a number from 0 to 1.
+Use temperature 0. No markdown fences or additional keys.
+
+GAME: r11l
+LEVEL 1 DESCRIPTION:
+game=r11l level=1
+x=column,y=row; inclusive bbox; centroid=origin+offset.
+cN/sS/bWxH/dx,dy@positions; Base64URL x then y chars; 4-neighbour equal-colour.
+Start:
+c0/s12/b5x5/d2,2@5Y
+c0/s64/b1x64/d0,31.5@00
+c1/s1/b1x1/d0,0@9cAdBeDhEiFjJnLqMrNsOt
+c1/s2/b1x2/d0,0.5@CfKoPu
+c2/s37/b7x12/d2.3,8.14@1q
+c2/s134/b10x18/d5.25,6.75@s0
+c2/s227/b24x16/d14.2,9.78@em
+c2/s240/b51x10/d22.97,2.4@10
+c3/s12/b5x5/d2,2@Pv
+c5/s3318/b63x64/d29.54,32.22@10
+c6/s1/b1x1/d0,0@Hl
+c15/s1/b1x1/d0,0@cIeIbJfJaKgKaMgMbNfNcOeO7aRx
+c15/s20/b5x5/d2,2@Fj
+Actions (6xy=click; other tokens are action IDs): 6Hl 6Mr 6Ou 6Pv 6cI 6Wc 6Tm 6Sr 6Ru 6Rv 6eI 6Xc 6Um 6bJ 6Wd 6Tn 6Ss 6fJ 6Yd 6Un 6aK 6Vd 6gK 6aM 6Ve 6gM 6Ye 6bN 6Wf 6To 6fN 6Yf 6Uo 6cO 6Rx 6TW 6XS 6YQ 6ZQ 6N2 6sv 6x6 63y 6cN 6WS 60t 60u 6cI
+Before final (apply +/- to prior inventory):
++c0/s7/b4x4/d1.43,1.57@VR
+-c0/s12/b5x5/d2,2@5Y
++c0/s14/b1x14/d0,6.5@0o
+-c0/s64/b1x64/d0,31.5@00
+-c1/s1/b1x1/d0,0@9cAdBeDhEiFjJnLqMrNsOt
+-c1/s2/b1x2/d0,0.5@CfKoPu
++c3/s10/b4x5/d1.3,1.9@bM
+-c3/s12/b5x5/d2,2@Pv
+-c5/s3318/b63x64/d29.54,32.22@10
++c5/s3395/b64x64/d29.79,32.46@00
+-c6/s1/b1x1/d0,0@Hl
++c6/s1/b1x1/d0,0@ZQ
+-c15/s1/b1x1/d0,0@bNeO7aRx
+-c15/s20/b5x5/d2,2@Fj
++c15/s21/b5x5/d1.9,2.1@XO
+After final (apply +/- to prior inventory):
++c0/s1/b1x1/d0,0@fJgKgMfNcOeO
+-c0/s7/b4x4/d1.43,1.57@VR
++c0/s9/b5x3/d2,1.44@aG
++c0/s13/b1x13/d0,6@0p
+-c0/s14/b1x14/d0,6.5@0o
++c3/s7/b4x3/d1.71,0.71@aO
+-c3/s10/b4x5/d1.3,1.9@bM
++c5/s1/b1x1/d0,0@eJeN
+-c5/s3395/b64x64/d29.79,32.46@00
++c5/s3400/b64x64/d29.76,32.5@00
+-c6/s1/b1x1/d0,0@ZQ
++c6/s1/b1x1/d0,0@cL
+-c15/s1/b1x1/d0,0@cIeIbJfJaKgKaMgMfNcO
++c15/s20/b5x5/d2,2@aJ
+-c15/s21/b5x5/d1.9,2.1@XO
+Changes: moved:none;appeared:0x2,15x1,3x1;disappeared:0x2,15x2,3x1,6x1;recolour:15>0x6,15>5x2,15>6x1;overlap-cell-evidence:3

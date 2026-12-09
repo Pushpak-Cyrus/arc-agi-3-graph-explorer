@@ -1,0 +1,163 @@
+{
+  "backend": "local",
+  "candidate_dir": "research\\goal_eval\\candidates_llm_local",
+  "results": [
+    {
+      "game_id": "cd82",
+      "status": "generated",
+      "model": "qwen3.5:4b",
+      "prompt_tokens": 953,
+      "completion_tokens": 148,
+      "tokens_incurred_this_run": 1101,
+      "cache_hit": false,
+      "thinking_stripped": false,
+      "error": null
+    },
+    {
+      "game_id": "lf52",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "prompt_tokens": 1487,
+      "completion_tokens": 153,
+      "tokens_incurred_this_run": 1640,
+      "cache_hit": false,
+      "thinking_stripped": false,
+      "error": "ValueError: h must have the signature h(objects)"
+    },
+    {
+      "game_id": "lp85",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "prompt_tokens": 1470,
+      "completion_tokens": 314,
+      "tokens_incurred_this_run": 1784,
+      "cache_hit": false,
+      "thinking_stripped": false,
+      "error": "ValueError: h must have the signature h(objects)"
+    },
+    {
+      "game_id": "ls20",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "prompt_tokens": 1541,
+      "completion_tokens": 439,
+      "tokens_incurred_this_run": 1980,
+      "cache_hit": false,
+      "thinking_stripped": false,
+      "error": "ValueError: Confidence must be a number from 0 to 1"
+    },
+    {
+      "game_id": "r11l",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "prompt_tokens": 1560,
+      "completion_tokens": 134,
+      "tokens_incurred_this_run": 1694,
+      "cache_hit": false,
+      "thinking_stripped": false,
+      "error": "ValueError: h must have the signature h(objects)"
+    },
+    {
+      "game_id": "sp80",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "prompt_tokens": 1092,
+      "completion_tokens": 391,
+      "tokens_incurred_this_run": 1483,
+      "cache_hit": false,
+      "thinking_stripped": false,
+      "error": "RuntimeError: Candidate subprocess failed: Traceback (most recent call last):\n  File \"<string>\", line 34, in <module>\n  File \"<candidate>\", line 7, in h\nKeyError: 'id'"
+    },
+    {
+      "game_id": "tn36",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "prompt_tokens": 1529,
+      "completion_tokens": 151,
+      "tokens_incurred_this_run": 1680,
+      "cache_hit": false,
+      "thinking_stripped": false,
+      "error": "ValueError: h must have the signature h(objects)"
+    },
+    {
+      "game_id": "tu93",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "prompt_tokens": 1033,
+      "completion_tokens": 406,
+      "tokens_incurred_this_run": 1439,
+      "cache_hit": false,
+      "thinking_stripped": false,
+      "error": "RuntimeError: Candidate subprocess failed: Traceback (most recent call last):\n  File \"<string>\", line 34, in <module>\n  File \"<candidate>\", line 8, in h\nKeyError: 'id'"
+    },
+    {
+      "game_id": "vc33",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "prompt_tokens": 1387,
+      "completion_tokens": 632,
+      "tokens_incurred_this_run": 2019,
+      "cache_hit": false,
+      "thinking_stripped": false,
+      "error": "RuntimeError: Candidate subprocess failed: Traceback (most recent call last):\n  File \"<string>\", line 36, in <module>\nValueError: h(objects) must return finite floats"
+    }
+  ],
+  "invalid_code_games": [
+    "lf52",
+    "lp85",
+    "ls20",
+    "r11l",
+    "sp80",
+    "tn36",
+    "tu93",
+    "vc33"
+  ],
+  "no_code_block_games": [],
+  "token_usage_by_game": {
+    "cd82": {
+      "prompt_tokens": 953,
+      "completion_tokens": 148,
+      "tokens_incurred_this_run": 1101
+    },
+    "lf52": {
+      "prompt_tokens": 1487,
+      "completion_tokens": 153,
+      "tokens_incurred_this_run": 1640
+    },
+    "lp85": {
+      "prompt_tokens": 1470,
+      "completion_tokens": 314,
+      "tokens_incurred_this_run": 1784
+    },
+    "ls20": {
+      "prompt_tokens": 1541,
+      "completion_tokens": 439,
+      "tokens_incurred_this_run": 1980
+    },
+    "r11l": {
+      "prompt_tokens": 1560,
+      "completion_tokens": 134,
+      "tokens_incurred_this_run": 1694
+    },
+    "sp80": {
+      "prompt_tokens": 1092,
+      "completion_tokens": 391,
+      "tokens_incurred_this_run": 1483
+    },
+    "tn36": {
+      "prompt_tokens": 1529,
+      "completion_tokens": 151,
+      "tokens_incurred_this_run": 1680
+    },
+    "tu93": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 406,
+      "tokens_incurred_this_run": 1439
+    },
+    "vc33": {
+      "prompt_tokens": 1387,
+      "completion_tokens": 632,
+      "tokens_incurred_this_run": 2019
+    }
+  }
+}

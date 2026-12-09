@@ -1,0 +1,20 @@
+{
+  "timestamp_utc": "2026-11-15T18:24:00.052520+00:00",
+  "game_id": "cd82",
+  "input_file": "cd82_L1.txt",
+  "backend": "local",
+  "model": "qwen3.5:4b",
+  "prompt_sha256": "6e6a9686eafad600508c23cea65ef5e5c720def87804d734d22b4e2fc6aad804",
+  "prompt": "You are writing a compact heuristic for an offline visual-puzzle evaluation. Use only the Level 1 description below; do not infer facts from another level or game.\n\nTEXT FORMAT:\nThe input is compact text: colour-grouped four-connected objects encoded as cN/sS/bWxH/dx,dy@positions. Bboxes are inclusive; centroids are offsets from bbox origins. Actions use IDs, and clicks are 6xy. Sections describe the start inventory, winning action sequence, components before and after the final action, and observed changes. Coordinates use the documented Base64URL alphabet. The text contains no raw pixel dump and no goal interpretation.\n\nReturn exactly one JSON object with these fields:\n1. goal: one sentence stating the observed goal, without extra claims.\n2. code: Python source defining h(objects) -> float, where lower means closer to the stated goal. It may import math only and use only object fields colour, size, bbox, centroid. Do not use eval, exec, file, process, network, or environment access. Return finite numbers.\n3. confidence: a number from 0 to 1.\nUse temperature 0. No markdown fences or additional keys.\n\nGAME: cd82\nLEVEL 1 DESCRIPTION:\ngame=cd82 level=1\nx=column,y=row; inclusive bbox; centroid=origin+offset.\ncN/sS/bWxH/dx,dy@positions; Base64URL x then y chars; 4-neighbour equal-colour.\nStart:\nc0/s5/b5x1/d2,0@f7\nc0/s9/b3x3/d1,1@a3\nc0/s50/b10x5/d4.5,2@33\nc0/s100/b10x10/d4.5,4.5@RY\nc2/s30/b14x9/d6.5,2.4@PO\nc3/s359/b46x9/d22.53,3.96@I0\nc4/s16/b5x5/d2,2@Z2f2\nc4/s64/b64x1/d31.5,0@0_\nc4/s68/b18x18/d12.26,12.26@00\nc5/s156/b16x16/d7.5,7.5@00\nc5/s3080/b64x54/d32.71,27.88@09\nc15/s9/b3x3/d1,1@g3\nc15/s50/b10x5/d4.5,2@38\nc15/s84/b12x7/d5.5,3@QP\nActions (6xy=click; other tokens are action IDs): 3 2 2 4 5\nBefore final (apply +/- to prior inventory):\n-c2/s30/b14x9/d6.5,2.4@PO\n+c2/s30/b14x9/d6.5,5.6@Pj\n+c4/s61/b61x1/d30,0@0_\n-c4/s64/b64x1/d31.5,0@0_\n-c5/s3080/b64x54/d32.71,27.88@09\n+c5/s3083/b64x55/d32.74,27.1@09\n-c15/s84/b12x7/d5.5,3@QP\n+c15/s84/b12x7/d5.5,3@Qk\nAfter final (apply +/- to prior inventory):\n+c0/s50/b10x5/d4.5,2@RY\n-c0/s100/b10x10/d4.5,4.5@RY\n+c15/s50/b10x5/d4.5,2@Rd\nChanges: moved:none;appeared:0x1,15x1;disappeared:0x1;recolour:none;overlap-cell-evidence:0\n",
+  "prompt_tokens": 953,
+  "completion_tokens": 148,
+  "tokens_incurred_this_run": 1101,
+  "cache_hit": false,
+  "thinking_stripped": false,
+  "status": "generated",
+  "response": "{\n  \"goal\": \"Move the object with colour 15 from position QP to position RY\",\n  \"code\": \"import math\\ndef h(objects):\\n    target_pos = (4.5, 2)\\n    target_col = 4\\n    target_row = 2\\n    for obj in objects:\\n        if obj['colour'] == 15:\\n            cx, cy = obj['centroid'][0], obj['centroid'][1]\\n            dist = math.sqrt((cx - target_col)**2 + (cy - target_row)**2)\\n            return dist\\n    return float('inf')\",\n  \"confidence\": 0.95\n}",
+  "candidate_file": "h_cd82.py",
+  "goal": "Move the object with colour 15 from position QP to position RY",
+  "confidence": 0.95,
+  "sandbox_validated_states": 115
+}

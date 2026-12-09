@@ -1,0 +1,225 @@
+{
+  "recovered_utc": "2026-12-08",
+  "repository": "C:\\Users\\ASUS\\OneDrive\\Documents\\ARC-AGI-3-Kaggle-Starter",
+  "objects": {
+    "llm_source": "98bb58f8346e1f0e224127daf8560b27701a3a7a",
+    "llm_readme": "dc229f98fcb4cc7c7d4e840d67c85f540377de76",
+    "llm_run_log": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+    "llm_run_summary": "333274cf0c12cd0d9e239cc292c10a81649fa960",
+    "mb_source": "83676ae2145902b4497a94bb8e71cef696c1e666",
+    "mb_results": "83d922d6226a32e27e2401a81cc1062fd7ebc9d5",
+    "mb_readme": "91e7bcb7280d29c744a7415606222eca69b87269"
+  },
+  "files": [
+    {
+      "path": "sources/tools_llm_heuristic.py",
+      "kind": "llm_source",
+      "git_object": "98bb58f8346e1f0e224127daf8560b27701a3a7a",
+      "sha256": "103be79ea9000ec01c6b61790a08584e1224bb61328c1abef03c60d255e10808",
+      "bytes": 21403
+    },
+    {
+      "path": "sources/tools_mb_predictor.py",
+      "kind": "mb_source",
+      "git_object": "83676ae2145902b4497a94bb8e71cef696c1e666",
+      "sha256": "53a37c609b37dc3b88fc75780a6b692d1720285a4ccf86d054d0fd3c7fc044c9",
+      "bytes": 30871
+    },
+    {
+      "path": "sources/llm_pipeline_README.md",
+      "kind": "llm_readme",
+      "git_object": "dc229f98fcb4cc7c7d4e840d67c85f540377de76",
+      "sha256": "1db471a62d3bb1ad877da4b849b97e96ff65f0f3bb8cc85670c6839801784002",
+      "bytes": 3512
+    },
+    {
+      "path": "llm/runs_all.jsonl",
+      "kind": "llm_run_log",
+      "git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "sha256": "d670f50c9d6319a35e2397f4243a884cf28ee8f3dc73926d51cf5afbf8f86154",
+      "bytes": 100083
+    },
+    {
+      "path": "llm/summary.json",
+      "kind": "llm_run_summary",
+      "git_object": "333274cf0c12cd0d9e239cc292c10a81649fa960",
+      "sha256": "584e42c18cc479ff16bbc1a3683e53e142930a4ed8f0660ed30a71f9a171c83f",
+      "bytes": 4642
+    },
+    {
+      "path": "mushroom_body/results.json",
+      "kind": "mb_results",
+      "git_object": "83d922d6226a32e27e2401a81cc1062fd7ebc9d5",
+      "sha256": "73d0564e8279ef8af54bbd1a1b9fc966d0cafbc6e0417868176050e0852eb480",
+      "bytes": 58214
+    },
+    {
+      "path": "mushroom_body/README.md",
+      "kind": "mb_readme",
+      "git_object": "91e7bcb7280d29c744a7415606222eca69b87269",
+      "sha256": "693f9215cfed0a84efcd3206cf85dac875281da05dd06391a12131a604787386",
+      "bytes": 5531
+    },
+    {
+      "path": "llm/prompts/cd82_L1.txt",
+      "kind": "prompt extracted from run log",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "sha256": "6e6a9686eafad600508c23cea65ef5e5c720def87804d734d22b4e2fc6aad804",
+      "bytes": 2190
+    },
+    {
+      "path": "llm/responses/cd82.json",
+      "kind": "latest recorded non-backend-unavailable request/response record",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "status": "generated",
+      "model": "qwen3.5:4b",
+      "timestamp_utc": "2026-11-15T18:24:00.052520+00:00",
+      "sha256": "0e29ecdf79c1a9bf9bf8745e0171df201e413c1055cdd1e6267d5a21c36ae174"
+    },
+    {
+      "path": "llm/prompts/lf52_L1.txt",
+      "kind": "prompt extracted from run log",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "sha256": "b34179d73bab5a6a5906a0b3fe05f1edfd6137d3dfd6844e53360ebaa7cbc01c",
+      "bytes": 2871
+    },
+    {
+      "path": "llm/responses/lf52.json",
+      "kind": "latest recorded non-backend-unavailable request/response record",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "timestamp_utc": "2026-11-15T18:24:10.016162+00:00",
+      "sha256": "2ec2ce5871731c2b437f59d583b41aee0d4bd72a77d0a23129e362394ac119fe"
+    },
+    {
+      "path": "llm/prompts/lp85_L1.txt",
+      "kind": "prompt extracted from run log",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "sha256": "ce946af46ff916bd7e64f5aa801b7d151f8038b112a5fb202a4798cb92c8fcec",
+      "bytes": 2843
+    },
+    {
+      "path": "llm/responses/lp85.json",
+      "kind": "latest recorded non-backend-unavailable request/response record",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "timestamp_utc": "2026-11-15T18:24:23.322929+00:00",
+      "sha256": "fe359a0310c16e1ad43f66465b83a54b44cca446ec640f65c5d84eb344ea8b5e"
+    },
+    {
+      "path": "llm/prompts/ls20_L1.txt",
+      "kind": "prompt extracted from run log",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "sha256": "a8358dba7ac727987dc25239b6965aa237773270f6482f952b88b50e866e7753",
+      "bytes": 2869
+    },
+    {
+      "path": "llm/responses/ls20.json",
+      "kind": "latest recorded non-backend-unavailable request/response record",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "timestamp_utc": "2026-11-15T18:24:46.957854+00:00",
+      "sha256": "1d41f53c26c9c6df69bd7ad4202beeb2d282d23496c5166f1e62ec5d9d2c801b"
+    },
+    {
+      "path": "llm/prompts/r11l_L1.txt",
+      "kind": "prompt extracted from run log",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "sha256": "0037fe7cdce03ac87e59aea771f5198f4929cb3b93a1699c942ba6e6af7a554b",
+      "bytes": 2906
+    },
+    {
+      "path": "llm/responses/r11l.json",
+      "kind": "latest recorded non-backend-unavailable request/response record",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "timestamp_utc": "2026-11-15T18:25:18.780719+00:00",
+      "sha256": "9a71a23eb8d3138485c405fafce34bd9db9577f74f43342943c432d907c68716"
+    },
+    {
+      "path": "llm/prompts/sp80_L1.txt",
+      "kind": "prompt extracted from run log",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "sha256": "8c2462564134f5c31d31cec92152dcb57f85ff35924db43f039ed00e6a37640f",
+      "bytes": 2347
+    },
+    {
+      "path": "llm/responses/sp80.json",
+      "kind": "latest recorded non-backend-unavailable request/response record",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "timestamp_utc": "2026-11-15T18:25:28.092769+00:00",
+      "sha256": "e7b5080c41eb698666c6e75e6bef33adf26c649bb439c80477d302dd1d672d31"
+    },
+    {
+      "path": "llm/prompts/tn36_L1.txt",
+      "kind": "prompt extracted from run log",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "sha256": "a4f543896c5e98be767f8f8af397f3b55922aa67f9fe87e94b9ff9d374504352",
+      "bytes": 2895
+    },
+    {
+      "path": "llm/responses/tn36.json",
+      "kind": "latest recorded non-backend-unavailable request/response record",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "timestamp_utc": "2026-11-15T18:25:57.297344+00:00",
+      "sha256": "7e5a2bf3f8182e2f09c1bff9d440c254cdd60aba7cbba06e53e18c2d8840b246"
+    },
+    {
+      "path": "llm/prompts/tu93_L1.txt",
+      "kind": "prompt extracted from run log",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "sha256": "c19faf60d27c822664c8e6fa8cb8ec68838dc2219b69f9db99cf66b6e6ada374",
+      "bytes": 2327
+    },
+    {
+      "path": "llm/responses/tu93.json",
+      "kind": "latest recorded non-backend-unavailable request/response record",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "timestamp_utc": "2026-11-15T18:26:19.876281+00:00",
+      "sha256": "d2b325af7b2a378ae30103c2db3225129053034bf4a9660871224d8112b265d1"
+    },
+    {
+      "path": "llm/prompts/vc33_L1.txt",
+      "kind": "prompt extracted from run log",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "sha256": "708b07c6be01114a2edf53ac35d24aa11e42cdbf638e21ed7dfa2b60f3e968cb",
+      "bytes": 2685
+    },
+    {
+      "path": "llm/responses/vc33.json",
+      "kind": "latest recorded non-backend-unavailable request/response record",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "status": "invalid_code",
+      "model": "qwen3.5:4b",
+      "timestamp_utc": "2026-11-15T18:26:56.143087+00:00",
+      "sha256": "b6d25c2d665683a6bf8c0275d8cbaeaf08172fd240c5486d166d10081afc09cc"
+    },
+    {
+      "path": "llm/responses/cd82_candidate.py",
+      "kind": "code extracted from raw response",
+      "source_git_object": "eb91bed7c5c9f574d81dd727719a033d4cb117e5",
+      "sha256": "5af6d3fe49bbeb609d76ece6abb723ee30ede64e363d97d9613966b79120219a"
+    },
+    {
+      "path": "mushroom_body/per_game.csv",
+      "kind": "reconstructed CSV from recovered results.json (fields preserved)",
+      "source_git_object": "83d922d6226a32e27e2401a81cc1062fd7ebc9d5",
+      "sha256": "1db393581e78c0e472ee823d69366891177de38a3914e3d929dc8c48865c984b"
+    },
+    {
+      "path": "README.md",
+      "kind": "recovery notes",
+      "sha256": "e3a0ec02869304637c3ffac82ec8eb9226c2736e94ff73f135420ce3b8632936"
+    }
+  ]
+}

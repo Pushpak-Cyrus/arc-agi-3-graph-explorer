@@ -1,0 +1,71 @@
+You are writing a compact heuristic for an offline visual-puzzle evaluation. Use only the Level 1 description below; do not infer facts from another level or game.
+
+TEXT FORMAT:
+The input is compact text: colour-grouped four-connected objects encoded as cN/sS/bWxH/dx,dy@positions. Bboxes are inclusive; centroids are offsets from bbox origins. Actions use IDs, and clicks are 6xy. Sections describe the start inventory, winning action sequence, components before and after the final action, and observed changes. Coordinates use the documented Base64URL alphabet. The text contains no raw pixel dump and no goal interpretation.
+
+Return exactly one JSON object with these fields:
+1. goal: one sentence stating the observed goal, without extra claims.
+2. code: Python source defining h(objects) -> float, where lower means closer to the stated goal. It may import math only and use only object fields colour, size, bbox, centroid. Do not use eval, exec, file, process, network, or environment access. Return finite numbers.
+3. confidence: a number from 0 to 1.
+Use temperature 0. No markdown fences or additional keys.
+
+GAME: ls20
+LEVEL 1 DESCRIPTION:
+game=ls20 level=1
+x=column,y=row; inclusive bbox; centroid=origin+offset.
+cN/sS/bWxH/dx,dy@positions; Base64URL x then y chars; 4-neighbour equal-colour.
+Start:
+c0/s3/b2x2/d0.33,0.67@LV
+c1/s1/b1x1/d0,0@KWLX
+c3/s892/b40x42/d21.1,26.55@E8
+c4/s100/b10x15/d5.75,8.25@OU
+c4/s2509/b64x64/d33.2,27.35@00
+c5/s43/b7x7/d2.98,3.02@X9
+c5/s76/b10x10/d4.61,4.61@1r
+c5/s112/b52x4/d26.14,1.5@Cy
+c5/s208/b4x52/d1.5,25.5@00
+c8/s4/b2x2/d0.5,0.5@uzxz-z
+c9/s1/b1x1/d0,0@ZD
+c9/s4/b2x2/d0.5,0.5@7x
+c9/s5/b3x3/d1.4,0.6@ZB
+c9/s15/b5x3/d2,1@Yl
+c9/s20/b6x6/d1.7,1.7@3t
+c11/s84/b42x2/d20.5,0.5@Dz
+c12/s10/b5x2/d2,0.5@Yj
+Actions (6xy=click; other tokens are action IDs): 3 3 3 1 1 1 1 4 4 4 1 1 1
+Before final (apply +/- to prior inventory):
++c3/s22/b11x2/d5,0.5@Dz
++c3/s27/b9x9/d4,3.26@W8
++c3/s870/b40x30/d21.08,16.02@EK
+-c3/s892/b40x42/d21.1,26.55@E8
++c5/s38/b7x7/d2.97,2.63@X9
+-c5/s43/b7x7/d2.98,3.02@X9
++c5/s76/b10x10/d4.39,4.61@1r
+-c5/s76/b10x10/d4.61,4.61@1r
+-c9/s4/b2x2/d0.5,0.5@7x
++c9/s4/b2x2/d0.5,0.5@3x
+-c9/s15/b5x3/d2,1@Yl
++c9/s15/b5x3/d2,1@YH
+-c9/s20/b6x6/d1.7,1.7@3t
++c9/s20/b6x6/d3.3,1.7@3t
++c11/s62/b31x2/d15,0.5@Oz
+-c11/s84/b42x2/d20.5,0.5@Dz
+-c12/s10/b5x2/d2,0.5@Yj
++c12/s10/b5x2/d2,0.5@YF
+After final (apply +/- to prior inventory):
+-c3/s22/b11x2/d5,0.5@Dz
++c3/s24/b12x2/d5.5,0.5@Dz
+-c3/s27/b9x9/d4,3.26@W8
+-c3/s870/b40x30/d21.08,16.02@EK
++c3/s917/b40x42/d21.13,26.89@E8
++c5/s24/b7x7/d3,3@X9
+-c5/s38/b7x7/d2.97,2.63@X9
+-c9/s1/b1x1/d0,0@ZD
+-c9/s5/b3x3/d1.4,0.6@ZB
+-c9/s15/b5x3/d2,1@YH
++c9/s15/b5x3/d2,1@YC
++c11/s60/b30x2/d14.5,0.5@Pz
+-c11/s62/b31x2/d15,0.5@Oz
+-c12/s10/b5x2/d2,0.5@YF
++c12/s10/b5x2/d2,0.5@YA
+Changes: moved:1x1,12x1,9x1;appeared:11x1,3x2,5x1;disappeared:1x1,11x1,3x3,5x1,9x1;recolour:9>1x1;overlap-cell-evidence:5
