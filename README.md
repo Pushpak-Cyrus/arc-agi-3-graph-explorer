@@ -2,6 +2,8 @@
 
 A research prototype for [ARC-AGI-3](https://arxiv.org/abs/2603.24621): an agent that learns to play unseen interactive grid games by building a graph of the states it has observed and searching it systematically, with no per-game or per-level strategies.
 
+Evidence archive: https://doi.org/10.5281/zenodo.24982382
+
 **Status: finished research prototype, with negative results.** The agent solves the first level in 5 of 25 local games, usually inefficiently. It does not generalise, and this repository is mainly an honest record of what was built, what the diagnostics showed, and what went wrong.
 
 > These results come from 25 cached game layouts, one seed each, run locally. They are not online competition results and give no evidence of generalisation to unseen layouts.
