@@ -2,6 +2,8 @@
 
 A research prototype for [ARC-AGI-3](https://arxiv.org/abs/2603.24621): an agent that learns to play unseen interactive grid games by building a graph of the states it has observed and searching it systematically, with no per-game or per-level strategies.
 
+Evidence archive: https://doi.org/10.5281/zenodo.24982382
+
 **Status: finished research prototype, with negative results.** The agent solves the first level in 5 of 25 local games, usually inefficiently. It does not generalise, and this repository is mainly an honest record of what was built, what the diagnostics showed, and what went wrong.
 
 > These results come from 25 cached game layouts, one seed each, run locally. They are not online competition results and give no evidence of generalisation to unseen layouts.
@@ -21,7 +23,7 @@ A research prototype for [ARC-AGI-3](https://arxiv.org/abs/2603.24621): an agent
 
 ## Results at a glance
 
-Final paired runs: seed 0, fresh memory for every game, 5,000 actions per game (RESET actions count). Both runs used the same source snapshot (HEAD `c5fe794`, working tree not clean; source hashes are recorded in `research/system2/BUILDS.md`).
+Final paired runs: seed 0, fresh memory for every game, 5,000 actions per game (RESET actions count). The flag-on run used commit `5a70a692278e11b90afc836430c934ae1263f3b1` (tag `cyrus-final-2026-11-06`). The flag-off run artifact did not record its commit. The build ledger reconstructs its source state as `edd9495ad0f6289ff24239229611718417a7ce26` (tag `cyrus-baseline-2026-11-08`), rebuilt from the recorded `c5fe794` source plus uncommitted changes. `c5fe794` alone is therefore not the complete baseline source identity. The available run records do not establish that both conditions used the same commit.
 
 | Setting | Levels solved (of 25 games) | Mean scorecard |
 |---|---:|---:|
