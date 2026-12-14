@@ -141,8 +141,11 @@ Runs are deterministic: two runs of the same code at seed 0 gave matching result
 
 ## License
 
-There is no project-wide license yet. The vendored `vendor/ARC-AGI-3-Agents/` is MIT-licensed and keeps its own `LICENSE` file. Add a license before reusing this code.
+## License
 
+The code in this repository is released under the MIT License (see `LICENSE`).
+The vendored `vendor/ARC-AGI-3-Agents/` is also MIT-licensed and keeps its own
+`LICENSE` file. The raw evidence archive on Zenodo is released under CC BY 4.0.
 ---
 
 Built by Pushpak as an independent research project. Detailed run history is in [`research/system2/BUILDS.md`](research/system2/BUILDS.md).
