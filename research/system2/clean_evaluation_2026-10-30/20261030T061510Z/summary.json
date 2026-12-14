@@ -1,0 +1,426 @@
+{
+  "created_utc": "2026-10-30T06:15:55.924022+00:00",
+  "games": [
+    "ar25"
+  ],
+  "development_games": [
+    "ar25",
+    "cn04",
+    "dc22",
+    "ls20",
+    "re86"
+  ],
+  "held_out_games": [],
+  "seeds_evaluated": [
+    0
+  ],
+  "layout_hashes_seeds_0_to_4": {
+    "ar25": {
+      "0": "a874bc9fd78ac5c3e729c15cc2d3afbaa52271847177d5e8580e87af2b4b83b6",
+      "1": "a874bc9fd78ac5c3e729c15cc2d3afbaa52271847177d5e8580e87af2b4b83b6",
+      "2": "a874bc9fd78ac5c3e729c15cc2d3afbaa52271847177d5e8580e87af2b4b83b6",
+      "3": "a874bc9fd78ac5c3e729c15cc2d3afbaa52271847177d5e8580e87af2b4b83b6",
+      "4": "a874bc9fd78ac5c3e729c15cc2d3afbaa52271847177d5e8580e87af2b4b83b6"
+    }
+  },
+  "unique_layouts_per_game": {
+    "ar25": 1
+  },
+  "effective_layout_n": {
+    "min": 1,
+    "max": 1
+  },
+  "action_budget": 200,
+  "fresh_memory_per_run": true,
+  "relational_planner_enabled": false,
+  "local_llm_enabled": false,
+  "summary": {
+    "conditions": {
+      "takeover_off_ranking_off": {
+        "games": 1,
+        "total_levels": 0,
+        "mean_levels_per_game": 0.0,
+        "scorecard_percentage": 0.0,
+        "scorecard_percentage_without_ar25": null,
+        "dev_mean_levels": 0.0,
+        "held_out_mean_levels": null,
+        "dev_scorecard_percentage": 0.0,
+        "held_out_scorecard_percentage": null
+      },
+      "takeover_on_ranking_off": {
+        "games": 1,
+        "total_levels": 0,
+        "mean_levels_per_game": 0.0,
+        "scorecard_percentage": 0.0,
+        "scorecard_percentage_without_ar25": null,
+        "dev_mean_levels": 0.0,
+        "held_out_mean_levels": null,
+        "dev_scorecard_percentage": 0.0,
+        "held_out_scorecard_percentage": null
+      },
+      "takeover_off_ranking_on": {
+        "games": 1,
+        "total_levels": 0,
+        "mean_levels_per_game": 0.0,
+        "scorecard_percentage": 0.0,
+        "scorecard_percentage_without_ar25": null,
+        "dev_mean_levels": 0.0,
+        "held_out_mean_levels": null,
+        "dev_scorecard_percentage": 0.0,
+        "held_out_scorecard_percentage": null
+      },
+      "takeover_on_ranking_on": {
+        "games": 1,
+        "total_levels": 0,
+        "mean_levels_per_game": 0.0,
+        "scorecard_percentage": 0.0,
+        "scorecard_percentage_without_ar25": null,
+        "dev_mean_levels": 0.0,
+        "held_out_mean_levels": null,
+        "dev_scorecard_percentage": 0.0,
+        "held_out_scorecard_percentage": null
+      }
+    },
+    "per_game": [
+      {
+        "game_id": "ar25",
+        "split": "dev",
+        "takeover_off_ranking_off_levels": 0,
+        "takeover_off_ranking_off_scorecard": 0.0,
+        "takeover_off_ranking_off_actions": 85,
+        "takeover_off_ranking_off_first_level_action": null,
+        "takeover_on_ranking_off_levels": 0,
+        "takeover_on_ranking_off_scorecard": 0.0,
+        "takeover_on_ranking_off_actions": 89,
+        "takeover_on_ranking_off_first_level_action": null,
+        "takeover_off_ranking_on_levels": 0,
+        "takeover_off_ranking_on_scorecard": 0.0,
+        "takeover_off_ranking_on_actions": 83,
+        "takeover_off_ranking_on_first_level_action": null,
+        "takeover_on_ranking_on_levels": 0,
+        "takeover_on_ranking_on_scorecard": 0.0,
+        "takeover_on_ranking_on_actions": 86,
+        "takeover_on_ranking_on_first_level_action": null
+      }
+    ]
+  },
+  "frame_change_baselines": {
+    "takeover_off_ranking_off": [
+      {
+        "game_id": "ar25",
+        "rows": 85,
+        "model_classification": {
+          "n": 47,
+          "accuracy": 1.0
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": 0.8723404255319149,
+          "online_majority": 0.8723404255319149,
+          "last_outcome_same_signature": 1.0,
+          "move_vs_click": 1.0
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": 0.8823529411764706,
+          "online_majority": 0.8705882352941177,
+          "last_outcome_same_signature": 1.0,
+          "move_vs_click": 1.0
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 47,
+            "brier": 0.03329812074048936
+          },
+          "always_changed": {
+            "n": 85,
+            "brier": 0.11764705882352941
+          },
+          "online_majority": {
+            "n": 84,
+            "brier": 0.10983750258313561
+          },
+          "last_outcome_same_signature": {
+            "n": 69,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 85,
+            "brier": 0.0
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 4,
+            "mean_probability": 0.13640875,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 2,
+            "mean_probability": 0.225,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 11,
+            "mean_probability": 0.75,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 26,
+            "mean_probability": 0.8438949615384617,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 4,
+            "mean_probability": 0.9022727500000001,
+            "observed_rate": 1.0
+          }
+        ]
+      }
+    ],
+    "takeover_on_ranking_off": [
+      {
+        "game_id": "ar25",
+        "rows": 89,
+        "model_classification": {
+          "n": 35,
+          "accuracy": 0.9428571428571428
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": 0.7714285714285715,
+          "online_majority": 0.7714285714285715,
+          "last_outcome_same_signature": 0.896551724137931,
+          "move_vs_click": 0.9428571428571428
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": 0.8426966292134831,
+          "online_majority": 0.8314606741573034,
+          "last_outcome_same_signature": 0.9315068493150684,
+          "move_vs_click": 0.9550561797752809
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 35,
+            "brier": 0.07811510253034286
+          },
+          "always_changed": {
+            "n": 89,
+            "brier": 0.15730337078651685
+          },
+          "online_majority": {
+            "n": 88,
+            "brier": 0.13928270109566845
+          },
+          "last_outcome_same_signature": {
+            "n": 73,
+            "brier": 0.0684931506849315
+          },
+          "move_vs_click": {
+            "n": 89,
+            "brier": 0.0449438202247191
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 4,
+            "mean_probability": 0.13640875,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 2,
+            "mean_probability": 0.225,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 15,
+            "mean_probability": 0.75,
+            "observed_rate": 0.9333333333333333
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 14,
+            "mean_probability": 0.8324829285714286,
+            "observed_rate": 0.9285714285714286
+          }
+        ]
+      }
+    ],
+    "takeover_off_ranking_on": [
+      {
+        "game_id": "ar25",
+        "rows": 83,
+        "model_classification": {
+          "n": 38,
+          "accuracy": 0.9736842105263158
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": 0.8947368421052632,
+          "online_majority": 0.8947368421052632,
+          "last_outcome_same_signature": 0.9428571428571428,
+          "move_vs_click": 0.9736842105263158
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": 0.9036144578313253,
+          "online_majority": 0.891566265060241,
+          "last_outcome_same_signature": 0.9714285714285714,
+          "move_vs_click": 0.9879518072289156
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 38,
+            "brier": 0.054670981375421056
+          },
+          "always_changed": {
+            "n": 83,
+            "brier": 0.0963855421686747
+          },
+          "online_majority": {
+            "n": 82,
+            "brier": 0.09223267054091275
+          },
+          "last_outcome_same_signature": {
+            "n": 70,
+            "brier": 0.02857142857142857
+          },
+          "move_vs_click": {
+            "n": 83,
+            "brier": 0.012048192771084338
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 1,
+            "mean_probability": 0.166667,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 2,
+            "mean_probability": 0.225,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 9,
+            "mean_probability": 0.7530864444444444,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 24,
+            "mean_probability": 0.8414682083333332,
+            "observed_rate": 0.9583333333333334
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 2,
+            "mean_probability": 0.9,
+            "observed_rate": 1.0
+          }
+        ]
+      }
+    ],
+    "takeover_on_ranking_on": [
+      {
+        "game_id": "ar25",
+        "rows": 86,
+        "model_classification": {
+          "n": 18,
+          "accuracy": 0.8333333333333334
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": 0.6666666666666666,
+          "online_majority": 0.6666666666666666,
+          "last_outcome_same_signature": 0.8666666666666667,
+          "move_vs_click": 0.8333333333333334
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": 0.872093023255814,
+          "online_majority": 0.8604651162790697,
+          "last_outcome_same_signature": 0.958904109589041,
+          "move_vs_click": 0.9534883720930233
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 20,
+            "brier": 0.13309355782315
+          },
+          "always_changed": {
+            "n": 86,
+            "brier": 0.12790697674418605
+          },
+          "online_majority": {
+            "n": 85,
+            "brier": 0.1173178239456512
+          },
+          "last_outcome_same_signature": {
+            "n": 73,
+            "brier": 0.0410958904109589
+          },
+          "move_vs_click": {
+            "n": 86,
+            "brier": 0.046511627906976744
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 1,
+            "mean_probability": 0.166667,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 2,
+            "mean_probability": 0.225,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 1,
+            "mean_probability": 0.666667,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 10,
+            "mean_probability": 0.7464286,
+            "observed_rate": 0.7
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 5,
+            "mean_probability": 0.8066666,
+            "observed_rate": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

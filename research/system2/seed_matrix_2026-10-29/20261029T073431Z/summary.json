@@ -1,0 +1,497 @@
+{
+  "created_utc": "2026-10-29T15:06:03.694167+00:00",
+  "games": [
+    "ar25",
+    "bp35",
+    "cd82",
+    "cn04",
+    "dc22",
+    "ft09",
+    "g50t",
+    "ka59",
+    "lf52",
+    "lp85",
+    "ls20",
+    "m0r0",
+    "r11l",
+    "re86",
+    "s5i5",
+    "sb26",
+    "sc25",
+    "sk48",
+    "sp80",
+    "su15",
+    "tn36",
+    "tr87",
+    "tu93",
+    "vc33",
+    "wa30"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "action_budget": 200,
+  "fresh_memory_per_run": true,
+  "summary": {
+    "per_game": [
+      {
+        "game_id": "ar25",
+        "system2_on_mean_levels": 1.0,
+        "system2_on_total_levels": 5,
+        "system2_on_mean_actions": 200.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 200.0
+      },
+      {
+        "game_id": "bp35",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 64.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 64.0
+      },
+      {
+        "game_id": "cd82",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 100.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 100.0
+      },
+      {
+        "game_id": "cn04",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 75.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 75.0
+      },
+      {
+        "game_id": "dc22",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 121.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 122.6
+      },
+      {
+        "game_id": "ft09",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 200.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 200.0
+      },
+      {
+        "game_id": "g50t",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 130.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 130.0
+      },
+      {
+        "game_id": "ka59",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 100.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 100.0
+      },
+      {
+        "game_id": "lf52",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 97.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 85.0
+      },
+      {
+        "game_id": "lp85",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 200.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 200.0
+      },
+      {
+        "game_id": "ls20",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 130.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 129.0
+      },
+      {
+        "game_id": "m0r0",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 151.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 151.0
+      },
+      {
+        "game_id": "r11l",
+        "system2_on_mean_levels": 0.6,
+        "system2_on_total_levels": 3,
+        "system2_on_mean_actions": 46.4,
+        "system2_off_mean_levels": 0.8,
+        "system2_off_total_levels": 4,
+        "system2_off_mean_actions": 45.6
+      },
+      {
+        "game_id": "re86",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 100.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 100.0
+      },
+      {
+        "game_id": "s5i5",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 50.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 50.0
+      },
+      {
+        "game_id": "sb26",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 200.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 200.0
+      },
+      {
+        "game_id": "sc25",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 120.4,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 143.6
+      },
+      {
+        "game_id": "sk48",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 200.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 200.0
+      },
+      {
+        "game_id": "sp80",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 30.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 30.0
+      },
+      {
+        "game_id": "su15",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 35.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 35.2
+      },
+      {
+        "game_id": "tn36",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 61.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 61.0
+      },
+      {
+        "game_id": "tr87",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 128.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 128.0
+      },
+      {
+        "game_id": "tu93",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 50.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 50.0
+      },
+      {
+        "game_id": "vc33",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 50.0,
+        "system2_off_mean_levels": 0.2,
+        "system2_off_total_levels": 1,
+        "system2_off_mean_actions": 59.4
+      },
+      {
+        "game_id": "wa30",
+        "system2_on_mean_levels": 0.0,
+        "system2_on_total_levels": 0,
+        "system2_on_mean_actions": 200.0,
+        "system2_off_mean_levels": 0.0,
+        "system2_off_total_levels": 0,
+        "system2_off_mean_actions": 200.0
+      }
+    ],
+    "totals": {
+      "system2_on": {
+        "runs": 125,
+        "total_levels": 8,
+        "mean_levels_per_game_seed": 0.064,
+        "mean_actions_per_run": 113.552
+      },
+      "system2_off": {
+        "runs": 125,
+        "total_levels": 5,
+        "mean_levels_per_game_seed": 0.04,
+        "mean_actions_per_run": 114.376
+      }
+    },
+    "prediction_baselines": {
+      "target": "Predict whether CYRUS selected action changes observed frame; all comparisons below use repeated-action prediction rows",
+      "matched_rows": 4330,
+      "system2_accuracy": 0.9508083140877598,
+      "same_action_last_outcome_accuracy": 0.912933025404157,
+      "same_state_random_candidate_accuracy": 0.9122401847575058,
+      "action_type_heuristic_accuracy": 0.8618937644341801,
+      "always_predict_changed_accuracy": 0.589838337182448,
+      "random_action_accuracy_all_prediction_rows": 0.9085529096801466,
+      "prior_match_subset": true
+    }
+  },
+  "reconstructed_scorecard_percentage": {
+    "method": "Reconstructed from arc_agi.scorecard.EnvironmentScoreCalculator and cached EnvironmentInfo.baseline_actions; each seed/condition scorecard averages the 25 per-game scores, and reported aggregate averages five seed scorecards.",
+    "runs_per_condition": 125,
+    "games_per_scorecard": 25,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "scorecard_percentage": {
+      "system2_on": {
+        "per_seed": {
+          "0": 0.10590682656126323,
+          "1": 0.003472964127400805,
+          "2": 0.1939491546035913,
+          "3": 0.003472964127400805,
+          "4": 0.1939491546035913
+        },
+        "mean_across_five_seed_scorecards": 0.10015021280464949
+      },
+      "system2_off": {
+        "per_seed": {
+          "0": 0.0959318170556464,
+          "1": 0.1936450451615685,
+          "2": 0.19047619047619047,
+          "3": 0.19047619047619047,
+          "4": 0.0
+        },
+        "mean_across_five_seed_scorecards": 0.13410584863391917
+      }
+    }
+  },
+  "seed_independence_check": {
+    "ar25": {
+      "initial_state_hashes_unique": 1,
+      "action_sequence_hashes_unique": 5,
+      "state_sequence_hashes_unique": 5,
+      "rollouts": [
+        {
+          "seed": 0,
+          "initial_state_hash": "2f243039876f2d1adf6a16672977293f",
+          "action_sequence_md5": "874afd0f678248fdfad90312048ec5ef",
+          "state_sequence_md5": "8e7f0a3e246f1ddb425171aad35966c8",
+          "actions_logged": 200
+        },
+        {
+          "seed": 1,
+          "initial_state_hash": "2f243039876f2d1adf6a16672977293f",
+          "action_sequence_md5": "1c5852f099f920f2a750fe819b91d700",
+          "state_sequence_md5": "6b4861e5027534bb3191062f44c5305f",
+          "actions_logged": 200
+        },
+        {
+          "seed": 2,
+          "initial_state_hash": "2f243039876f2d1adf6a16672977293f",
+          "action_sequence_md5": "84c444940c711402629b42809fff79e9",
+          "state_sequence_md5": "80f7ea88062a123d12caa8c70c4e93a3",
+          "actions_logged": 200
+        },
+        {
+          "seed": 3,
+          "initial_state_hash": "2f243039876f2d1adf6a16672977293f",
+          "action_sequence_md5": "4b8c84fdf90e480c2f77e40afe92d404",
+          "state_sequence_md5": "6945b1081090c279fcb64f695a3d75bf",
+          "actions_logged": 200
+        },
+        {
+          "seed": 4,
+          "initial_state_hash": "2f243039876f2d1adf6a16672977293f",
+          "action_sequence_md5": "b4db7c4928b9aea644c41429f6f59ee8",
+          "state_sequence_md5": "1adf49a3189f5420d074f2951c28deb4",
+          "actions_logged": 200
+        }
+      ]
+    },
+    "bp35": {
+      "initial_state_hashes_unique": 1,
+      "action_sequence_hashes_unique": 5,
+      "state_sequence_hashes_unique": 5,
+      "rollouts": [
+        {
+          "seed": 0,
+          "initial_state_hash": "3468cd2f7ed6d003e8862d822fc67635",
+          "action_sequence_md5": "19673f67a2ec14ac13270a4cbfeecf6e",
+          "state_sequence_md5": "13bbd6a5965348accdb9e122eff9614b",
+          "actions_logged": 64
+        },
+        {
+          "seed": 1,
+          "initial_state_hash": "3468cd2f7ed6d003e8862d822fc67635",
+          "action_sequence_md5": "19779f490e62a19e2f3f6d3b3405747d",
+          "state_sequence_md5": "3764bf9f4192ab79cb7e541a4b60a617",
+          "actions_logged": 64
+        },
+        {
+          "seed": 2,
+          "initial_state_hash": "3468cd2f7ed6d003e8862d822fc67635",
+          "action_sequence_md5": "244f297adfce9fa135c658e26c3fd0b4",
+          "state_sequence_md5": "9a7457b8dac2fd71a2c809808ce1e4ac",
+          "actions_logged": 64
+        },
+        {
+          "seed": 3,
+          "initial_state_hash": "3468cd2f7ed6d003e8862d822fc67635",
+          "action_sequence_md5": "e1b57e60fb03b08109f40322d81ab3cf",
+          "state_sequence_md5": "5c2153abc1a6ddbd17e255310b74e2f5",
+          "actions_logged": 64
+        },
+        {
+          "seed": 4,
+          "initial_state_hash": "3468cd2f7ed6d003e8862d822fc67635",
+          "action_sequence_md5": "c101ecefb03de40e8dce5ca0fe1b647d",
+          "state_sequence_md5": "646b0bd00504e032d454db2861954ab6",
+          "actions_logged": 64
+        }
+      ]
+    },
+    "r11l": {
+      "initial_state_hashes_unique": 1,
+      "action_sequence_hashes_unique": 5,
+      "state_sequence_hashes_unique": 5,
+      "rollouts": [
+        {
+          "seed": 0,
+          "initial_state_hash": "eb932acf93ee9cec875de81e364131f7",
+          "action_sequence_md5": "3af627b00c0009badb7182cfa1d43fc7",
+          "state_sequence_md5": "0e93a284dc3984b5872362f82d3496de",
+          "actions_logged": 52
+        },
+        {
+          "seed": 1,
+          "initial_state_hash": "eb932acf93ee9cec875de81e364131f7",
+          "action_sequence_md5": "b4001fe3c7c4c2baaaacdc535da2dd9e",
+          "state_sequence_md5": "92c89b40b0e6b86e61705d45be18da8f",
+          "actions_logged": 60
+        },
+        {
+          "seed": 2,
+          "initial_state_hash": "eb932acf93ee9cec875de81e364131f7",
+          "action_sequence_md5": "7b778f52d774d405c5517134d0ad98c9",
+          "state_sequence_md5": "a5221b36febcb7c56dcc03239dceb947",
+          "actions_logged": 27
+        },
+        {
+          "seed": 3,
+          "initial_state_hash": "eb932acf93ee9cec875de81e364131f7",
+          "action_sequence_md5": "fe4b78a46b18d9d7f6ce652ac55dcf51",
+          "state_sequence_md5": "6e2dd98f61c31772d7b08ac09483d6fd",
+          "actions_logged": 60
+        },
+        {
+          "seed": 4,
+          "initial_state_hash": "eb932acf93ee9cec875de81e364131f7",
+          "action_sequence_md5": "c049bc63b711f063b641c33ea5b3b79c",
+          "state_sequence_md5": "965560c0ed79cb74c0de99e7ac397669",
+          "actions_logged": 33
+        }
+      ]
+    },
+    "vc33": {
+      "initial_state_hashes_unique": 1,
+      "action_sequence_hashes_unique": 5,
+      "state_sequence_hashes_unique": 5,
+      "rollouts": [
+        {
+          "seed": 0,
+          "initial_state_hash": "a8bf25fb824f5cfad92221e2f7874c7c",
+          "action_sequence_md5": "faf2984a7d985f011c454ce06311eb8c",
+          "state_sequence_md5": "4e9b548dc625a5432798efb8d022d73e",
+          "actions_logged": 50
+        },
+        {
+          "seed": 1,
+          "initial_state_hash": "a8bf25fb824f5cfad92221e2f7874c7c",
+          "action_sequence_md5": "baf6cb8edda0b513392ba2368529a6f5",
+          "state_sequence_md5": "4a62816c1ab536098c9137b2d660ff38",
+          "actions_logged": 50
+        },
+        {
+          "seed": 2,
+          "initial_state_hash": "a8bf25fb824f5cfad92221e2f7874c7c",
+          "action_sequence_md5": "5975d867df66aa38c92bbf28be8dd18c",
+          "state_sequence_md5": "67b646bfea784eb88d4a42e1073a0cf2",
+          "actions_logged": 50
+        },
+        {
+          "seed": 3,
+          "initial_state_hash": "a8bf25fb824f5cfad92221e2f7874c7c",
+          "action_sequence_md5": "414db7f9b30dcd324c7ca19ba9ff3633",
+          "state_sequence_md5": "82aaf6f627669d82bdb8212936dd1591",
+          "actions_logged": 50
+        },
+        {
+          "seed": 4,
+          "initial_state_hash": "a8bf25fb824f5cfad92221e2f7874c7c",
+          "action_sequence_md5": "b43b761338afb55daedeeb06c86f06b8",
+          "state_sequence_md5": "ca221722f5b37afe83020f8e7d66f62e",
+          "actions_logged": 50
+        }
+      ]
+    }
+  }
+}

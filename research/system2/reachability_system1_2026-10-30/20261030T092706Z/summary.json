@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-10-30T09:27:07.815791+00:00",
+  "seed": 0,
+  "budgets": [
+    60
+  ],
+  "games": [
+    "s5i5"
+  ],
+  "development_games": [
+    "ar25",
+    "cn04",
+    "dc22",
+    "ls20",
+    "re86"
+  ],
+  "headline_metric": "environment-confirmed levels_completed and scorecard_score",
+  "resets_count_toward_scorecard_actions": true,
+  "system2_learning_observers_disabled": true,
+  "results": [
+    {
+      "game_id": "s5i5",
+      "split": "held_out",
+      "seed": 0,
+      "budget": 60,
+      "system2_takeover": false,
+      "learned_ranking": false,
+      "relational_planner": false,
+      "levels_completed": 0,
+      "first_level_action": null,
+      "scorecard_score": 0.0,
+      "actions_including_resets": 60,
+      "resets": 1,
+      "final_state": "NOT_FINISHED",
+      "end_reason": "action_cap",
+      "exception": null,
+      "trace_path": null,
+      "memory_dir": "research\\system2\\reachability_system1_2026-10-30\\20261030T092706Z\\fresh_memory\\s5i5_system1_seed0_cap60",
+      "environment_baseline_actions": [
+        20,
+        89,
+        106,
+        54,
+        162,
+        38,
+        86,
+        83
+      ]
+    }
+  ]
+}

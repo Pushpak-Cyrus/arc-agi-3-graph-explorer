@@ -1,0 +1,193 @@
+INFO:arc_agi.scorecard:Initialized ScorecardManager with idle_for=0:15:00 and max_open_for=3 days, 0:00:00
+2026-10-30 11:32:49 | INFO | Got anonymous API key: REDACTED
+2026-10-30 11:32:49 | INFO | You can register for an API key at https://three.arcprize.org
+Got anonymous API key: REDACTED
+You can register for an API key at https://three.arcprize.org
+Successfully fetched 25 environment(s) from API
+2026-10-30 11:32:52 | INFO | Successfully fetched 25 environment(s) from API
+Created new scorecard: 652cd5d9-7e21-4473-bc5b-f9097cfd00c9
+=== [1/1] cn04 ===
+2026-10-30 11:32:52 | INFO | Created new scorecard: 652cd5d9-7e21-4473-bc5b-f9097cfd00c9
+Successfully fetched metadata for game cn04
+2026-10-30 11:32:55 | INFO | Successfully fetched metadata for game cn04
+2026-10-30 11:32:55 | INFO | Successfully loaded game class Cn04 from environment_files\cn04\2fe56bfb\cn04.py
+Successfully loaded game class Cn04 from environment_files\cn04\2fe56bfb\cn04.py
+cn04 - ACTION1: count 0, levels completed 0, avg fps 0.0)
+cn04 - ACTION2: count 1, levels completed 0, avg fps 3.7)
+cn04 - ACTION3: count 2, levels completed 0, avg fps 4.88)
+cn04 - ACTION4: count 3, levels completed 0, avg fps 6.12)
+cn04 - ACTION5: count 4, levels completed 0, avg fps 6.9)
+cn04 - ACTION6: count 5, levels completed 0, avg fps 7.58)
+cn04 - ACTION6: count 6, levels completed 0, avg fps 7.89)
+cn04 - ACTION6: count 7, levels completed 0, avg fps 8.86)
+cn04 - ACTION6: count 8, levels completed 0, avg fps 8.0)
+cn04 - ACTION6: count 9, levels completed 0, avg fps 8.26)
+cn04 - ACTION6: count 10, levels completed 0, avg fps 8.85)
+cn04 - ACTION6: count 11, levels completed 0, avg fps 9.02)
+cn04 - ACTION6: count 12, levels completed 0, avg fps 9.6)
+cn04 - ACTION6: count 13, levels completed 0, avg fps 9.63)
+cn04 - ACTION6: count 14, levels completed 0, avg fps 10.14)
+cn04 - ACTION6: count 15, levels completed 0, avg fps 10.07)
+cn04 - ACTION6: count 16, levels completed 0, avg fps 10.13)
+cn04 - ACTION6: count 17, levels completed 0, avg fps 10.43)
+cn04 - ACTION6: count 18, levels completed 0, avg fps 10.47)
+cn04 - ACTION6: count 19, levels completed 0, avg fps 10.8)
+cn04 - ACTION6: count 20, levels completed 0, avg fps 10.75)
+cn04 - ACTION6: count 21, levels completed 0, avg fps 11.11)
+cn04 - ACTION6: count 22, levels completed 0, avg fps 11.4)
+cn04 - ACTION6: count 23, levels completed 0, avg fps 11.33)
+cn04 - ACTION6: count 24, levels completed 0, avg fps 11.65)
+cn04 - ACTION6: count 25, levels completed 0, avg fps 11.52)
+cn04 - ACTION6: count 26, levels completed 0, avg fps 11.82)
+cn04 - ACTION6: count 27, levels completed 0, avg fps 11.59)
+cn04 - ACTION2: count 28, levels completed 0, avg fps 11.52)
+cn04 - ACTION6: count 29, levels completed 0, avg fps 11.46)
+cn04 - ACTION5: count 30, levels completed 0, avg fps 11.49)
+cn04 - ACTION6: count 31, levels completed 0, avg fps 11.44)
+cn04 - ACTION1: count 32, levels completed 0, avg fps 11.27)
+cn04 - ACTION2: count 33, levels completed 0, avg fps 11.42)
+cn04 - ACTION5: count 34, levels completed 0, avg fps 11.3)
+cn04 - ACTION6: count 35, levels completed 0, avg fps 11.44)
+cn04 - ACTION6: count 36, levels completed 0, avg fps 11.43)
+cn04 - ACTION6: count 37, levels completed 0, avg fps 11.28)
+cn04 - ACTION2: count 38, levels completed 0, avg fps 11.41)
+cn04 - ACTION6: count 39, levels completed 0, avg fps 11.27)
+cn04 - ACTION6: count 40, levels completed 0, avg fps 11.43)
+cn04 - ACTION4: count 41, levels completed 0, avg fps 11.58)
+cn04 - ACTION3: count 42, levels completed 0, avg fps 11.41)
+cn04 - ACTION6: count 43, levels completed 0, avg fps 11.59)
+cn04 - ACTION6: count 44, levels completed 0, avg fps 11.43)
+cn04 - ACTION6: count 45, levels completed 0, avg fps 11.6)
+cn04 - ACTION6: count 46, levels completed 0, avg fps 11.44)
+cn04 - ACTION6: count 47, levels completed 0, avg fps 11.58)
+cn04 - ACTION6: count 48, levels completed 0, avg fps 11.59)
+cn04 - ACTION6: count 49, levels completed 0, avg fps 11.58)
+cn04 - ACTION6: count 50, levels completed 0, avg fps 11.68)
+cn04 - ACTION6: count 51, levels completed 0, avg fps 11.64)
+cn04 - ACTION6: count 52, levels completed 0, avg fps 11.76)
+cn04 - ACTION6: count 53, levels completed 0, avg fps 11.73)
+cn04 - ACTION6: count 54, levels completed 0, avg fps 11.84)
+cn04 - ACTION6: count 55, levels completed 0, avg fps 11.98)
+cn04 - ACTION6: count 56, levels completed 0, avg fps 11.97)
+cn04 - ACTION6: count 57, levels completed 0, avg fps 12.05)
+cn04 - ACTION6: count 58, levels completed 0, avg fps 12.03)
+cn04 - ACTION6: count 59, levels completed 0, avg fps 12.16)
+cn04 - ACTION2: count 60, levels completed 0, avg fps 12.05)
+cn04 - ACTION6: count 61, levels completed 0, avg fps 12.13)
+cn04 - ACTION5: count 62, levels completed 0, avg fps 12.25)
+cn04 - ACTION6: count 63, levels completed 0, avg fps 12.12)
+cn04 - ACTION6: count 64, levels completed 0, avg fps 12.08)
+cn04 - ACTION6: count 65, levels completed 0, avg fps 12.08)
+cn04 - ACTION6: count 66, levels completed 0, avg fps 12.15)
+cn04 - ACTION6: count 67, levels completed 0, avg fps 12.14)
+cn04 - ACTION6: count 68, levels completed 0, avg fps 12.25)
+cn04 - ACTION6: count 69, levels completed 0, avg fps 12.32)
+cn04 - ACTION6: count 70, levels completed 0, avg fps 12.28)
+cn04 - ACTION6: count 71, levels completed 0, avg fps 12.39)
+cn04 - ACTION6: count 72, levels completed 0, avg fps 12.37)
+cn04 - ACTION1: count 73, levels completed 0, avg fps 12.27)
+cn04 - ACTION6: count 74, levels completed 0, avg fps 12.23)
+Finishing: agent took 75 actions, took 6.08 seconds (12.34 average fps)
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (5, None, None)
+[CYRUS] Exploring experiment: (6, 31, 31)
+[CYRUS] Exploring experiment: (6, 45, 39)
+[CYRUS] Exploring experiment: (6, 12, 15)
+[CYRUS] Observation signal: new blob value appeared
+[CYRUS] Exploring experiment: (6, 12, 21)
+[CYRUS] Exploring experiment: (6, 33, 0)
+[CYRUS] Exploring experiment: (6, 8, 8)
+[CYRUS] Exploring experiment: (6, 24, 8)
+[CYRUS] Exploring experiment: (6, 40, 8)
+[CYRUS] Exploring experiment: (6, 56, 8)
+[CYRUS] Exploring experiment: (6, 39, 36)
+[CYRUS] Observation signal: new blob value appeared
+[CYRUS] Exploring experiment: (6, 22, 18)
+[CYRUS] Exploring experiment: (6, 40, 24)
+[CYRUS] Exploring experiment: (6, 56, 24)
+[CYRUS] Exploring experiment: (6, 8, 40)
+[CYRUS] Exploring experiment: (6, 56, 40)
+[CYRUS] Exploring experiment: (6, 56, 56)
+[CYRUS] Exploring experiment: (6, 24, 40)
+[CYRUS] Exploring experiment: (6, 20, 0)
+[CYRUS] Exploring experiment: (6, 40, 56)
+[CYRUS] Exploring experiment: (6, 8, 56)
+[CYRUS] Exploring experiment: (6, 24, 56)
+[CYRUS] Exploring experiment: (6, 39, 42)
+[CYRUS] Observation signal: new blob value appeared
+[CYRUS] Exploring experiment: (6, 12, 15)
+[CYRUS] Exploring experiment: (2, None, None)
+[CYRUS] Exploring experiment: (6, 24, 24)
+[CYRUS] System 2 selected experiment: (5, None, None)
+[CYRUS] System 2 selected experiment: (6, 15, 15)
+[CYRUS] Observation signal: new blob value appeared
+[CYRUS] System 2 selected experiment: (1, None, None)
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] System 2 selected experiment: (5, None, None)
+[CYRUS] System 2 selected experiment: (6, 21, 15)
+[CYRUS] System 2 selected experiment: (6, 15, 15)
+[CYRUS] Observation signal: new blob value appeared
+[CYRUS] System 2 selected experiment: (6, 18, 25)
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] System 2 selected experiment: (6, 8, 24)
+[CYRUS] Exploring experiment: (6, 40, 0)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Exploring experiment: (6, 31, 31)
+[CYRUS] Exploring experiment: (6, 24, 8)
+[CYRUS] Exploring experiment: (6, 40, 8)
+[CYRUS] Exploring experiment: (6, 56, 8)
+[CYRUS] Exploring experiment: (6, 39, 36)
+[CYRUS] Exploring experiment: (6, 8, 8)
+[CYRUS] Exploring experiment: (6, 26, 0)
+[CYRUS] Exploring experiment: (6, 45, 39)
+[CYRUS] Exploring experiment: (6, 40, 24)
+[CYRUS] Exploring experiment: (6, 56, 24)
+[CYRUS] Exploring experiment: (6, 56, 56)
+[CYRUS] Exploring experiment: (6, 56, 40)
+[CYRUS] Exploring experiment: (6, 8, 40)
+[CYRUS] Exploring experiment: (6, 24, 40)
+[CYRUS] Exploring experiment: (6, 8, 56)
+[CYRUS] Exploring experiment: (6, 24, 56)
+[CYRUS] Exploring experiment: (6, 39, 42)
+[CYRUS] Observation signal: new blob value appeared
+[CYRUS] System 2 selected experiment: (2, None, None)
+[CYRUS] System 2 selected experiment: (6, 40, 40)
+[CYRUS] System 2 selected experiment: (5, None, None)
+[CYRUS] System 2 selected experiment: (6, 21, 15)
+[CYRUS] System 2 selected experiment: (6, 40, 56)
+[CYRUS] System 2 selected experiment: (6, 31, 31)
+[CYRUS] System 2 selected experiment: (6, 24, 8)
+[CYRUS] System 2 selected experiment: (6, 8, 8)
+[CYRUS] System 2 selected experiment: (6, 40, 24)
+[CYRUS] System 2 selected experiment: (6, 8, 40)
+[CYRUS] Exploring experiment: (6, 46, 0)
+[CYRUS] Exploring experiment: (6, 18, 25)
+[CYRUS] Exploring experiment: (6, 15, 15)
+[CYRUS] Observation signal: new blob value appeared
+[CYRUS] Exploring experiment: (1, None, None)
+[CYRUS] Exploring experiment: (6, 8, 24)
+
+--- CYRUS diagnostic ---
+Total steps taken:     75
+Unique states seen:    45
+Total actions tracked: 1308
+Tested actions:        75
+High-value actions:    0
+Untested actions:      1233
+Experiment records:    75 completed, 0 confirmed progress, 8 visual observations
+Evidence diagnostics:  0 negative, 0 resets, 0 dropped from memory
+Experiment JSONL:     research/system2/task4_cn04_experiments.jsonl
+States-per-step ratio: 0.60
+------------------------
+
+  -> state=GameState.GAME_OVER, levels_completed=0, actions=75
+
+========= SUMMARY =========
+  cn04     levels=  0  actions=   75  state=GameState.GAME_OVER
+
+Aggregate scorecard score: 0.0

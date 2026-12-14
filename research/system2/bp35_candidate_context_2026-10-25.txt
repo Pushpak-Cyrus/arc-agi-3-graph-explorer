@@ -1,0 +1,164 @@
+INFO:arc_agi.scorecard:Initialized ScorecardManager with idle_for=0:15:00 and max_open_for=3 days, 0:00:00
+2026-10-25 17:26:14 | INFO | You can register for an API key at https://three.arcprize.org
+You can register for an API key at https://three.arcprize.org
+Successfully fetched 25 environment(s) from API
+2026-10-25 17:26:16 | INFO | Successfully fetched 25 environment(s) from API
+=== [1/1] bp35 ===
+Created new scorecard: bb3acd9e-6c52-42a4-8546-db4fc641a69b
+2026-10-25 17:26:16 | INFO | Created new scorecard: bb3acd9e-6c52-42a4-8546-db4fc641a69b
+2026-10-25 17:26:17 | INFO | Successfully fetched metadata for game bp35
+Successfully fetched metadata for game bp35
+2026-10-25 17:26:17 | INFO | Successfully loaded game class Bp35 from environment_files\bp35\0a0ad940\bp35.py
+Successfully loaded game class Bp35 from environment_files\bp35\0a0ad940\bp35.py
+bp35 - ACTION3: count 0, levels completed 0, avg fps 0.0)
+bp35 - ACTION6: count 1, levels completed 0, avg fps 1.45)
+bp35 - ACTION6: count 2, levels completed 0, avg fps 2.02)
+bp35 - ACTION6: count 3, levels completed 0, avg fps 2.08)
+bp35 - ACTION6: count 4, levels completed 0, avg fps 2.21)
+bp35 - ACTION6: count 5, levels completed 0, avg fps 2.35)
+bp35 - ACTION6: count 6, levels completed 0, avg fps 2.42)
+bp35 - ACTION6: count 7, levels completed 0, avg fps 2.41)
+bp35 - ACTION4: count 8, levels completed 0, avg fps 2.38)
+bp35 - ACTION6: count 9, levels completed 0, avg fps 2.36)
+bp35 - ACTION6: count 10, levels completed 0, avg fps 2.33)
+bp35 - ACTION7: count 11, levels completed 0, avg fps 2.31)
+bp35 - ACTION6: count 12, levels completed 0, avg fps 2.29)
+bp35 - ACTION6: count 13, levels completed 0, avg fps 2.22)
+bp35 - ACTION6: count 14, levels completed 0, avg fps 2.2)
+bp35 - ACTION6: count 15, levels completed 0, avg fps 2.17)
+bp35 - ACTION6: count 16, levels completed 0, avg fps 2.13)
+bp35 - ACTION6: count 17, levels completed 0, avg fps 2.11)
+bp35 - ACTION6: count 18, levels completed 0, avg fps 2.08)
+bp35 - ACTION6: count 19, levels completed 0, avg fps 2.07)
+bp35 - ACTION6: count 20, levels completed 0, avg fps 2.05)
+bp35 - ACTION6: count 21, levels completed 0, avg fps 2.04)
+bp35 - ACTION6: count 22, levels completed 0, avg fps 2.03)
+bp35 - ACTION6: count 23, levels completed 0, avg fps 2.02)
+bp35 - ACTION6: count 24, levels completed 0, avg fps 2.02)
+bp35 - ACTION6: count 25, levels completed 0, avg fps 2.0)
+bp35 - ACTION6: count 26, levels completed 0, avg fps 1.99)
+bp35 - ACTION6: count 27, levels completed 0, avg fps 1.98)
+bp35 - ACTION6: count 28, levels completed 0, avg fps 1.97)
+bp35 - ACTION6: count 29, levels completed 0, avg fps 1.94)
+bp35 - ACTION6: count 30, levels completed 0, avg fps 1.89)
+bp35 - ACTION6: count 31, levels completed 0, avg fps 1.84)
+bp35 - ACTION6: count 32, levels completed 0, avg fps 1.81)
+bp35 - ACTION6: count 33, levels completed 0, avg fps 1.76)
+bp35 - ACTION6: count 34, levels completed 0, avg fps 1.79)
+bp35 - ACTION6: count 35, levels completed 0, avg fps 1.82)
+bp35 - ACTION6: count 36, levels completed 0, avg fps 1.85)
+bp35 - ACTION6: count 37, levels completed 0, avg fps 1.87)
+bp35 - ACTION6: count 38, levels completed 0, avg fps 1.9)
+bp35 - ACTION7: count 39, levels completed 0, avg fps 1.92)
+bp35 - ACTION6: count 40, levels completed 0, avg fps 1.95)
+bp35 - ACTION6: count 41, levels completed 0, avg fps 1.98)
+bp35 - ACTION6: count 42, levels completed 0, avg fps 2.0)
+bp35 - ACTION6: count 43, levels completed 0, avg fps 2.02)
+bp35 - ACTION6: count 44, levels completed 0, avg fps 2.04)
+bp35 - ACTION6: count 45, levels completed 0, avg fps 2.07)
+bp35 - ACTION6: count 46, levels completed 0, avg fps 2.09)
+bp35 - ACTION6: count 47, levels completed 0, avg fps 2.11)
+bp35 - ACTION6: count 48, levels completed 0, avg fps 2.14)
+bp35 - ACTION6: count 49, levels completed 0, avg fps 2.16)
+bp35 - ACTION6: count 50, levels completed 0, avg fps 2.18)
+bp35 - ACTION6: count 51, levels completed 0, avg fps 2.21)
+bp35 - ACTION6: count 52, levels completed 0, avg fps 2.23)
+bp35 - ACTION6: count 53, levels completed 0, avg fps 2.24)
+bp35 - ACTION6: count 54, levels completed 0, avg fps 2.27)
+bp35 - ACTION6: count 55, levels completed 0, avg fps 2.29)
+bp35 - ACTION6: count 56, levels completed 0, avg fps 2.31)
+bp35 - ACTION6: count 57, levels completed 0, avg fps 2.33)
+bp35 - ACTION6: count 58, levels completed 0, avg fps 2.34)
+bp35 - ACTION6: count 59, levels completed 0, avg fps 2.36)
+bp35 - ACTION6: count 60, levels completed 0, avg fps 2.38)
+bp35 - ACTION3: count 61, levels completed 0, avg fps 2.4)
+bp35 - ACTION6: count 62, levels completed 0, avg fps 2.42)
+bp35 - ACTION7: count 63, levels completed 0, avg fps 2.44)
+Finishing: agent took 64 actions, took 26.02 seconds (2.46 average fps)
+[CYRUS] Exploring experiment: (3, None, None)
+[CYRUS] Observation signal: new blob(s) appeared
+[CYRUS] Exploring experiment: (6, 2, 1)
+[CYRUS] Exploring experiment: (6, 15, 3)
+[CYRUS] Exploring experiment: (6, 15, 38)
+[CYRUS] Exploring experiment: (6, 42, 5)
+[CYRUS] Exploring experiment: (6, 33, 41)
+[CYRUS] Exploring experiment: (6, 7, 46)
+[CYRUS] Exploring experiment: (6, 55, 46)
+[CYRUS] Exploring experiment: (4, None, None)
+[CYRUS] Exploring experiment: (6, 8, 8)
+[CYRUS] Exploring experiment: (6, 56, 8)
+[CYRUS] Exploring experiment: (7, None, None)
+[CYRUS] Exploring experiment: (6, 21, 3)
+[CYRUS] Exploring experiment: (6, 61, 46)
+[CYRUS] Exploring experiment: (6, 1, 52)
+[CYRUS] Exploring experiment: (6, 22, 38)
+[CYRUS] Exploring experiment: (6, 7, 52)
+[CYRUS] Exploring experiment: (6, 55, 52)
+[CYRUS] Exploring experiment: (6, 8, 24)
+[CYRUS] Exploring experiment: (6, 56, 24)
+[CYRUS] Exploring experiment: (6, 8, 40)
+[CYRUS] Exploring experiment: (6, 28, 28)
+[CYRUS] Exploring experiment: (6, 56, 40)
+[CYRUS] Exploring experiment: (6, 1, 58)
+[CYRUS] Exploring experiment: (6, 61, 52)
+[CYRUS] Exploring experiment: (6, 8, 1)
+[CYRUS] Exploring experiment: (6, 7, 58)
+[CYRUS] Exploring experiment: (6, 55, 58)
+[CYRUS] Exploring experiment: (6, 27, 3)
+[CYRUS] Exploring experiment: (6, 36, 4)
+[CYRUS] System 2 selected experiment: (6, 4, 47)
+[CYRUS] System 2 selected experiment: (6, 58, 47)
+[CYRUS] System 2 selected experiment: (6, 36, 4)
+[CYRUS] System 2 selected experiment: (6, 33, 15)
+[CYRUS] System 2 selected experiment: (6, 39, 15)
+[CYRUS] System 2 selected experiment: (6, 40, 8)
+[CYRUS] System 2 selected experiment: (6, 24, 24)
+[CYRUS] System 2 selected experiment: (6, 45, 15)
+[CYRUS] System 2 selected experiment: (6, 40, 24)
+[CYRUS] System 2 selected experiment: (7, None, None)
+[CYRUS] Exploring experiment: (6, 40, 40)
+[CYRUS] Exploring experiment: (6, 24, 56)
+[CYRUS] Exploring experiment: (6, 40, 56)
+[CYRUS] Exploring experiment: (6, 51, 15)
+[CYRUS] Exploring experiment: (6, 56, 1)
+[CYRUS] Exploring experiment: (6, 62, 1)
+[CYRUS] Exploring experiment: (6, 2, 7)
+[CYRUS] Exploring experiment: (6, 62, 7)
+[CYRUS] Exploring experiment: (6, 19, 10)
+[CYRUS] Exploring experiment: (6, 25, 10)
+[CYRUS] Exploring experiment: (6, 2, 13)
+[CYRUS] Exploring experiment: (6, 62, 13)
+[CYRUS] Exploring experiment: (6, 13, 16)
+[CYRUS] Exploring experiment: (6, 19, 16)
+[CYRUS] Exploring experiment: (6, 25, 16)
+[CYRUS] Exploring experiment: (6, 2, 19)
+[CYRUS] Exploring experiment: (6, 62, 19)
+[CYRUS] Exploring experiment: (6, 2, 25)
+[CYRUS] Exploring experiment: (6, 62, 25)
+[CYRUS] Exploring experiment: (6, 2, 31)
+[CYRUS] System 2 selected experiment: (6, 24, 40)
+[CYRUS] System 2 selected experiment: (3, None, None)
+[CYRUS] System 2 selected experiment: (6, 24, 24)
+[CYRUS] System 2 selected experiment: (7, None, None)
+
+--- CYRUS diagnostic ---
+Total steps taken:     64
+Unique states seen:    65
+Total actions tracked: 11716
+Tested actions:        64
+High-value actions:    0
+Untested actions:      11652
+Experiment records:    64 completed, 0 confirmed progress, 1 visual observations
+Evidence diagnostics:  0 negative, 0 resets, 0 dropped from memory
+Experiment JSONL:     research/system2/bp35_candidate_context_experiments_2026-10-25.jsonl
+States-per-step ratio: 1.02
+WARNING: almost every step produced a brand-new state.
+This may indicate that the state hash still contains a changing element.
+------------------------
+
+  -> state=GameState.GAME_OVER, levels_completed=0, actions=64
+
+========= SUMMARY =========
+  bp35     levels=  0  actions=   64  state=GameState.GAME_OVER
+
+Aggregate scorecard score: 0.0

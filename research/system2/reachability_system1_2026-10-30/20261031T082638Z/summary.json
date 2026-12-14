@@ -1,0 +1,108 @@
+{
+  "created_utc": "2026-10-31T08:31:20.500587+00:00",
+  "seed": 0,
+  "budgets": [
+    5000
+  ],
+  "games": [
+    "cd82",
+    "sp80",
+    "tu93"
+  ],
+  "development_games": [
+    "ar25",
+    "cn04",
+    "dc22",
+    "ls20",
+    "re86"
+  ],
+  "headline_metric": "environment-confirmed levels_completed and scorecard_score",
+  "resets_count_toward_scorecard_actions": true,
+  "system2_learning_observers_disabled": true,
+  "results": [
+    {
+      "game_id": "cd82",
+      "split": "held_out",
+      "seed": 0,
+      "budget": 5000,
+      "system2_takeover": false,
+      "learned_ranking": false,
+      "relational_planner": false,
+      "levels_completed": 1,
+      "first_level_action": 2027,
+      "scorecard_score": 0.0035058924316405163,
+      "actions_including_resets": 5000,
+      "resets": 49,
+      "final_state": "NOT_FINISHED",
+      "end_reason": "action_cap",
+      "exception": null,
+      "trace_path": "research\\system2\\reachability_system1_2026-10-30\\20261031T082638Z\\fresh_memory\\cd82_system1_seed0_cap5000\\winning_trace.jsonl",
+      "memory_dir": "research\\system2\\reachability_system1_2026-10-30\\20261031T082638Z\\fresh_memory\\cd82_system1_seed0_cap5000",
+      "environment_baseline_actions": [
+        55,
+        8,
+        41,
+        21,
+        23,
+        23
+      ]
+    },
+    {
+      "game_id": "sp80",
+      "split": "held_out",
+      "seed": 0,
+      "budget": 5000,
+      "system2_takeover": false,
+      "learned_ranking": false,
+      "relational_planner": false,
+      "levels_completed": 1,
+      "first_level_action": 1429,
+      "scorecard_score": 0.0035468715578468512,
+      "actions_including_resets": 5000,
+      "resets": 186,
+      "final_state": "NOT_FINISHED",
+      "end_reason": "action_cap",
+      "exception": null,
+      "trace_path": "research\\system2\\reachability_system1_2026-10-30\\20261031T082638Z\\fresh_memory\\sp80_system1_seed0_cap5000\\winning_trace.jsonl",
+      "memory_dir": "research\\system2\\reachability_system1_2026-10-30\\20261031T082638Z\\fresh_memory\\sp80_system1_seed0_cap5000",
+      "environment_baseline_actions": [
+        39,
+        58,
+        25,
+        148,
+        96,
+        152
+      ]
+    },
+    {
+      "game_id": "tu93",
+      "split": "held_out",
+      "seed": 0,
+      "budget": 5000,
+      "system2_takeover": false,
+      "learned_ranking": false,
+      "relational_planner": false,
+      "levels_completed": 2,
+      "first_level_action": 3050,
+      "scorecard_score": 0.003959338733581962,
+      "actions_including_resets": 5000,
+      "resets": 130,
+      "final_state": "NOT_FINISHED",
+      "end_reason": "action_cap",
+      "exception": null,
+      "trace_path": "research\\system2\\reachability_system1_2026-10-30\\20261031T082638Z\\fresh_memory\\tu93_system1_seed0_cap5000\\winning_trace.jsonl",
+      "memory_dir": "research\\system2\\reachability_system1_2026-10-30\\20261031T082638Z\\fresh_memory\\tu93_system1_seed0_cap5000",
+      "environment_baseline_actions": [
+        19,
+        16,
+        34,
+        42,
+        123,
+        80,
+        14,
+        23,
+        111
+      ]
+    }
+  ]
+}

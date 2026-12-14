@@ -1,0 +1,1000 @@
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 1, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 2, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 3, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 4, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 5, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 6, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 7, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 8, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 9, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 10, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 28}, "index": 11, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 12, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 10}, "index": 13, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 14, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 4}, "index": 15, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 16, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 36}, "index": 17, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 18, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 7}, "index": 19, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 20, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 3}, "index": 21, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 22, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 12, "y": 12}, "index": 23, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 24, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 63}, "index": 25, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 26, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 26}, "index": 27, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 28, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 29, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 30, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 0}, "index": 31, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 32, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 0}, "index": 33, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 34, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 0}, "index": 35, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 36, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 0}, "index": 37, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 38, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 0}, "index": 39, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 40, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 0}, "index": 41, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 42, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 63}, "index": 43, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 44, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 63}, "index": 45, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 46, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 63}, "index": 47, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 48, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 63}, "index": 49, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 50, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 63}, "index": 51, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 52, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 16}, "index": 53, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 54, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 31}, "index": 55, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 56, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 32}, "index": 57, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 58, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 48}, "index": 59, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 60, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 16}, "index": 61, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 62, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 31}, "index": 63, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 64, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 32}, "index": 65, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 66, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 48}, "index": 67, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 68, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 24}, "index": 69, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 70, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 24}, "index": 71, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 72, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 24}, "index": 73, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 74, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 24}, "index": 75, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 76, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 40}, "index": 77, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 78, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 40}, "index": 79, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 80, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 40}, "index": 81, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 82, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 40}, "index": 83, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 84, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 56}, "index": 85, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 86, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 56}, "index": 87, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 88, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 56}, "index": 89, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 90, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 56}, "index": 91, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 92, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 38}, "index": 93, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 94, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 5}, "index": 95, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 96, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 7}, "index": 97, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 98, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 99, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 100, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 101, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 102, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 103, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 104, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 105, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 106, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 107, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 108, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 109, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 110, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 111, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 28}, "index": 112, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 113, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 114, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 10}, "index": 115, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 116, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 117, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 4}, "index": 118, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 119, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 120, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 36}, "index": 121, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 122, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 123, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 7}, "index": 124, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 125, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 126, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 3}, "index": 127, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 128, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 129, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 12, "y": 12}, "index": 130, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 131, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 132, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 63}, "index": 133, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 134, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 135, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 26}, "index": 136, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 137, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 138, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 139, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 140, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 141, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 0}, "index": 142, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 143, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 144, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 0}, "index": 145, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 146, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 147, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 0}, "index": 148, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 149, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 150, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 0}, "index": 151, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 152, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 153, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 0}, "index": 154, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 155, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 156, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 0}, "index": 157, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 158, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 159, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 63}, "index": 160, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 161, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 162, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 63}, "index": 163, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 164, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 165, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 63}, "index": 166, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 167, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 168, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 63}, "index": 169, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 170, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 171, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 63}, "index": 172, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 173, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 174, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 16}, "index": 175, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 176, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 177, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 31}, "index": 178, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 179, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 180, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 32}, "index": 181, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 182, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 183, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 48}, "index": 184, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 185, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 186, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 16}, "index": 187, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 188, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 189, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 31}, "index": 190, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 191, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 192, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 32}, "index": 193, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 194, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 195, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 48}, "index": 196, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 197, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 198, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 24}, "index": 199, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 200, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 201, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 24}, "index": 202, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 203, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 204, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 24}, "index": 205, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 206, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 207, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 24}, "index": 208, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 209, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 210, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 40}, "index": 211, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 212, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 213, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 40}, "index": 214, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 215, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 216, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 40}, "index": 217, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 218, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 219, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 40}, "index": 220, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 221, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 222, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 56}, "index": 223, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 224, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 225, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 56}, "index": 226, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 227, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 228, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 56}, "index": 229, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 230, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 231, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 56}, "index": 232, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 233, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 234, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 38}, "index": 235, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 236, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 237, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 5}, "index": 238, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 239, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 240, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 7}, "index": 241, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 242, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 243, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 244, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 245, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 246, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 22, "y": 29}, "index": 247, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 248, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 249, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 33, "y": 36}, "index": 250, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 251, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 252, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 20, "y": 27}, "index": 253, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 254, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 255, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 256, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 257, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 258, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 259, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 260, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 261, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 262, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 263, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 264, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 265, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 266, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 267, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 10}, "index": 268, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 269, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 270, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 4}, "index": 271, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 272, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 273, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 7}, "index": 274, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 275, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 276, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 277, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 278, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 279, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 3}, "index": 280, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 281, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 282, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 12, "y": 12}, "index": 283, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 284, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 285, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 63}, "index": 286, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 287, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 288, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 0}, "index": 289, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 290, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 291, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 0}, "index": 292, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 293, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 294, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 0}, "index": 295, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 296, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 297, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 0}, "index": 298, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 299, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 300, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 0}, "index": 301, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 302, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 303, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 0}, "index": 304, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 305, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 306, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 63}, "index": 307, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 308, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 309, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 63}, "index": 310, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 311, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 312, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 63}, "index": 313, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 314, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 315, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 63}, "index": 316, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 317, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 318, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 63}, "index": 319, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 320, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 321, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 16}, "index": 322, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 323, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 324, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 31}, "index": 325, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 326, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 327, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 32}, "index": 328, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 329, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 330, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 48}, "index": 331, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 332, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 333, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 16}, "index": 334, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 335, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 336, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 31}, "index": 337, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 338, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 339, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 32}, "index": 340, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 341, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 342, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 48}, "index": 343, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 344, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 345, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 24}, "index": 346, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 347, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 348, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 24}, "index": 349, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 350, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 351, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 24}, "index": 352, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 353, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 354, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 40}, "index": 355, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 356, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 357, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 40}, "index": 358, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 359, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 360, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 40}, "index": 361, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 362, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 363, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 40}, "index": 364, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 365, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 366, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 56}, "index": 367, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 368, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 369, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 56}, "index": 370, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 371, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 372, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 56}, "index": 373, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 374, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 375, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 56}, "index": 376, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 377, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 378, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 38}, "index": 379, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 380, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 381, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 5}, "index": 382, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 383, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 384, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 7}, "index": 385, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 386, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 387, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 388, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 389, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 390, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 29}, "index": 391, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 392, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 393, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 42, "y": 27}, "index": 394, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 395, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 396, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 397, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 398, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 399, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 36}, "index": 400, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 401, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 402, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 24}, "index": 403, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 404, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 405, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 406, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 407, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 408, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 409, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 410, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 411, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 412, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 413, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 414, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 10}, "index": 415, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 416, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 417, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 4}, "index": 418, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 419, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 420, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 421, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 422, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 423, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 7}, "index": 424, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 425, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 426, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 3}, "index": 427, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 428, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 429, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 12, "y": 12}, "index": 430, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 431, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 432, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 63}, "index": 433, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 434, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 435, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 0}, "index": 436, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 437, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 438, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 0}, "index": 439, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 440, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 441, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 0}, "index": 442, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 443, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 444, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 0}, "index": 445, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 446, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 447, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 0}, "index": 448, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 449, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 450, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 0}, "index": 451, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 452, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 453, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 63}, "index": 454, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 455, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 456, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 63}, "index": 457, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 458, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 459, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 63}, "index": 460, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 461, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 462, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 63}, "index": 463, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 464, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 465, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 63}, "index": 466, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 467, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 468, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 16}, "index": 469, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 470, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 471, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 31}, "index": 472, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 473, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 474, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 32}, "index": 475, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 476, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 477, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 48}, "index": 478, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 479, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 480, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 16}, "index": 481, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 482, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 483, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 31}, "index": 484, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 485, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 486, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 32}, "index": 487, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 488, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 489, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 48}, "index": 490, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 491, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 492, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 24}, "index": 493, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 494, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 495, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 24}, "index": 496, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 497, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 498, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 40}, "index": 499, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 500, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 501, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 40}, "index": 502, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 503, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 504, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 40}, "index": 505, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 506, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 507, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 40}, "index": 508, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 509, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 510, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 56}, "index": 511, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 512, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 513, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 56}, "index": 514, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 515, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 516, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 56}, "index": 517, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 518, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 519, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 56}, "index": 520, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 521, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 522, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 38}, "index": 523, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 524, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 525, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 5}, "index": 526, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 527, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 528, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 7}, "index": 529, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 530, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 531, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 532, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 533, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 534, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 36}, "index": 535, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 536, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 537, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 41}, "index": 538, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 539, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 540, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 28}, "index": 541, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 542, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 543, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 26}, "index": 544, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 545, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 546, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 36}, "index": 547, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 548, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 549, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 24}, "index": 550, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 551, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 552, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 24}, "index": 553, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 554, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 555, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 556, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 557, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 558, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 559, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 560, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 561, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 562, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 563, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 564, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 565, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 566, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 567, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 568, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 569, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 570, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 10}, "index": 571, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 572, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 573, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 4}, "index": 574, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 575, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 576, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 7}, "index": 577, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 578, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 579, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 3}, "index": 580, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 581, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 582, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 12, "y": 12}, "index": 583, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 584, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 585, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 63}, "index": 586, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 587, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 588, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 0}, "index": 589, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 590, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 591, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 0}, "index": 592, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 593, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 594, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 0}, "index": 595, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 596, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 597, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 0}, "index": 598, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 599, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 600, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 0}, "index": 601, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 602, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 603, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 0}, "index": 604, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 605, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 606, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 63}, "index": 607, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 608, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 609, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 63}, "index": 610, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 611, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 612, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 63}, "index": 613, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 614, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 615, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 63}, "index": 616, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 617, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 618, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 63}, "index": 619, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 620, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 621, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 16}, "index": 622, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 623, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 624, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 31}, "index": 625, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 626, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 627, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 32}, "index": 628, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 629, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 630, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 48}, "index": 631, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 632, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 633, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 16}, "index": 634, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 635, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 636, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 31}, "index": 637, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 638, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 639, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 32}, "index": 640, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 641, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 642, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 48}, "index": 643, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 644, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 645, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 24}, "index": 646, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 647, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 648, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 24}, "index": 649, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 650, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 651, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 40}, "index": 652, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 653, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 654, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 40}, "index": 655, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 656, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 657, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 40}, "index": 658, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 659, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 660, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 40}, "index": 661, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 662, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 663, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 56}, "index": 664, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 665, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 666, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 56}, "index": 667, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 668, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 669, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 56}, "index": 670, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 671, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 672, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 56}, "index": 673, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 674, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 675, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 5}, "index": 676, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 677, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 678, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 7}, "index": 679, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 680, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 681, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 682, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 683, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 684, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 7}, "index": 685, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 686, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 687, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 26}, "index": 688, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 689, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 690, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 28}, "index": 691, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 692, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 693, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 36}, "index": 694, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 695, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 696, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 24}, "index": 697, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 698, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 699, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 24}, "index": 700, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 701, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 702, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 38}, "index": 703, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 704, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 705, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 706, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 707, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 708, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 709, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 710, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 711, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 712, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 713, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 714, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 715, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 716, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 717, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 718, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 719, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 720, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 10}, "index": 721, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 722, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 723, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 4}, "index": 724, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 725, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 726, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 7}, "index": 727, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 728, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 729, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 3}, "index": 730, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 731, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 732, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 12, "y": 12}, "index": 733, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 734, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 735, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 63}, "index": 736, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 737, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 738, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 0}, "index": 739, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 740, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 741, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 0}, "index": 742, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 743, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 744, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 0}, "index": 745, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 746, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 747, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 0}, "index": 748, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 749, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 750, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 0}, "index": 751, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 752, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 753, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 0}, "index": 754, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 755, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 756, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 63}, "index": 757, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 758, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 759, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 63}, "index": 760, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 761, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 762, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 63}, "index": 763, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 764, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 765, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 63}, "index": 766, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 767, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 768, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 63}, "index": 769, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 770, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 771, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 16}, "index": 772, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 773, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 774, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 31}, "index": 775, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 776, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 777, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 32}, "index": 778, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 779, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 780, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 48}, "index": 781, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 782, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 783, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 16}, "index": 784, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 785, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 786, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 31}, "index": 787, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 788, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 789, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 32}, "index": 790, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 791, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 792, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 48}, "index": 793, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 794, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 795, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 24}, "index": 796, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 797, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 798, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 24}, "index": 799, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 800, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 801, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 40}, "index": 802, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 803, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 804, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 40}, "index": 805, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 806, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 807, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 40}, "index": 808, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 809, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 810, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 40}, "index": 811, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 812, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 813, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 8, "y": 56}, "index": 814, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 815, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 816, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 24, "y": 56}, "index": 817, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 818, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 819, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 56}, "index": 820, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 821, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 822, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 56, "y": 56}, "index": 823, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 824, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 825, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 5}, "index": 826, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 827, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 828, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 829, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 830, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 831, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 832, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 21, "y": 38}, "index": 833, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 834, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 835, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 836, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 19, "y": 38}, "index": 837, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 838, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 839, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 840, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 33, "y": 36}, "index": 841, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 842, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 843, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 844, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 845, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 846, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 847, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 848, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 38}, "index": 849, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 850, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 851, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 852, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 7}, "index": 853, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 854, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 855, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 856, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION4", "action_id": 4, "data": {}, "index": 857, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 858, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 859, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 860, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 43, "y": 4}, "index": 861, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 862, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 863, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 864, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 37, "y": 4}, "index": 865, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 866, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 867, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 868, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION1", "action_id": 1, "data": {}, "index": 869, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 870, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 871, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 872, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 10}, "index": 873, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 874, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 875, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 876, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 7}, "index": 877, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 878, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 879, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 880, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 40, "y": 3}, "index": 881, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 882, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 883, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 884, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 12, "y": 12}, "index": 885, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 886, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 887, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 888, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 63}, "index": 889, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 890, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 891, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 892, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 0}, "index": 893, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 894, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 895, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 896, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 0}, "index": 897, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 898, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 899, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 900, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 31, "y": 0}, "index": 901, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 902, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 903, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 904, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 0}, "index": 905, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 906, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 907, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 908, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 0}, "index": 909, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 910, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 911, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 912, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 0}, "index": 913, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 914, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 915, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 916, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 63}, "index": 917, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 918, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 919, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 920, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 16, "y": 63}, "index": 921, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 922, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 923, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 924, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 32, "y": 63}, "index": 925, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 926, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 927, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 928, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 48, "y": 63}, "index": 929, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 930, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 931, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 932, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 63}, "index": 933, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 934, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 935, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 936, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 16}, "index": 937, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 938, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 939, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 940, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 31}, "index": 941, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 942, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 943, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 944, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 32}, "index": 945, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 946, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 947, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 948, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 0, "y": 48}, "index": 949, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 950, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 951, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 952, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 16}, "index": 953, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 954, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 955, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 956, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 31}, "index": 957, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 958, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 959, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 960, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 32}, "index": 961, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 962, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 963, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 964, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 63, "y": 48}, "index": 965, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 966, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 967, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 968, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 7, "y": 5}, "index": 969, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 970, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 971, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 972, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 973, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 974, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 975, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 976, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION2", "action_id": 2, "data": {}, "index": 977, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 978, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 979, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 980, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 30, "y": 37}, "index": 981, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 982, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 983, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 984, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 33, "y": 40}, "index": 985, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 986, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 987, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 988, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 22, "y": 29}, "index": 989, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 990, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 991, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 992, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 20, "y": 27}, "index": 993, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 994, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 995, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 996, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 33, "y": 36}, "index": 997, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "RESET", "action_id": 0, "data": {}, "index": 998, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION3", "action_id": 3, "data": {}, "index": 999, "levels_completed": 0, "state": "NOT_FINISHED"}
+{"action": "ACTION5", "action_id": 5, "data": {}, "index": 1000, "levels_completed": 0, "state": "NOT_FINISHED"}

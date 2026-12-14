@@ -1,0 +1,5942 @@
+{
+  "created_utc": "2026-10-31T08:07:57.620754+00:00",
+  "dev_games_only": [
+    "ar25",
+    "cn04",
+    "dc22",
+    "ls20",
+    "re86"
+  ],
+  "max_depth": 14,
+  "max_nodes_per_game": 10000,
+  "time_limit_seconds_per_game": 120.0,
+  "diagnostic_only_not_agent_code_or_eval": true,
+  "results": [
+    {
+      "game_id": "ar25",
+      "seed": 0,
+      "solved_level_1": false,
+      "solution_length": null,
+      "solution": null,
+      "expanded_nodes": 7867,
+      "depth_reached": 7,
+      "search_stop": "time_budget",
+      "time_budget_seconds": 120.0,
+      "trace": [],
+      "cyrus_log_analysis": {
+        "available": true,
+        "control_learner_matched_solution_mover": null,
+        "proposed_goal_family_true_at_winning_state": null,
+        "reason": "No level-1 oracle sequence found within the configured bounds."
+      }
+    },
+    {
+      "game_id": "cn04",
+      "seed": 0,
+      "solved_level_1": false,
+      "solution_length": null,
+      "solution": null,
+      "expanded_nodes": 10000,
+      "depth_reached": 4,
+      "search_stop": "node_budget",
+      "time_budget_seconds": 120.0,
+      "trace": [],
+      "cyrus_log_analysis": {
+        "available": true,
+        "control_learner_matched_solution_mover": null,
+        "proposed_goal_family_true_at_winning_state": null,
+        "reason": "No level-1 oracle sequence found within the configured bounds."
+      }
+    },
+    {
+      "game_id": "dc22",
+      "seed": 0,
+      "solved_level_1": false,
+      "solution_length": null,
+      "solution": null,
+      "expanded_nodes": 10000,
+      "depth_reached": 5,
+      "search_stop": "node_budget",
+      "time_budget_seconds": 120.0,
+      "trace": [],
+      "cyrus_log_analysis": {
+        "available": true,
+        "control_learner_matched_solution_mover": null,
+        "proposed_goal_family_true_at_winning_state": null,
+        "reason": "No level-1 oracle sequence found within the configured bounds."
+      }
+    },
+    {
+      "game_id": "ls20",
+      "seed": 0,
+      "solved_level_1": true,
+      "solution_length": 13,
+      "solution": [
+        [
+          3,
+          null,
+          null
+        ],
+        [
+          3,
+          null,
+          null
+        ],
+        [
+          3,
+          null,
+          null
+        ],
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          1,
+          null,
+          null
+        ]
+      ],
+      "expanded_nodes": 1777,
+      "depth_reached": 12,
+      "search_stop": "solution_found",
+      "time_budget_seconds": 120.0,
+      "trace": [
+        {
+          "step": 1,
+          "action_signature": [
+            3,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "92ce8fb779d2332951c90d0a8668f051c7131174cf0d220f3b2f7e04d9905f56",
+              "shape_hash_after": "2d93e44154c3e7154fad968873b6694009a63c0f0b8653e801533a704fec0a22",
+              "before_center_rc": [
+                61.5,
+                33.5
+              ],
+              "after_center_rc": [
+                61.5,
+                34.0
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                48.0,
+                36.0
+              ],
+              "after_center_rc": [
+                48.0,
+                31.0
+              ],
+              "delta_rc": [
+                0.0,
+                -5.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                45.5,
+                36.0
+              ],
+              "after_center_rc": [
+                45.5,
+                31.0
+              ],
+              "delta_rc": [
+                0.0,
+                -5.0
+              ]
+            }
+          ],
+          "changed_pixels": 52,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 2,
+          "action_signature": [
+            3,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "2d93e44154c3e7154fad968873b6694009a63c0f0b8653e801533a704fec0a22",
+              "shape_hash_after": "715ad449f6f5684b7965445c16303aea2c258c820e2b6c57e34268f9037473c2",
+              "before_center_rc": [
+                61.5,
+                34.0
+              ],
+              "after_center_rc": [
+                61.5,
+                34.5
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                48.0,
+                31.0
+              ],
+              "after_center_rc": [
+                48.0,
+                26.0
+              ],
+              "delta_rc": [
+                0.0,
+                -5.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                45.5,
+                31.0
+              ],
+              "after_center_rc": [
+                45.5,
+                26.0
+              ],
+              "delta_rc": [
+                0.0,
+                -5.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "2c55e68fb3bb31c167810934dd9b6f4aeb3ef2e78696a950dd34f3bd14ffaf26",
+              "shape_hash_after": "529325916593a65a17410eba23b7bd79ead1ee3b15595d53f27057cbf2fd3761",
+              "before_center_rc": [
+                61.5,
+                13.0
+              ],
+              "after_center_rc": [
+                61.5,
+                13.5
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            }
+          ],
+          "changed_pixels": 52,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 3,
+          "action_signature": [
+            3,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "715ad449f6f5684b7965445c16303aea2c258c820e2b6c57e34268f9037473c2",
+              "shape_hash_after": "ec15c4fa5e38f586a2a509519a2e7bfa5ab772c7c694b159182dc6981a7e592b",
+              "before_center_rc": [
+                61.5,
+                34.5
+              ],
+              "after_center_rc": [
+                61.5,
+                35.0
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                48.0,
+                26.0
+              ],
+              "after_center_rc": [
+                48.0,
+                21.0
+              ],
+              "delta_rc": [
+                0.0,
+                -5.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                45.5,
+                26.0
+              ],
+              "after_center_rc": [
+                45.5,
+                21.0
+              ],
+              "delta_rc": [
+                0.0,
+                -5.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "529325916593a65a17410eba23b7bd79ead1ee3b15595d53f27057cbf2fd3761",
+              "shape_hash_after": "086fb010f4b248dc2be9fb8dc74152aa88732dd5cdd5fe6b1289bad83b410542",
+              "before_center_rc": [
+                61.5,
+                13.5
+              ],
+              "after_center_rc": [
+                61.5,
+                14.0
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            }
+          ],
+          "changed_pixels": 52,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 4,
+          "action_signature": [
+            1,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "ec15c4fa5e38f586a2a509519a2e7bfa5ab772c7c694b159182dc6981a7e592b",
+              "shape_hash_after": "7f1a5b631ecc8fa5ec2783bb6a7dc095043ba40c6de344724ede5a55434cb861",
+              "before_center_rc": [
+                61.5,
+                35.0
+              ],
+              "after_center_rc": [
+                61.5,
+                35.5
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                48.0,
+                21.0
+              ],
+              "after_center_rc": [
+                43.0,
+                21.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                45.5,
+                21.0
+              ],
+              "after_center_rc": [
+                40.5,
+                21.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "086fb010f4b248dc2be9fb8dc74152aa88732dd5cdd5fe6b1289bad83b410542",
+              "shape_hash_after": "f9b1d566065a0d4f6dc994e30670ca9e7bbe04f82d1289264144672da564622d",
+              "before_center_rc": [
+                61.5,
+                14.0
+              ],
+              "after_center_rc": [
+                61.5,
+                14.5
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            }
+          ],
+          "changed_pixels": 52,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 5,
+          "action_signature": [
+            1,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "7f1a5b631ecc8fa5ec2783bb6a7dc095043ba40c6de344724ede5a55434cb861",
+              "shape_hash_after": "5d93ec4a7747b5178a249a8c94cd1324c7cfed7f41915440399d6cb88ade7d7d",
+              "before_center_rc": [
+                61.5,
+                35.5
+              ],
+              "after_center_rc": [
+                61.5,
+                36.0
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                43.0,
+                21.0
+              ],
+              "after_center_rc": [
+                38.0,
+                21.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                40.5,
+                21.0
+              ],
+              "after_center_rc": [
+                35.5,
+                21.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "f9b1d566065a0d4f6dc994e30670ca9e7bbe04f82d1289264144672da564622d",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                61.5,
+                14.5
+              ],
+              "after_center_rc": [
+                61.5,
+                15.0
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            }
+          ],
+          "changed_pixels": 52,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 6,
+          "action_signature": [
+            1,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "38bcbd6c4d9ec1b4d7ccced4787b5a50788f4ae2e8ea02e97f6afd4bee41562d",
+              "shape_hash_after": "77857c58184e2f6c5dafad84c42ec67d7d2326118fa4f93cb25b92fc01a46e6c",
+              "before_center_rc": [
+                56.7,
+                4.7
+              ],
+              "after_center_rc": [
+                56.7,
+                6.3
+              ],
+              "delta_rc": [
+                0.0,
+                1.6
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                38.0,
+                21.0
+              ],
+              "after_center_rc": [
+                33.0,
+                21.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                35.5,
+                21.0
+              ],
+              "after_center_rc": [
+                30.5,
+                21.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "529325916593a65a17410eba23b7bd79ead1ee3b15595d53f27057cbf2fd3761",
+              "shape_hash_after": "529325916593a65a17410eba23b7bd79ead1ee3b15595d53f27057cbf2fd3761",
+              "before_center_rc": [
+                59.5,
+                7.5
+              ],
+              "after_center_rc": [
+                59.5,
+                3.5
+              ],
+              "delta_rc": [
+                0.0,
+                -4.0
+              ]
+            }
+          ],
+          "changed_pixels": 58,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 7,
+          "action_signature": [
+            1,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "5d93ec4a7747b5178a249a8c94cd1324c7cfed7f41915440399d6cb88ade7d7d",
+              "shape_hash_after": "cbb0e35386dde926adaea1f1f0445986e2489a0faa54bac927562efdc4a667b8",
+              "before_center_rc": [
+                61.5,
+                36.0
+              ],
+              "after_center_rc": [
+                61.5,
+                36.5
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                33.0,
+                21.0
+              ],
+              "after_center_rc": [
+                28.0,
+                21.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                30.5,
+                21.0
+              ],
+              "after_center_rc": [
+                25.5,
+                21.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "f341f9b700ae73ec78aa84d0ca3b16b67a87ec12359d5ef207ad97e908f85300",
+              "before_center_rc": [
+                61.5,
+                15.0
+              ],
+              "after_center_rc": [
+                61.5,
+                15.5
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            }
+          ],
+          "changed_pixels": 52,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 8,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "cbb0e35386dde926adaea1f1f0445986e2489a0faa54bac927562efdc4a667b8",
+              "shape_hash_after": "a21cc9ae5249c0cd02c8ca7cabba138aab55576e4b3d82e6f09bed9d7adc9967",
+              "before_center_rc": [
+                61.5,
+                36.5
+              ],
+              "after_center_rc": [
+                61.5,
+                37.0
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                28.0,
+                21.0
+              ],
+              "after_center_rc": [
+                28.0,
+                26.0
+              ],
+              "delta_rc": [
+                0.0,
+                5.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                25.5,
+                21.0
+              ],
+              "after_center_rc": [
+                25.5,
+                26.0
+              ],
+              "delta_rc": [
+                0.0,
+                5.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "f341f9b700ae73ec78aa84d0ca3b16b67a87ec12359d5ef207ad97e908f85300",
+              "shape_hash_after": "8f57f45815b8f66a53c2f4a39d12465870a5484db834f811bb136642192d5c93",
+              "before_center_rc": [
+                61.5,
+                15.5
+              ],
+              "after_center_rc": [
+                61.5,
+                16.0
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            }
+          ],
+          "changed_pixels": 52,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 9,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "a21cc9ae5249c0cd02c8ca7cabba138aab55576e4b3d82e6f09bed9d7adc9967",
+              "shape_hash_after": "a685109fdf4d332d3ec57da6326802e7dcbfd6d93e11735d38e78a5c41c2e3bb",
+              "before_center_rc": [
+                61.5,
+                37.0
+              ],
+              "after_center_rc": [
+                61.5,
+                37.5
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                28.0,
+                26.0
+              ],
+              "after_center_rc": [
+                28.0,
+                31.0
+              ],
+              "delta_rc": [
+                0.0,
+                5.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                25.5,
+                26.0
+              ],
+              "after_center_rc": [
+                25.5,
+                31.0
+              ],
+              "delta_rc": [
+                0.0,
+                5.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "8f57f45815b8f66a53c2f4a39d12465870a5484db834f811bb136642192d5c93",
+              "shape_hash_after": "837b36904fde01f6c2614078438de2df4375c5e6f3c2a9320f7f8a0f63074c09",
+              "before_center_rc": [
+                61.5,
+                16.0
+              ],
+              "after_center_rc": [
+                61.5,
+                16.5
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            }
+          ],
+          "changed_pixels": 52,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 10,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "a685109fdf4d332d3ec57da6326802e7dcbfd6d93e11735d38e78a5c41c2e3bb",
+              "shape_hash_after": "b95a5a1a31a405cc31d5d0fd651bbf149e53d2a82c01168b2f8434df9cd8298c",
+              "before_center_rc": [
+                61.5,
+                37.5
+              ],
+              "after_center_rc": [
+                61.5,
+                38.0
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                28.0,
+                31.0
+              ],
+              "after_center_rc": [
+                28.0,
+                36.0
+              ],
+              "delta_rc": [
+                0.0,
+                5.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                25.5,
+                31.0
+              ],
+              "after_center_rc": [
+                25.5,
+                36.0
+              ],
+              "delta_rc": [
+                0.0,
+                5.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "2b5a41706a8a0a6e786be3b713c85ffce8c01b7986d68b734fe9c644928545ed",
+              "shape_hash_after": "375b834dd22799e81f57decc523825148fe9b6a63be75fd3f60c1bc49a869e86",
+              "before_center_rc": [
+                35.11,
+                35.24
+              ],
+              "after_center_rc": [
+                36.73,
+                35.02
+              ],
+              "delta_rc": [
+                1.62,
+                -0.22
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "837b36904fde01f6c2614078438de2df4375c5e6f3c2a9320f7f8a0f63074c09",
+              "shape_hash_after": "e7ccc4ee1e0132ec35a46bb05d9e79419ff56159ddc5af74b9222e73692d4969",
+              "before_center_rc": [
+                61.5,
+                16.5
+              ],
+              "after_center_rc": [
+                61.5,
+                17.0
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            }
+          ],
+          "changed_pixels": 52,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 11,
+          "action_signature": [
+            1,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "b95a5a1a31a405cc31d5d0fd651bbf149e53d2a82c01168b2f8434df9cd8298c",
+              "shape_hash_after": "50b75895385ff39ae1dee9a7d37cf23c674452196d3c05688faaaa34ffd04ab1",
+              "before_center_rc": [
+                61.5,
+                38.0
+              ],
+              "after_center_rc": [
+                61.5,
+                38.5
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                28.0,
+                36.0
+              ],
+              "after_center_rc": [
+                23.0,
+                36.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                25.5,
+                36.0
+              ],
+              "after_center_rc": [
+                20.5,
+                36.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "3911299602ce10cbafb75d48ff85df64a839c40d43493724451c317277dd0c1b",
+              "shape_hash_after": "40acb28e5ba39c422295c0cc16f2695df97a733201603fb915d016d403d8f34b",
+              "before_center_rc": [
+                16.72,
+                36.0
+              ],
+              "after_center_rc": [
+                13.91,
+                36.0
+              ],
+              "delta_rc": [
+                -2.81,
+                0.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "e7ccc4ee1e0132ec35a46bb05d9e79419ff56159ddc5af74b9222e73692d4969",
+              "shape_hash_after": "74c0cf2304be86f72b87676738b8a283591cd51a0743fc48085e10890e7167f0",
+              "before_center_rc": [
+                61.5,
+                17.0
+              ],
+              "after_center_rc": [
+                61.5,
+                17.5
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            }
+          ],
+          "changed_pixels": 52,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 12,
+          "action_signature": [
+            1,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "50b75895385ff39ae1dee9a7d37cf23c674452196d3c05688faaaa34ffd04ab1",
+              "shape_hash_after": "8012a45983176d7e1afc8f18627c48ae52481e7f5fd0a1874bd7818bcdee27c4",
+              "before_center_rc": [
+                61.5,
+                38.5
+              ],
+              "after_center_rc": [
+                61.5,
+                39.0
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                23.0,
+                36.0
+              ],
+              "after_center_rc": [
+                18.0,
+                36.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                20.5,
+                36.0
+              ],
+              "after_center_rc": [
+                15.5,
+                36.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "40acb28e5ba39c422295c0cc16f2695df97a733201603fb915d016d403d8f34b",
+              "shape_hash_after": "f7f68d83ab28aa5e6742fe6307732ea0565e85ba967ae34afb2a3f7ba425f010",
+              "before_center_rc": [
+                13.91,
+                36.0
+              ],
+              "after_center_rc": [
+                11.26,
+                36.0
+              ],
+              "delta_rc": [
+                -2.65,
+                0.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "74c0cf2304be86f72b87676738b8a283591cd51a0743fc48085e10890e7167f0",
+              "shape_hash_after": "19c055231227eb2c62d4d65e77f60ad1e34d87e2abeb4b41167e7eef52674a79",
+              "before_center_rc": [
+                61.5,
+                17.5
+              ],
+              "after_center_rc": [
+                61.5,
+                18.0
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            }
+          ],
+          "changed_pixels": 52,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 13,
+          "action_signature": [
+            1,
+            null,
+            null
+          ],
+          "levels_completed": 1,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 11,
+              "shape_hash_before": "8012a45983176d7e1afc8f18627c48ae52481e7f5fd0a1874bd7818bcdee27c4",
+              "shape_hash_after": "619d03c0f87bf308e9f00584dda6d81555ebf3bcaa5cca5231f25c465f0a460f",
+              "before_center_rc": [
+                61.5,
+                39.0
+              ],
+              "after_center_rc": [
+                61.5,
+                39.5
+              ],
+              "delta_rc": [
+                0.0,
+                0.5
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "shape_hash_after": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+              "before_center_rc": [
+                18.0,
+                36.0
+              ],
+              "after_center_rc": [
+                13.0,
+                36.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 12,
+              "shape_hash_before": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "shape_hash_after": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+              "before_center_rc": [
+                15.5,
+                36.0
+              ],
+              "after_center_rc": [
+                10.5,
+                36.0
+              ],
+              "delta_rc": [
+                -5.0,
+                0.0
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "ad47fc2949471e34f846fb9b1d002677c94dd5b5bb485483d0195a5c57a6ad09",
+              "shape_hash_after": "529325916593a65a17410eba23b7bd79ead1ee3b15595d53f27057cbf2fd3761",
+              "before_center_rc": [
+                11.6,
+                36.4
+              ],
+              "after_center_rc": [
+                59.5,
+                3.5
+              ],
+              "delta_rc": [
+                47.9,
+                -32.9
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "529325916593a65a17410eba23b7bd79ead1ee3b15595d53f27057cbf2fd3761",
+              "shape_hash_after": "529325916593a65a17410eba23b7bd79ead1ee3b15595d53f27057cbf2fd3761",
+              "before_center_rc": [
+                59.5,
+                3.5
+              ],
+              "after_center_rc": [
+                61.5,
+                56.5
+              ],
+              "delta_rc": [
+                2.0,
+                53.0
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                13.0,
+                35.0
+              ],
+              "after_center_rc": [
+                32.0,
+                20.0
+              ],
+              "delta_rc": [
+                19.0,
+                -15.0
+              ]
+            },
+            {
+              "color": 8,
+              "shape_hash_before": "529325916593a65a17410eba23b7bd79ead1ee3b15595d53f27057cbf2fd3761",
+              "shape_hash_after": "529325916593a65a17410eba23b7bd79ead1ee3b15595d53f27057cbf2fd3761",
+              "before_center_rc": [
+                61.5,
+                56.5
+              ],
+              "after_center_rc": [
+                61.5,
+                59.5
+              ],
+              "delta_rc": [
+                0.0,
+                3.0
+              ]
+            },
+            {
+              "color": 8,
+              "shape_hash_before": "529325916593a65a17410eba23b7bd79ead1ee3b15595d53f27057cbf2fd3761",
+              "shape_hash_after": "529325916593a65a17410eba23b7bd79ead1ee3b15595d53f27057cbf2fd3761",
+              "before_center_rc": [
+                61.5,
+                59.5
+              ],
+              "after_center_rc": [
+                61.5,
+                62.5
+              ],
+              "delta_rc": [
+                0.0,
+                3.0
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "2caceda39ee7b2cf986b95f3cd4a5f13db897053fa20ff1dc7c5dc97c8b8e9d8",
+              "shape_hash_after": "c1de8ad410ba2d3981a0185ae87063855228accef708090c0fc440bbd953d44b",
+              "before_center_rc": [
+                36.02,
+                35.08
+              ],
+              "after_center_rc": [
+                34.89,
+                35.13
+              ],
+              "delta_rc": [
+                -1.13,
+                0.05
+              ]
+            },
+            {
+              "color": 3,
+              "shape_hash_before": "f7f68d83ab28aa5e6742fe6307732ea0565e85ba967ae34afb2a3f7ba425f010",
+              "shape_hash_after": "31f3a7f679dc97aa44d442002393d7827e2b1ac91e20c3c3b716ad33037f1e7e",
+              "before_center_rc": [
+                11.26,
+                36.0
+              ],
+              "after_center_rc": [
+                61.5,
+                18.5
+              ],
+              "delta_rc": [
+                50.24,
+                -17.5
+              ]
+            },
+            {
+              "color": 1,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                32.0,
+                20.0
+              ],
+              "after_center_rc": [
+                33.0,
+                21.0
+              ],
+              "delta_rc": [
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "changed_pixels": 49,
+          "level_advance_frame_captured": true
+        }
+      ],
+      "cyrus_log_analysis": {
+        "available": true,
+        "cyrus_system2_log": "research\\system2\\clean_evaluation_2026-10-30\\20261030T061632Z\\fresh_memory\\ls20_takeover_off_ranking_off_seed0\\system2.jsonl",
+        "logged_candidate_name_count": 18,
+        "logged_hypotheses_true_at_winning_state": [
+          {
+            "name": "contact(11,3)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(11,5)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(12,9)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(3,11)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(3,5)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(5,11)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(5,3)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(5,8)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(5,9)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(8,5)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(9,12)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(9,5)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "relation('adjacent', (10, 10, 4, 2), (4, 52, 4, 1))",
+            "kind": "relation",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "relation('near', (4, 52, 4, 1), (40, 42, 3, 3))",
+            "kind": "relation",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          }
+        ],
+        "proposed_goal_family_true_at_winning_state": true,
+        "verified_effects_in_clean_log": 148,
+        "verified_solution_mover_matches": [
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 14,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 14,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 14,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 14,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 14,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 14,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 14,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 15,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 15,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 15,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 15,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 15,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 15,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 15,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 16,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 16,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 16,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 16,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 16,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 16,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 16,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 17,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 17,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 17,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 17,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 17,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 17,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 17,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 18,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 18,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 18,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 18,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 18,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 18,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 18,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 19,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 19,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 19,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 19,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 19,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 19,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 19,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 0.909
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 0.909
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 0.909
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 14,
+            "model_prequential_accuracy": 0.917
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 14,
+            "model_prequential_accuracy": 0.917
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 14,
+            "model_prequential_accuracy": 0.917
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 15,
+            "model_prequential_accuracy": 0.923
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 15,
+            "model_prequential_accuracy": 0.923
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 15,
+            "model_prequential_accuracy": 0.923
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 16,
+            "model_prequential_accuracy": 0.929
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 16,
+            "model_prequential_accuracy": 0.929
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 16,
+            "model_prequential_accuracy": 0.929
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 17,
+            "model_prequential_accuracy": 0.933
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 17,
+            "model_prequential_accuracy": 0.933
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 17,
+            "model_prequential_accuracy": 0.933
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 4,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 20,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 20,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 20,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 20,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 20,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 20,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 20,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 4,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              5
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 21,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 21,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 21,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 21,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 21,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 21,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              -5,
+              0
+            ],
+            "model_trials": 21,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 0.909
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 0.909
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "a8a8c369926b5c57b05cf1d81d4eda081fca49057ab6318aaff7b88001a002dd",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 0.909
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 0.909
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 0.909
+          },
+          {
+            "action_id": 3,
+            "shape_hash": "64b34bf68a01fdffaddc33616e624ec7e61044e4fc8720f3e9abbfe3ff23c8ee",
+            "vector_rc": [
+              0,
+              -5
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 0.909
+          }
+        ],
+        "control_learner_matched_solution_mover": true
+      }
+    },
+    {
+      "game_id": "re86",
+      "seed": 0,
+      "solved_level_1": false,
+      "solution_length": null,
+      "solution": null,
+      "expanded_nodes": 10000,
+      "depth_reached": 7,
+      "search_stop": "node_budget",
+      "time_budget_seconds": 120.0,
+      "trace": [],
+      "cyrus_log_analysis": {
+        "available": true,
+        "control_learner_matched_solution_mover": null,
+        "proposed_goal_family_true_at_winning_state": null,
+        "reason": "No level-1 oracle sequence found within the configured bounds."
+      }
+    }
+  ]
+}

@@ -1,0 +1,2858 @@
+{
+  "created_utc": "2026-10-31T06:17:29.892942+00:00",
+  "games": [
+    "ar25",
+    "cn04",
+    "dc22",
+    "ls20",
+    "re86"
+  ],
+  "development_games": [
+    "ar25",
+    "cn04",
+    "dc22",
+    "ls20",
+    "re86"
+  ],
+  "held_out_games": [],
+  "seeds_evaluated": [
+    0
+  ],
+  "layout_hashes_seeds_0_to_4": {
+    "ar25": {
+      "0": "a874bc9fd78ac5c3e729c15cc2d3afbaa52271847177d5e8580e87af2b4b83b6",
+      "1": "a874bc9fd78ac5c3e729c15cc2d3afbaa52271847177d5e8580e87af2b4b83b6",
+      "2": "a874bc9fd78ac5c3e729c15cc2d3afbaa52271847177d5e8580e87af2b4b83b6",
+      "3": "a874bc9fd78ac5c3e729c15cc2d3afbaa52271847177d5e8580e87af2b4b83b6",
+      "4": "a874bc9fd78ac5c3e729c15cc2d3afbaa52271847177d5e8580e87af2b4b83b6"
+    },
+    "cn04": {
+      "0": "0ccad6a075659c25d756122f5b9aa60553c23bd9fc5101b8a7b1c70146f1e02d",
+      "1": "0ccad6a075659c25d756122f5b9aa60553c23bd9fc5101b8a7b1c70146f1e02d",
+      "2": "0ccad6a075659c25d756122f5b9aa60553c23bd9fc5101b8a7b1c70146f1e02d",
+      "3": "0ccad6a075659c25d756122f5b9aa60553c23bd9fc5101b8a7b1c70146f1e02d",
+      "4": "0ccad6a075659c25d756122f5b9aa60553c23bd9fc5101b8a7b1c70146f1e02d"
+    },
+    "dc22": {
+      "0": "9fbf1c933c7b6b321493fc0fd3dbeffb0a51c7f845916690e6609b8d637de2f6",
+      "1": "9fbf1c933c7b6b321493fc0fd3dbeffb0a51c7f845916690e6609b8d637de2f6",
+      "2": "9fbf1c933c7b6b321493fc0fd3dbeffb0a51c7f845916690e6609b8d637de2f6",
+      "3": "9fbf1c933c7b6b321493fc0fd3dbeffb0a51c7f845916690e6609b8d637de2f6",
+      "4": "9fbf1c933c7b6b321493fc0fd3dbeffb0a51c7f845916690e6609b8d637de2f6"
+    },
+    "ls20": {
+      "0": "cfe5196fb75182bbcf1368da5c1298bbac7864ebb054d7dd1c9babee229b77a4",
+      "1": "cfe5196fb75182bbcf1368da5c1298bbac7864ebb054d7dd1c9babee229b77a4",
+      "2": "cfe5196fb75182bbcf1368da5c1298bbac7864ebb054d7dd1c9babee229b77a4",
+      "3": "cfe5196fb75182bbcf1368da5c1298bbac7864ebb054d7dd1c9babee229b77a4",
+      "4": "cfe5196fb75182bbcf1368da5c1298bbac7864ebb054d7dd1c9babee229b77a4"
+    },
+    "re86": {
+      "0": "f7f4f61cd5dd3078ad9f6c6ffa1926d2ee17fbfed933edbfb667980511cfb73b",
+      "1": "f7f4f61cd5dd3078ad9f6c6ffa1926d2ee17fbfed933edbfb667980511cfb73b",
+      "2": "f7f4f61cd5dd3078ad9f6c6ffa1926d2ee17fbfed933edbfb667980511cfb73b",
+      "3": "f7f4f61cd5dd3078ad9f6c6ffa1926d2ee17fbfed933edbfb667980511cfb73b",
+      "4": "f7f4f61cd5dd3078ad9f6c6ffa1926d2ee17fbfed933edbfb667980511cfb73b"
+    }
+  },
+  "unique_layouts_per_game": {
+    "ar25": 1,
+    "cn04": 1,
+    "dc22": 1,
+    "ls20": 1,
+    "re86": 1
+  },
+  "effective_layout_n": {
+    "min": 1,
+    "max": 1
+  },
+  "action_budget": 200,
+  "fresh_memory_per_run": true,
+  "relational_planner_enabled": false,
+  "local_llm_enabled": false,
+  "summary": {
+    "conditions": {
+      "takeover_off_ranking_off": {
+        "games": 5,
+        "total_levels": 0,
+        "mean_levels_per_game": 0.0,
+        "scorecard_percentage": 0.0,
+        "scorecard_percentage_without_ar25": 0.0,
+        "dev_mean_levels": 0.0,
+        "held_out_mean_levels": null,
+        "dev_scorecard_percentage": 0.0,
+        "held_out_scorecard_percentage": null
+      },
+      "takeover_on_ranking_off": {
+        "games": 5,
+        "total_levels": 0,
+        "mean_levels_per_game": 0.0,
+        "scorecard_percentage": 0.0,
+        "scorecard_percentage_without_ar25": 0.0,
+        "dev_mean_levels": 0.0,
+        "held_out_mean_levels": null,
+        "dev_scorecard_percentage": 0.0,
+        "held_out_scorecard_percentage": null
+      },
+      "takeover_off_ranking_on": {
+        "games": 5,
+        "total_levels": 0,
+        "mean_levels_per_game": 0.0,
+        "scorecard_percentage": 0.0,
+        "scorecard_percentage_without_ar25": 0.0,
+        "dev_mean_levels": 0.0,
+        "held_out_mean_levels": null,
+        "dev_scorecard_percentage": 0.0,
+        "held_out_scorecard_percentage": null
+      },
+      "takeover_on_ranking_on": {
+        "games": 5,
+        "total_levels": 0,
+        "mean_levels_per_game": 0.0,
+        "scorecard_percentage": 0.0,
+        "scorecard_percentage_without_ar25": 0.0,
+        "dev_mean_levels": 0.0,
+        "held_out_mean_levels": null,
+        "dev_scorecard_percentage": 0.0,
+        "held_out_scorecard_percentage": null
+      }
+    },
+    "per_game": [
+      {
+        "game_id": "ar25",
+        "split": "dev",
+        "takeover_off_ranking_off_levels": 0,
+        "takeover_off_ranking_off_scorecard": 0.0,
+        "takeover_off_ranking_off_actions": 200,
+        "takeover_off_ranking_off_first_level_action": null,
+        "takeover_on_ranking_off_levels": 0,
+        "takeover_on_ranking_off_scorecard": 0.0,
+        "takeover_on_ranking_off_actions": 200,
+        "takeover_on_ranking_off_first_level_action": null,
+        "takeover_off_ranking_on_levels": 0,
+        "takeover_off_ranking_on_scorecard": 0.0,
+        "takeover_off_ranking_on_actions": 200,
+        "takeover_off_ranking_on_first_level_action": null,
+        "takeover_on_ranking_on_levels": 0,
+        "takeover_on_ranking_on_scorecard": 0.0,
+        "takeover_on_ranking_on_actions": 200,
+        "takeover_on_ranking_on_first_level_action": null
+      },
+      {
+        "game_id": "cn04",
+        "split": "dev",
+        "takeover_off_ranking_off_levels": 0,
+        "takeover_off_ranking_off_scorecard": 0.0,
+        "takeover_off_ranking_off_actions": 200,
+        "takeover_off_ranking_off_first_level_action": null,
+        "takeover_on_ranking_off_levels": 0,
+        "takeover_on_ranking_off_scorecard": 0.0,
+        "takeover_on_ranking_off_actions": 200,
+        "takeover_on_ranking_off_first_level_action": null,
+        "takeover_off_ranking_on_levels": 0,
+        "takeover_off_ranking_on_scorecard": 0.0,
+        "takeover_off_ranking_on_actions": 200,
+        "takeover_off_ranking_on_first_level_action": null,
+        "takeover_on_ranking_on_levels": 0,
+        "takeover_on_ranking_on_scorecard": 0.0,
+        "takeover_on_ranking_on_actions": 200,
+        "takeover_on_ranking_on_first_level_action": null
+      },
+      {
+        "game_id": "dc22",
+        "split": "dev",
+        "takeover_off_ranking_off_levels": 0,
+        "takeover_off_ranking_off_scorecard": 0.0,
+        "takeover_off_ranking_off_actions": 200,
+        "takeover_off_ranking_off_first_level_action": null,
+        "takeover_on_ranking_off_levels": 0,
+        "takeover_on_ranking_off_scorecard": 0.0,
+        "takeover_on_ranking_off_actions": 200,
+        "takeover_on_ranking_off_first_level_action": null,
+        "takeover_off_ranking_on_levels": 0,
+        "takeover_off_ranking_on_scorecard": 0.0,
+        "takeover_off_ranking_on_actions": 200,
+        "takeover_off_ranking_on_first_level_action": null,
+        "takeover_on_ranking_on_levels": 0,
+        "takeover_on_ranking_on_scorecard": 0.0,
+        "takeover_on_ranking_on_actions": 200,
+        "takeover_on_ranking_on_first_level_action": null
+      },
+      {
+        "game_id": "ls20",
+        "split": "dev",
+        "takeover_off_ranking_off_levels": 0,
+        "takeover_off_ranking_off_scorecard": 0.0,
+        "takeover_off_ranking_off_actions": 200,
+        "takeover_off_ranking_off_first_level_action": null,
+        "takeover_on_ranking_off_levels": 0,
+        "takeover_on_ranking_off_scorecard": 0.0,
+        "takeover_on_ranking_off_actions": 200,
+        "takeover_on_ranking_off_first_level_action": null,
+        "takeover_off_ranking_on_levels": 0,
+        "takeover_off_ranking_on_scorecard": 0.0,
+        "takeover_off_ranking_on_actions": 200,
+        "takeover_off_ranking_on_first_level_action": null,
+        "takeover_on_ranking_on_levels": 0,
+        "takeover_on_ranking_on_scorecard": 0.0,
+        "takeover_on_ranking_on_actions": 200,
+        "takeover_on_ranking_on_first_level_action": null
+      },
+      {
+        "game_id": "re86",
+        "split": "dev",
+        "takeover_off_ranking_off_levels": 0,
+        "takeover_off_ranking_off_scorecard": 0.0,
+        "takeover_off_ranking_off_actions": 200,
+        "takeover_off_ranking_off_first_level_action": null,
+        "takeover_on_ranking_off_levels": 0,
+        "takeover_on_ranking_off_scorecard": 0.0,
+        "takeover_on_ranking_off_actions": 200,
+        "takeover_on_ranking_off_first_level_action": null,
+        "takeover_off_ranking_on_levels": 0,
+        "takeover_off_ranking_on_scorecard": 0.0,
+        "takeover_off_ranking_on_actions": 200,
+        "takeover_off_ranking_on_first_level_action": null,
+        "takeover_on_ranking_on_levels": 0,
+        "takeover_on_ranking_on_scorecard": 0.0,
+        "takeover_on_ranking_on_actions": 200,
+        "takeover_on_ranking_on_first_level_action": null
+      }
+    ]
+  },
+  "frame_change_baselines": {
+    "takeover_off_ranking_off": [
+      {
+        "game_id": "ar25",
+        "rows": 198,
+        "model_classification": {
+          "n": 137,
+          "accuracy": 0.9927007299270073
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 137,
+            "accuracy": 0.948905109489051
+          },
+          "online_majority": {
+            "n": 137,
+            "accuracy": 0.948905109489051
+          },
+          "last_outcome_same_signature": {
+            "n": 131,
+            "accuracy": 0.9923664122137404
+          },
+          "move_vs_click": {
+            "n": 137,
+            "accuracy": 0.9927007299270073
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 198,
+            "accuracy": 0.9444444444444444
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "accuracy": 0.9444444444444444
+          },
+          "online_majority": {
+            "n": 197,
+            "accuracy": 0.9441624365482234
+          },
+          "last_outcome_same_signature": {
+            "n": 182,
+            "accuracy": 0.9945054945054945
+          },
+          "move_vs_click": {
+            "n": 198,
+            "accuracy": 0.9949494949494949
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 137,
+            "brier": 0.029118601073043794
+          },
+          "always_changed": {
+            "n": 198,
+            "brier": 0.05555555555555555
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "brier": 0.05555555555555555
+          },
+          "online_majority": {
+            "n": 197,
+            "brier": 0.054832068445323706
+          },
+          "last_outcome_same_signature": {
+            "n": 182,
+            "brier": 0.005494505494505495
+          },
+          "move_vs_click": {
+            "n": 198,
+            "brier": 0.005050505050505051
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 137,
+            "brier": 0.029118601073043794
+          },
+          "always_changed": {
+            "n": 137,
+            "brier": 0.051094890510948905
+          },
+          "online_majority": {
+            "n": 137,
+            "brier": 0.039771192351327846
+          },
+          "last_outcome_same_signature": {
+            "n": 131,
+            "brier": 0.007633587786259542
+          },
+          "move_vs_click": {
+            "n": 137,
+            "brier": 0.0072992700729927005
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 4,
+            "mean_probability": 0.13640875,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 2,
+            "mean_probability": 0.225,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 22,
+            "mean_probability": 0.75,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 55,
+            "mean_probability": 0.8427128,
+            "observed_rate": 0.9818181818181818
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 54,
+            "mean_probability": 0.9269234074074069,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "cn04",
+        "rows": 198,
+        "model_classification": {
+          "n": 77,
+          "accuracy": 0.8441558441558441
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 77,
+            "accuracy": 0.7922077922077922
+          },
+          "online_majority": {
+            "n": 77,
+            "accuracy": 0.7922077922077922
+          },
+          "last_outcome_same_signature": {
+            "n": 77,
+            "accuracy": 0.961038961038961
+          },
+          "move_vs_click": {
+            "n": 77,
+            "accuracy": 0.7922077922077922
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 198,
+            "accuracy": 0.8131313131313131
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "accuracy": 0.8131313131313131
+          },
+          "online_majority": {
+            "n": 197,
+            "accuracy": 0.8121827411167513
+          },
+          "last_outcome_same_signature": {
+            "n": 185,
+            "accuracy": 0.8864864864864865
+          },
+          "move_vs_click": {
+            "n": 198,
+            "accuracy": 0.8181818181818182
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 124,
+            "brier": 0.1501641110068629
+          },
+          "always_changed": {
+            "n": 198,
+            "brier": 0.18686868686868688
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "brier": 0.18686868686868688
+          },
+          "online_majority": {
+            "n": 197,
+            "brier": 0.15601216184280725
+          },
+          "last_outcome_same_signature": {
+            "n": 185,
+            "brier": 0.11351351351351352
+          },
+          "move_vs_click": {
+            "n": 198,
+            "brier": 0.18181818181818182
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 124,
+            "brier": 0.1501641110068629
+          },
+          "always_changed": {
+            "n": 124,
+            "brier": 0.12903225806451613
+          },
+          "online_majority": {
+            "n": 124,
+            "brier": 0.11854900297167188
+          },
+          "last_outcome_same_signature": {
+            "n": 124,
+            "brier": 0.056451612903225805
+          },
+          "move_vs_click": {
+            "n": 124,
+            "brier": 0.12903225806451613
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 8,
+            "mean_probability": 0.15029775,
+            "observed_rate": 0.5
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 14,
+            "mean_probability": 0.23526071428571432,
+            "observed_rate": 0.35714285714285715
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 4,
+            "mean_probability": 0.35340900000000003,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 5,
+            "mean_probability": 0.4334186,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 14,
+            "mean_probability": 0.531546,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 19,
+            "mean_probability": 0.639742157894737,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 23,
+            "mean_probability": 0.7463787826086957,
+            "observed_rate": 0.8695652173913043
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 19,
+            "mean_probability": 0.8436716315789475,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 18,
+            "mean_probability": 0.9200055555555555,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "dc22",
+        "rows": 199,
+        "model_classification": {
+          "n": 166,
+          "accuracy": 1.0
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 166,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 166,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 166,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 166,
+            "accuracy": 1.0
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 0.9949748743718593
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 0.9949748743718593
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 0.9949494949494949
+          },
+          "last_outcome_same_signature": {
+            "n": 191,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 0.9798994974874372
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 166,
+            "brier": 0.01267973613809036
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.005025125628140704
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.005025125628140704
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.005064673355198014
+          },
+          "last_outcome_same_signature": {
+            "n": 191,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.020100502512562814
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 166,
+            "brier": 0.01267973613809036
+          },
+          "always_changed": {
+            "n": 166,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 166,
+            "brier": 1.3156233178860771e-05
+          },
+          "last_outcome_same_signature": {
+            "n": 166,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 166,
+            "brier": 0.0
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 11,
+            "mean_probability": 0.75,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 40,
+            "mean_probability": 0.850873,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 115,
+            "mean_probability": 0.9377573130434799,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "ls20",
+        "rows": 199,
+        "model_classification": {
+          "n": 173,
+          "accuracy": 1.0
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 173,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 173,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 173,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 173,
+            "accuracy": 1.0
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 195,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 1.0
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 173,
+            "brier": 0.01525026510452023
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 195,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.0
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 173,
+            "brier": 0.01525026510452023
+          },
+          "always_changed": {
+            "n": 173,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 173,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 173,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 173,
+            "brier": 0.0
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 12,
+            "mean_probability": 0.75,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 60,
+            "mean_probability": 0.850873,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 101,
+            "mean_probability": 0.9328762376237624,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "re86",
+        "rows": 199,
+        "model_classification": {
+          "n": 167,
+          "accuracy": 1.0
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 167,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 167,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 167,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 167,
+            "accuracy": 1.0
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 194,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 1.0
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 167,
+            "brier": 0.014384269552305389
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 194,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.0
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 167,
+            "brier": 0.014384269552305389
+          },
+          "always_changed": {
+            "n": 167,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 167,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 167,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 167,
+            "brier": 0.0
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 12,
+            "mean_probability": 0.75,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 51,
+            "mean_probability": 0.8481636862745099,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 104,
+            "mean_probability": 0.9391878173076932,
+            "observed_rate": 1.0
+          }
+        ]
+      }
+    ],
+    "takeover_on_ranking_off": [
+      {
+        "game_id": "ar25",
+        "rows": 198,
+        "model_classification": {
+          "n": 101,
+          "accuracy": 0.9504950495049505
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 101,
+            "accuracy": 0.8910891089108911
+          },
+          "online_majority": {
+            "n": 101,
+            "accuracy": 0.8910891089108911
+          },
+          "last_outcome_same_signature": {
+            "n": 95,
+            "accuracy": 0.9263157894736842
+          },
+          "move_vs_click": {
+            "n": 101,
+            "accuracy": 0.9504950495049505
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 198,
+            "accuracy": 0.8888888888888888
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "accuracy": 0.8888888888888888
+          },
+          "online_majority": {
+            "n": 197,
+            "accuracy": 0.8883248730964467
+          },
+          "last_outcome_same_signature": {
+            "n": 182,
+            "accuracy": 0.9285714285714286
+          },
+          "move_vs_click": {
+            "n": 198,
+            "accuracy": 0.9393939393939394
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 117,
+            "brier": 0.07734540706165811
+          },
+          "always_changed": {
+            "n": 198,
+            "brier": 0.1111111111111111
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "brier": 0.1111111111111111
+          },
+          "online_majority": {
+            "n": 197,
+            "brier": 0.10188202708915081
+          },
+          "last_outcome_same_signature": {
+            "n": 182,
+            "brier": 0.07142857142857142
+          },
+          "move_vs_click": {
+            "n": 198,
+            "brier": 0.06060606060606061
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 117,
+            "brier": 0.07734540706165811
+          },
+          "always_changed": {
+            "n": 117,
+            "brier": 0.1282051282051282
+          },
+          "online_majority": {
+            "n": 117,
+            "brier": 0.10111208864184812
+          },
+          "last_outcome_same_signature": {
+            "n": 111,
+            "brier": 0.08108108108108109
+          },
+          "move_vs_click": {
+            "n": 117,
+            "brier": 0.07692307692307693
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 4,
+            "mean_probability": 0.13640875,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 2,
+            "mean_probability": 0.225,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 1,
+            "mean_probability": 0.333333,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 2,
+            "mean_probability": 0.4142855,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 1,
+            "mean_probability": 0.5,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 1,
+            "mean_probability": 0.666667,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 41,
+            "mean_probability": 0.7464423902439025,
+            "observed_rate": 0.9024390243902439
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 55,
+            "mean_probability": 0.8393361818181819,
+            "observed_rate": 0.9636363636363636
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 10,
+            "mean_probability": 0.9095588000000001,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "cn04",
+        "rows": 198,
+        "model_classification": {
+          "n": 53,
+          "accuracy": 0.9433962264150944
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 53,
+            "accuracy": 0.8113207547169812
+          },
+          "online_majority": {
+            "n": 53,
+            "accuracy": 0.8113207547169812
+          },
+          "last_outcome_same_signature": {
+            "n": 53,
+            "accuracy": 0.9433962264150944
+          },
+          "move_vs_click": {
+            "n": 53,
+            "accuracy": 0.8113207547169812
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 198,
+            "accuracy": 0.7121212121212122
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "accuracy": 0.7121212121212122
+          },
+          "online_majority": {
+            "n": 197,
+            "accuracy": 0.7106598984771574
+          },
+          "last_outcome_same_signature": {
+            "n": 187,
+            "accuracy": 0.7272727272727273
+          },
+          "move_vs_click": {
+            "n": 198,
+            "accuracy": 0.7121212121212122
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 57,
+            "brier": 0.08455609611331578
+          },
+          "always_changed": {
+            "n": 198,
+            "brier": 0.2878787878787879
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "brier": 0.2878787878787879
+          },
+          "online_majority": {
+            "n": 197,
+            "brier": 0.209633749344846
+          },
+          "last_outcome_same_signature": {
+            "n": 187,
+            "brier": 0.2727272727272727
+          },
+          "move_vs_click": {
+            "n": 198,
+            "brier": 0.2878787878787879
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 57,
+            "brier": 0.08455609611331578
+          },
+          "always_changed": {
+            "n": 57,
+            "brier": 0.21052631578947367
+          },
+          "online_majority": {
+            "n": 57,
+            "brier": 0.15098482476379663
+          },
+          "last_outcome_same_signature": {
+            "n": 57,
+            "brier": 0.10526315789473684
+          },
+          "move_vs_click": {
+            "n": 57,
+            "brier": 0.21052631578947367
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 1,
+            "mean_probability": 0.166667,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 8,
+            "mean_probability": 0.2375,
+            "observed_rate": 0.125
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 1,
+            "mean_probability": 0.4,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 2,
+            "mean_probability": 0.5,
+            "observed_rate": 0.5
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 1,
+            "mean_probability": 0.6,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 20,
+            "mean_probability": 0.75,
+            "observed_rate": 0.9
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 24,
+            "mean_probability": 0.8231150000000002,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "dc22",
+        "rows": 199,
+        "model_classification": {
+          "n": 114,
+          "accuracy": 0.9736842105263158
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 114,
+            "accuracy": 0.9736842105263158
+          },
+          "online_majority": {
+            "n": 114,
+            "accuracy": 0.9736842105263158
+          },
+          "last_outcome_same_signature": {
+            "n": 114,
+            "accuracy": 0.9649122807017544
+          },
+          "move_vs_click": {
+            "n": 114,
+            "accuracy": 0.9736842105263158
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 0.9597989949748744
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 0.9597989949748744
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 0.9595959595959596
+          },
+          "last_outcome_same_signature": {
+            "n": 191,
+            "accuracy": 0.9476439790575916
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 0.9447236180904522
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 118,
+            "brier": 0.045489330099669496
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.04020100502512563
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.04020100502512563
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.03924843008237222
+          },
+          "last_outcome_same_signature": {
+            "n": 191,
+            "brier": 0.05235602094240838
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.05527638190954774
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 118,
+            "brier": 0.045489330099669496
+          },
+          "always_changed": {
+            "n": 118,
+            "brier": 0.025423728813559324
+          },
+          "online_majority": {
+            "n": 118,
+            "brier": 0.024617586507897717
+          },
+          "last_outcome_same_signature": {
+            "n": 118,
+            "brier": 0.03389830508474576
+          },
+          "move_vs_click": {
+            "n": 118,
+            "brier": 0.025423728813559324
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 2,
+            "mean_probability": 0.5,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 2,
+            "mean_probability": 0.6333335,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 24,
+            "mean_probability": 0.7496693333333334,
+            "observed_rate": 0.9166666666666666
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 49,
+            "mean_probability": 0.8420715510204081,
+            "observed_rate": 0.9795918367346939
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 41,
+            "mean_probability": 0.928720487804878,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "ls20",
+        "rows": 199,
+        "model_classification": {
+          "n": 166,
+          "accuracy": 1.0
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 166,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 166,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 166,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 166,
+            "accuracy": 1.0
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 195,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 1.0
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 166,
+            "brier": 0.01913765438035542
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 195,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.0
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 166,
+            "brier": 0.01913765438035542
+          },
+          "always_changed": {
+            "n": 166,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 166,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 166,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 166,
+            "brier": 0.0
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 16,
+            "mean_probability": 0.75,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 72,
+            "mean_probability": 0.8494598611111112,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 78,
+            "mean_probability": 0.9240554230769228,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "re86",
+        "rows": 199,
+        "model_classification": {
+          "n": 155,
+          "accuracy": 1.0
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 155,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 155,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 155,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 155,
+            "accuracy": 1.0
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 194,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 1.0
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 155,
+            "brier": 0.02167656334200645
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 194,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.0
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 155,
+            "brier": 0.02167656334200645
+          },
+          "always_changed": {
+            "n": 155,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 155,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 155,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 155,
+            "brier": 0.0
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 19,
+            "mean_probability": 0.75,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 72,
+            "mean_probability": 0.8465442777777779,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 64,
+            "mean_probability": 0.9221682656249993,
+            "observed_rate": 1.0
+          }
+        ]
+      }
+    ],
+    "takeover_off_ranking_on": [
+      {
+        "game_id": "ar25",
+        "rows": 198,
+        "model_classification": {
+          "n": 116,
+          "accuracy": 0.9913793103448276
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 116,
+            "accuracy": 0.9482758620689655
+          },
+          "online_majority": {
+            "n": 116,
+            "accuracy": 0.9482758620689655
+          },
+          "last_outcome_same_signature": {
+            "n": 111,
+            "accuracy": 0.9819819819819819
+          },
+          "move_vs_click": {
+            "n": 116,
+            "accuracy": 0.9913793103448276
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 198,
+            "accuracy": 0.9444444444444444
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "accuracy": 0.9444444444444444
+          },
+          "online_majority": {
+            "n": 197,
+            "accuracy": 0.9441624365482234
+          },
+          "last_outcome_same_signature": {
+            "n": 182,
+            "accuracy": 0.989010989010989
+          },
+          "move_vs_click": {
+            "n": 198,
+            "accuracy": 0.9949494949494949
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 116,
+            "brier": 0.03590710544851724
+          },
+          "always_changed": {
+            "n": 198,
+            "brier": 0.05555555555555555
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "brier": 0.05555555555555555
+          },
+          "online_majority": {
+            "n": 197,
+            "brier": 0.05458184580283826
+          },
+          "last_outcome_same_signature": {
+            "n": 182,
+            "brier": 0.01098901098901099
+          },
+          "move_vs_click": {
+            "n": 198,
+            "brier": 0.005050505050505051
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 116,
+            "brier": 0.03590710544851724
+          },
+          "always_changed": {
+            "n": 116,
+            "brier": 0.05172413793103448
+          },
+          "online_majority": {
+            "n": 116,
+            "brier": 0.04446659567288849
+          },
+          "last_outcome_same_signature": {
+            "n": 111,
+            "brier": 0.018018018018018018
+          },
+          "move_vs_click": {
+            "n": 116,
+            "brier": 0.008620689655172414
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 3,
+            "mean_probability": 0.14484133333333335,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 2,
+            "mean_probability": 0.225,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 22,
+            "mean_probability": 0.7512626363636362,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 66,
+            "mean_probability": 0.8419792727272729,
+            "observed_rate": 0.9848484848484849
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 23,
+            "mean_probability": 0.9136054782608695,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "cn04",
+        "rows": 198,
+        "model_classification": {
+          "n": 96,
+          "accuracy": 0.9895833333333334
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 96,
+            "accuracy": 0.8854166666666666
+          },
+          "online_majority": {
+            "n": 96,
+            "accuracy": 0.8854166666666666
+          },
+          "last_outcome_same_signature": {
+            "n": 96,
+            "accuracy": 0.9791666666666666
+          },
+          "move_vs_click": {
+            "n": 96,
+            "accuracy": 0.8854166666666666
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 198,
+            "accuracy": 0.8232323232323232
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "accuracy": 0.8232323232323232
+          },
+          "online_majority": {
+            "n": 197,
+            "accuracy": 0.8223350253807107
+          },
+          "last_outcome_same_signature": {
+            "n": 188,
+            "accuracy": 0.9042553191489362
+          },
+          "move_vs_click": {
+            "n": 198,
+            "accuracy": 0.8282828282828283
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 108,
+            "brier": 0.05082754602524074
+          },
+          "always_changed": {
+            "n": 198,
+            "brier": 0.17676767676767677
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "brier": 0.17676767676767677
+          },
+          "online_majority": {
+            "n": 197,
+            "brier": 0.1495125048284594
+          },
+          "last_outcome_same_signature": {
+            "n": 188,
+            "brier": 0.09574468085106383
+          },
+          "move_vs_click": {
+            "n": 198,
+            "brier": 0.1717171717171717
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 108,
+            "brier": 0.05082754602524074
+          },
+          "always_changed": {
+            "n": 108,
+            "brier": 0.1111111111111111
+          },
+          "online_majority": {
+            "n": 108,
+            "brier": 0.10889170364711284
+          },
+          "last_outcome_same_signature": {
+            "n": 108,
+            "brier": 0.037037037037037035
+          },
+          "move_vs_click": {
+            "n": 108,
+            "brier": 0.1111111111111111
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 2,
+            "mean_probability": 0.154762,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 8,
+            "mean_probability": 0.23124999999999998,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 4,
+            "mean_probability": 0.5,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 8,
+            "mean_probability": 0.625000125,
+            "observed_rate": 0.875
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 13,
+            "mean_probability": 0.7472527692307692,
+            "observed_rate": 0.9230769230769231
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 39,
+            "mean_probability": 0.8432030512820514,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 34,
+            "mean_probability": 0.9219153529411765,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "dc22",
+        "rows": 199,
+        "model_classification": {
+          "n": 153,
+          "accuracy": 1.0
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 153,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 153,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 153,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 153,
+            "accuracy": 1.0
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 0.9949748743718593
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 0.9949748743718593
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 0.9949494949494949
+          },
+          "last_outcome_same_signature": {
+            "n": 192,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 0.9849246231155779
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 153,
+            "brier": 0.01906167816518954
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.005025125628140704
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.005025125628140704
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.005064673355198014
+          },
+          "last_outcome_same_signature": {
+            "n": 192,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.01507537688442211
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 153,
+            "brier": 0.01906167816518954
+          },
+          "always_changed": {
+            "n": 153,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 153,
+            "brier": 1.2953337267399011e-05
+          },
+          "last_outcome_same_signature": {
+            "n": 153,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 153,
+            "brier": 0.0
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 14,
+            "mean_probability": 0.75,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 70,
+            "mean_probability": 0.8508729999999999,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 69,
+            "mean_probability": 0.9246389565217384,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "ls20",
+        "rows": 199,
+        "model_classification": {
+          "n": 173,
+          "accuracy": 1.0
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 173,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 173,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 173,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 173,
+            "accuracy": 1.0
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 195,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 1.0
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 173,
+            "brier": 0.015373877921144507
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 195,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.0
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 173,
+            "brier": 0.015373877921144507
+          },
+          "always_changed": {
+            "n": 173,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 173,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 173,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 173,
+            "brier": 0.0
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 12,
+            "mean_probability": 0.75,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 59,
+            "mean_probability": 0.8502286610169492,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 102,
+            "mean_probability": 0.9304012647058821,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "re86",
+        "rows": 199,
+        "model_classification": {
+          "n": 158,
+          "accuracy": 1.0
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 158,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 158,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 158,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 158,
+            "accuracy": 1.0
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 1.0
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 1.0
+          },
+          "last_outcome_same_signature": {
+            "n": 194,
+            "accuracy": 1.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 1.0
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 158,
+            "brier": 0.02374749515213291
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 194,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.0
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 158,
+            "brier": 0.02374749515213291
+          },
+          "always_changed": {
+            "n": 158,
+            "brier": 0.0
+          },
+          "online_majority": {
+            "n": 158,
+            "brier": 0.0
+          },
+          "last_outcome_same_signature": {
+            "n": 158,
+            "brier": 0.0
+          },
+          "move_vs_click": {
+            "n": 158,
+            "brier": 0.0
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 20,
+            "mean_probability": 0.75,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 90,
+            "mean_probability": 0.8490696444444448,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 48,
+            "mean_probability": 0.9138311458333329,
+            "observed_rate": 1.0
+          }
+        ]
+      }
+    ],
+    "takeover_on_ranking_on": [
+      {
+        "game_id": "ar25",
+        "rows": 198,
+        "model_classification": {
+          "n": 79,
+          "accuracy": 0.9113924050632911
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 79,
+            "accuracy": 0.8734177215189873
+          },
+          "online_majority": {
+            "n": 79,
+            "accuracy": 0.8734177215189873
+          },
+          "last_outcome_same_signature": {
+            "n": 76,
+            "accuracy": 0.9078947368421053
+          },
+          "move_vs_click": {
+            "n": 79,
+            "accuracy": 0.9113924050632911
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 198,
+            "accuracy": 0.9090909090909091
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "accuracy": 0.9090909090909091
+          },
+          "online_majority": {
+            "n": 197,
+            "accuracy": 0.9086294416243654
+          },
+          "last_outcome_same_signature": {
+            "n": 185,
+            "accuracy": 0.9243243243243243
+          },
+          "move_vs_click": {
+            "n": 198,
+            "accuracy": 0.9444444444444444
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 97,
+            "brier": 0.0928734003825567
+          },
+          "always_changed": {
+            "n": 198,
+            "brier": 0.09090909090909091
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "brier": 0.09090909090909091
+          },
+          "online_majority": {
+            "n": 197,
+            "brier": 0.08526092674571002
+          },
+          "last_outcome_same_signature": {
+            "n": 185,
+            "brier": 0.07567567567567568
+          },
+          "move_vs_click": {
+            "n": 198,
+            "brier": 0.05555555555555555
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 97,
+            "brier": 0.0928734003825567
+          },
+          "always_changed": {
+            "n": 97,
+            "brier": 0.12371134020618557
+          },
+          "online_majority": {
+            "n": 97,
+            "brier": 0.10061324296853011
+          },
+          "last_outcome_same_signature": {
+            "n": 94,
+            "brier": 0.10638297872340426
+          },
+          "move_vs_click": {
+            "n": 97,
+            "brier": 0.09278350515463918
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 1,
+            "mean_probability": 0.166667,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 2,
+            "mean_probability": 0.225,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 1,
+            "mean_probability": 0.5,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 8,
+            "mean_probability": 0.6364585,
+            "observed_rate": 0.875
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 40,
+            "mean_probability": 0.7526571000000001,
+            "observed_rate": 0.825
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 39,
+            "mean_probability": 0.8357142307692308,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 6,
+            "mean_probability": 0.9096543333333335,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "cn04",
+        "rows": 198,
+        "model_classification": {
+          "n": 21,
+          "accuracy": 0.9047619047619048
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 21,
+            "accuracy": 0.7619047619047619
+          },
+          "online_majority": {
+            "n": 21,
+            "accuracy": 0.7619047619047619
+          },
+          "last_outcome_same_signature": {
+            "n": 21,
+            "accuracy": 0.9523809523809523
+          },
+          "move_vs_click": {
+            "n": 21,
+            "accuracy": 0.7619047619047619
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 198,
+            "accuracy": 0.7878787878787878
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "accuracy": 0.7878787878787878
+          },
+          "online_majority": {
+            "n": 197,
+            "accuracy": 0.7868020304568528
+          },
+          "last_outcome_same_signature": {
+            "n": 187,
+            "accuracy": 0.8021390374331551
+          },
+          "move_vs_click": {
+            "n": 198,
+            "accuracy": 0.7878787878787878
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 27,
+            "brier": 0.12555266297137035
+          },
+          "always_changed": {
+            "n": 198,
+            "brier": 0.21212121212121213
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 198,
+            "brier": 0.21212121212121213
+          },
+          "online_majority": {
+            "n": 197,
+            "brier": 0.1713824260982371
+          },
+          "last_outcome_same_signature": {
+            "n": 187,
+            "brier": 0.19786096256684493
+          },
+          "move_vs_click": {
+            "n": 198,
+            "brier": 0.21212121212121213
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 27,
+            "brier": 0.12555266297137035
+          },
+          "always_changed": {
+            "n": 27,
+            "brier": 0.18518518518518517
+          },
+          "online_majority": {
+            "n": 27,
+            "brier": 0.16130815353304748
+          },
+          "last_outcome_same_signature": {
+            "n": 27,
+            "brier": 0.2222222222222222
+          },
+          "move_vs_click": {
+            "n": 27,
+            "brier": 0.18518518518518517
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 5,
+            "mean_probability": 0.24,
+            "observed_rate": 0.2
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 1,
+            "mean_probability": 0.4,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 2,
+            "mean_probability": 0.5,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 3,
+            "mean_probability": 0.6222223333333333,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 10,
+            "mean_probability": 0.75,
+            "observed_rate": 0.9
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 6,
+            "mean_probability": 0.8275793333333333,
+            "observed_rate": 1.0
+          }
+        ]
+      },
+      {
+        "game_id": "dc22",
+        "rows": 199,
+        "model_classification": {
+          "n": 98,
+          "accuracy": 0.9285714285714286
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 98,
+            "accuracy": 0.9285714285714286
+          },
+          "online_majority": {
+            "n": 98,
+            "accuracy": 0.9285714285714286
+          },
+          "last_outcome_same_signature": {
+            "n": 98,
+            "accuracy": 0.8979591836734694
+          },
+          "move_vs_click": {
+            "n": 98,
+            "accuracy": 0.9285714285714286
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 0.9195979899497487
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 0.9195979899497487
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 0.9191919191919192
+          },
+          "last_outcome_same_signature": {
+            "n": 192,
+            "accuracy": 0.8697916666666666
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 0.9095477386934674
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 109,
+            "brier": 0.08823201000915597
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.08040201005025126
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.08040201005025126
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.07494381655664972
+          },
+          "last_outcome_same_signature": {
+            "n": 192,
+            "brier": 0.13020833333333334
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.09045226130653267
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 109,
+            "brier": 0.08823201000915597
+          },
+          "always_changed": {
+            "n": 109,
+            "brier": 0.08256880733944955
+          },
+          "online_majority": {
+            "n": 109,
+            "brier": 0.07755381318168811
+          },
+          "last_outcome_same_signature": {
+            "n": 109,
+            "brier": 0.12844036697247707
+          },
+          "move_vs_click": {
+            "n": 109,
+            "brier": 0.08256880733944955
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 2,
+            "mean_probability": 0.5,
+            "observed_rate": 0.5
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 9,
+            "mean_probability": 0.6370372222222224,
+            "observed_rate": 0.8888888888888888
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 27,
+            "mean_probability": 0.7483833333333334,
+            "observed_rate": 0.8888888888888888
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 56,
+            "mean_probability": 0.8385367321428571,
+            "observed_rate": 0.9464285714285714
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 15,
+            "mean_probability": 0.9139230666666667,
+            "observed_rate": 0.9333333333333333
+          }
+        ]
+      },
+      {
+        "game_id": "ls20",
+        "rows": 199,
+        "model_classification": {
+          "n": 166,
+          "accuracy": 0.9879518072289156
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 166,
+            "accuracy": 0.9879518072289156
+          },
+          "online_majority": {
+            "n": 166,
+            "accuracy": 0.9879518072289156
+          },
+          "last_outcome_same_signature": {
+            "n": 166,
+            "accuracy": 0.9759036144578314
+          },
+          "move_vs_click": {
+            "n": 166,
+            "accuracy": 0.9879518072289156
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 0.9899497487437185
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 0.9899497487437185
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 0.98989898989899
+          },
+          "last_outcome_same_signature": {
+            "n": 195,
+            "accuracy": 0.9794871794871794
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 0.9899497487437185
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 166,
+            "brier": 0.028085973649602407
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.010050251256281407
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.010050251256281407
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.010076368574493906
+          },
+          "last_outcome_same_signature": {
+            "n": 195,
+            "brier": 0.020512820512820513
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.010050251256281407
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 166,
+            "brier": 0.028085973649602407
+          },
+          "always_changed": {
+            "n": 166,
+            "brier": 0.012048192771084338
+          },
+          "online_majority": {
+            "n": 166,
+            "brier": 0.0120172756284962
+          },
+          "last_outcome_same_signature": {
+            "n": 166,
+            "brier": 0.024096385542168676
+          },
+          "move_vs_click": {
+            "n": 166,
+            "brier": 0.012048192771084338
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 14,
+            "mean_probability": 0.75,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 77,
+            "mean_probability": 0.8530330389610391,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 75,
+            "mean_probability": 0.9329093066666667,
+            "observed_rate": 0.9733333333333334
+          }
+        ]
+      },
+      {
+        "game_id": "re86",
+        "rows": 199,
+        "model_classification": {
+          "n": 151,
+          "accuracy": 0.9933774834437086
+        },
+        "accuracy_on_model_covered_rows": {
+          "always_changed": {
+            "n": 151,
+            "accuracy": 0.9933774834437086
+          },
+          "online_majority": {
+            "n": 151,
+            "accuracy": 0.9933774834437086
+          },
+          "last_outcome_same_signature": {
+            "n": 151,
+            "accuracy": 0.9867549668874173
+          },
+          "move_vs_click": {
+            "n": 151,
+            "accuracy": 0.9933774834437086
+          }
+        },
+        "accuracy_all_available_rows": {
+          "always_changed": {
+            "n": 199,
+            "accuracy": 0.9949748743718593
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "accuracy": 0.9949748743718593
+          },
+          "online_majority": {
+            "n": 198,
+            "accuracy": 0.9949494949494949
+          },
+          "last_outcome_same_signature": {
+            "n": 194,
+            "accuracy": 0.9896907216494846
+          },
+          "move_vs_click": {
+            "n": 199,
+            "accuracy": 0.9949748743718593
+          }
+        },
+        "brier": {
+          "learned_probability": {
+            "n": 151,
+            "brier": 0.02900605203772185
+          },
+          "always_changed": {
+            "n": 199,
+            "brier": 0.005025125628140704
+          },
+          "full_run_majority_class_in_sample": {
+            "n": 199,
+            "brier": 0.005025125628140704
+          },
+          "online_majority": {
+            "n": 198,
+            "brier": 0.005102167203676761
+          },
+          "last_outcome_same_signature": {
+            "n": 194,
+            "brier": 0.010309278350515464
+          },
+          "move_vs_click": {
+            "n": 199,
+            "brier": 0.005025125628140704
+          }
+        },
+        "brier_on_model_probability_rows": {
+          "learned_probability": {
+            "n": 151,
+            "brier": 0.02900605203772185
+          },
+          "always_changed": {
+            "n": 151,
+            "brier": 0.006622516556291391
+          },
+          "online_majority": {
+            "n": 151,
+            "brier": 0.0066840668752425
+          },
+          "last_outcome_same_signature": {
+            "n": 151,
+            "brier": 0.013245033112582781
+          },
+          "move_vs_click": {
+            "n": 151,
+            "brier": 0.006622516556291391
+          }
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 20,
+            "mean_probability": 0.7513889,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 86,
+            "mean_probability": 0.8470625116279069,
+            "observed_rate": 0.9883720930232558
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 45,
+            "mean_probability": 0.9149161777777775,
+            "observed_rate": 1.0
+          }
+        ]
+      }
+    ]
+  }
+}

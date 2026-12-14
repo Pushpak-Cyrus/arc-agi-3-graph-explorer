@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-11-01T18:24:37.367791+00:00",
+  "seed": 0,
+  "budgets": [
+    100
+  ],
+  "games": [
+    "cd82"
+  ],
+  "development_games": [
+    "ar25",
+    "cn04",
+    "dc22",
+    "ls20",
+    "re86"
+  ],
+  "headline_metric": "environment-confirmed levels_completed and scorecard_score",
+  "resets_count_toward_scorecard_actions": true,
+  "system2_learning_observers_disabled": true,
+  "results": [
+    {
+      "action_trace_path": "research\\system2\\reachability_system1_2026-10-30\\20261101T182436Z\\fresh_memory\\cd82_system1_seed0_cap100\\action_trace.jsonl",
+      "actions_including_resets": 100,
+      "budget": 100,
+      "end_reason": "action_cap",
+      "environment_baseline_actions": [
+        55,
+        8,
+        41,
+        21,
+        23,
+        23
+      ],
+      "exception": null,
+      "final_state": "NOT_FINISHED",
+      "first_level_action": null,
+      "frontier_mode": true,
+      "frontier_root_hash": "4ddebf4a8d6e901d947f4be3e23ff8fe",
+      "game_id": "cd82",
+      "learned_ranking": false,
+      "levels_completed": 0,
+      "memory_dir": "research\\system2\\reachability_system1_2026-10-30\\20261101T182436Z\\fresh_memory\\cd82_system1_seed0_cap100",
+      "no_op_action_signatures": 0,
+      "relational_planner": false,
+      "resets": 49,
+      "runtime_seconds": 0.7660000000032596,
+      "scorecard_score": 0.0,
+      "seed": 0,
+      "split": "held_out",
+      "state_action_pairs_tried": 51,
+      "system2_takeover": false,
+      "trace_path": null,
+      "unique_states": 6,
+      "game_over_resets": 0
+    }
+  ]
+}

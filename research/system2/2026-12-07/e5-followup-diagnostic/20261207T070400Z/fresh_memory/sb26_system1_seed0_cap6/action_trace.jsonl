@@ -1,0 +1,6 @@
+{"action": "ACTION5", "action_id": 5, "data": {}, "full_reset": false, "index": 1, "levels_completed": 0, "selection_reason": "system1_evidence_calibrated", "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 20, "y": 3}, "full_reset": false, "index": 2, "levels_completed": 0, "selection_reason": "system1_evidence_calibrated", "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 27, "y": 3}, "full_reset": false, "index": 3, "levels_completed": 0, "selection_reason": "system1_evidence_calibrated", "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 34, "y": 3}, "full_reset": false, "index": 4, "levels_completed": 0, "selection_reason": "system1_evidence_calibrated", "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 41, "y": 3}, "full_reset": false, "index": 5, "levels_completed": 0, "selection_reason": "system1_evidence_calibrated", "state": "NOT_FINISHED"}
+{"action": "ACTION6", "action_id": 6, "data": {"game_id": "", "x": 19, "y": 58}, "full_reset": false, "index": 6, "levels_completed": 0, "selection_reason": "system1_evidence_calibrated", "state": "NOT_FINISHED"}

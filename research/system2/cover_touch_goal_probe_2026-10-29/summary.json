@@ -1,0 +1,481 @@
+{
+  "created_utc": "2026-10-29T15:25:02.540632+00:00",
+  "status": "evaluation_only_unconfirmed_without_environment_progress",
+  "goal_family": [
+    "movable object touches a static landmark",
+    "movable object covers a static landmark"
+  ],
+  "landmark_selection": "non-scene object classes not observed to move under ACTION1-4 reset probes, area <= 300",
+  "games": [
+    {
+      "game_id": "ls20",
+      "seed": 0,
+      "action_budget": 200,
+      "levels_completed": 0,
+      "actions": 130,
+      "mobile_classes": [],
+      "movement_probes": [
+        {
+          "action_id": 1,
+          "shifted_objects": []
+        },
+        {
+          "action_id": 2,
+          "shifted_objects": []
+        },
+        {
+          "action_id": 3,
+          "shifted_objects": []
+        },
+        {
+          "action_id": 4,
+          "shifted_objects": []
+        }
+      ],
+      "initial_predicates": {
+        "mover_count": 0,
+        "landmark_count": 3,
+        "touching_pairs": [],
+        "covering_pairs": [],
+        "nearest_pairs": []
+      },
+      "trajectory_steps": 130,
+      "steps_with_any_touch": 0,
+      "steps_with_any_cover": 0,
+      "confirmed_progress_steps": [],
+      "touch_at_confirmed_progress": [],
+      "cover_at_confirmed_progress": [],
+      "trace": "research\\system2\\cover_touch_goal_probe_2026-10-29\\fresh_memory\\ls20\\predicates.jsonl"
+    },
+    {
+      "game_id": "re86",
+      "seed": 0,
+      "action_budget": 200,
+      "levels_completed": 0,
+      "actions": 100,
+      "mobile_classes": [
+        [
+          27,
+          27,
+          0,
+          2
+        ]
+      ],
+      "movement_probes": [
+        {
+          "action_id": 1,
+          "shifted_objects": [
+            {
+              "class": [
+                27,
+                27,
+                0,
+                2
+              ],
+              "from": [
+                45.0,
+                36.0
+              ],
+              "to": [
+                42.0,
+                36.0
+              ],
+              "distance": 3.0
+            }
+          ]
+        },
+        {
+          "action_id": 2,
+          "shifted_objects": [
+            {
+              "class": [
+                27,
+                27,
+                0,
+                2
+              ],
+              "from": [
+                45.0,
+                36.0
+              ],
+              "to": [
+                48.0,
+                36.0
+              ],
+              "distance": 3.0
+            }
+          ]
+        },
+        {
+          "action_id": 3,
+          "shifted_objects": [
+            {
+              "class": [
+                27,
+                27,
+                0,
+                2
+              ],
+              "from": [
+                45.0,
+                36.0
+              ],
+              "to": [
+                45.0,
+                33.0
+              ],
+              "distance": 3.0
+            }
+          ]
+        },
+        {
+          "action_id": 4,
+          "shifted_objects": [
+            {
+              "class": [
+                27,
+                27,
+                0,
+                2
+              ],
+              "from": [
+                45.0,
+                36.0
+              ],
+              "to": [
+                45.0,
+                39.0
+              ],
+              "distance": 3.0
+            }
+          ]
+        }
+      ],
+      "initial_predicates": {
+        "mover_count": 1,
+        "landmark_count": 10,
+        "touching_pairs": [],
+        "covering_pairs": [],
+        "nearest_pairs": [
+          {
+            "mover_index": 0,
+            "landmark_index": 9,
+            "mover_class": [
+              27,
+              27,
+              0,
+              2
+            ],
+            "landmark_class": [
+              1,
+              64,
+              4,
+              1
+            ],
+            "mover_center": [
+              45.0,
+              36.0
+            ],
+            "landmark_center": [
+              63.0,
+              31.5
+            ],
+            "distance": 5,
+            "touch": false,
+            "cover": false
+          },
+          {
+            "mover_index": 0,
+            "landmark_index": 4,
+            "mover_class": [
+              27,
+              27,
+              0,
+              2
+            ],
+            "landmark_class": [
+              23,
+              23,
+              0,
+              1
+            ],
+            "mover_center": [
+              45.0,
+              36.0
+            ],
+            "landmark_center": [
+              27.0,
+              21.0
+            ],
+            "distance": 9,
+            "touch": false,
+            "cover": false
+          },
+          {
+            "mover_index": 0,
+            "landmark_index": 8,
+            "mover_class": [
+              27,
+              27,
+              0,
+              2
+            ],
+            "landmark_class": [
+              3,
+              3,
+              4,
+              2
+            ],
+            "mover_center": [
+              45.0,
+              36.0
+            ],
+            "landmark_center": [
+              35.0,
+              48.0
+            ],
+            "distance": 9,
+            "touch": false,
+            "cover": false
+          },
+          {
+            "mover_index": 0,
+            "landmark_index": 6,
+            "mover_class": [
+              27,
+              27,
+              0,
+              2
+            ],
+            "landmark_class": [
+              3,
+              3,
+              4,
+              2
+            ],
+            "mover_center": [
+              45.0,
+              36.0
+            ],
+            "landmark_center": [
+              24.0,
+              40.0
+            ],
+            "distance": 10,
+            "touch": false,
+            "cover": false
+          },
+          {
+            "mover_index": 0,
+            "landmark_index": 7,
+            "mover_class": [
+              27,
+              27,
+              0,
+              2
+            ],
+            "landmark_class": [
+              3,
+              3,
+              4,
+              2
+            ],
+            "mover_center": [
+              45.0,
+              36.0
+            ],
+            "landmark_center": [
+              24.0,
+              53.0
+            ],
+            "distance": 23,
+            "touch": false,
+            "cover": false
+          },
+          {
+            "mover_index": 0,
+            "landmark_index": 3,
+            "mover_class": [
+              27,
+              27,
+              0,
+              2
+            ],
+            "landmark_class": [
+              3,
+              3,
+              4,
+              2
+            ],
+            "mover_center": [
+              45.0,
+              36.0
+            ],
+            "landmark_center": [
+              16.0,
+              48.0
+            ],
+            "distance": 26,
+            "touch": false,
+            "cover": false
+          },
+          {
+            "mover_index": 0,
+            "landmark_index": 2,
+            "mover_class": [
+              27,
+              27,
+              0,
+              2
+            ],
+            "landmark_class": [
+              3,
+              3,
+              4,
+              2
+            ],
+            "mover_center": [
+              45.0,
+              36.0
+            ],
+            "landmark_center": [
+              9.0,
+              24.0
+            ],
+            "distance": 33,
+            "touch": false,
+            "cover": false
+          },
+          {
+            "mover_index": 0,
+            "landmark_index": 5,
+            "mover_class": [
+              27,
+              27,
+              0,
+              2
+            ],
+            "landmark_class": [
+              3,
+              3,
+              4,
+              2
+            ],
+            "mover_center": [
+              45.0,
+              36.0
+            ],
+            "landmark_center": [
+              17.0,
+              15.0
+            ],
+            "distance": 34,
+            "touch": false,
+            "cover": false
+          },
+          {
+            "mover_index": 0,
+            "landmark_index": 0,
+            "mover_class": [
+              27,
+              27,
+              0,
+              2
+            ],
+            "landmark_class": [
+              3,
+              3,
+              4,
+              2
+            ],
+            "mover_center": [
+              45.0,
+              36.0
+            ],
+            "landmark_center": [
+              3.0,
+              15.0
+            ],
+            "distance": 48,
+            "touch": false,
+            "cover": false
+          },
+          {
+            "mover_index": 0,
+            "landmark_index": 1,
+            "mover_class": [
+              27,
+              27,
+              0,
+              2
+            ],
+            "landmark_class": [
+              3,
+              3,
+              4,
+              2
+            ],
+            "mover_center": [
+              45.0,
+              36.0
+            ],
+            "landmark_center": [
+              9.0,
+              6.0
+            ],
+            "distance": 51,
+            "touch": false,
+            "cover": false
+          }
+        ]
+      },
+      "trajectory_steps": 100,
+      "steps_with_any_touch": 0,
+      "steps_with_any_cover": 0,
+      "confirmed_progress_steps": [],
+      "touch_at_confirmed_progress": [],
+      "cover_at_confirmed_progress": [],
+      "trace": "research\\system2\\cover_touch_goal_probe_2026-10-29\\fresh_memory\\re86\\predicates.jsonl"
+    },
+    {
+      "game_id": "dc22",
+      "seed": 0,
+      "action_budget": 200,
+      "levels_completed": 0,
+      "actions": 119,
+      "mobile_classes": [],
+      "movement_probes": [
+        {
+          "action_id": 1,
+          "shifted_objects": []
+        },
+        {
+          "action_id": 2,
+          "shifted_objects": []
+        },
+        {
+          "action_id": 3,
+          "shifted_objects": []
+        },
+        {
+          "action_id": 4,
+          "shifted_objects": []
+        }
+      ],
+      "initial_predicates": {
+        "mover_count": 0,
+        "landmark_count": 2,
+        "touching_pairs": [],
+        "covering_pairs": [],
+        "nearest_pairs": []
+      },
+      "trajectory_steps": 119,
+      "steps_with_any_touch": 0,
+      "steps_with_any_cover": 0,
+      "confirmed_progress_steps": [],
+      "touch_at_confirmed_progress": [],
+      "cover_at_confirmed_progress": [],
+      "trace": "research\\system2\\cover_touch_goal_probe_2026-10-29\\fresh_memory\\dc22\\predicates.jsonl"
+    }
+  ]
+}

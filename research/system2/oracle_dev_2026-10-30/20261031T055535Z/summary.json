@@ -1,0 +1,106 @@
+{
+  "created_utc": "2026-10-31T06:01:02.952918+00:00",
+  "dev_games_only": [
+    "ar25",
+    "cn04",
+    "dc22",
+    "ls20",
+    "re86"
+  ],
+  "max_depth": 6,
+  "max_nodes_per_game": 10000,
+  "time_limit_seconds_per_game": 120.0,
+  "diagnostic_only_not_agent_code_or_eval": true,
+  "results": [
+    {
+      "game_id": "ar25",
+      "seed": 0,
+      "solved_level_1": false,
+      "solution_length": null,
+      "solution": null,
+      "expanded_nodes": 7292,
+      "depth_reached": 6,
+      "search_stop": "time_budget",
+      "time_budget_seconds": 120.0,
+      "trace": [],
+      "cyrus_log_analysis": {
+        "available": true,
+        "control_learner_matched_solution_mover": null,
+        "proposed_goal_family_true_at_winning_state": null,
+        "reason": "No level-1 oracle sequence found within the configured bounds."
+      }
+    },
+    {
+      "game_id": "cn04",
+      "seed": 0,
+      "solved_level_1": false,
+      "solution_length": null,
+      "solution": null,
+      "expanded_nodes": 10000,
+      "depth_reached": 5,
+      "search_stop": "node_budget",
+      "time_budget_seconds": 120.0,
+      "trace": [],
+      "cyrus_log_analysis": {
+        "available": true,
+        "control_learner_matched_solution_mover": null,
+        "proposed_goal_family_true_at_winning_state": null,
+        "reason": "No level-1 oracle sequence found within the configured bounds."
+      }
+    },
+    {
+      "game_id": "dc22",
+      "seed": 0,
+      "solved_level_1": false,
+      "solution_length": null,
+      "solution": null,
+      "expanded_nodes": 8386,
+      "depth_reached": 5,
+      "search_stop": "time_budget",
+      "time_budget_seconds": 120.0,
+      "trace": [],
+      "cyrus_log_analysis": {
+        "available": true,
+        "control_learner_matched_solution_mover": null,
+        "proposed_goal_family_true_at_winning_state": null,
+        "reason": "No level-1 oracle sequence found within the configured bounds."
+      }
+    },
+    {
+      "game_id": "ls20",
+      "seed": 0,
+      "solved_level_1": false,
+      "solution_length": null,
+      "solution": null,
+      "expanded_nodes": 628,
+      "depth_reached": 6,
+      "search_stop": "depth_limit",
+      "time_budget_seconds": 120.0,
+      "trace": [],
+      "cyrus_log_analysis": {
+        "available": true,
+        "control_learner_matched_solution_mover": null,
+        "proposed_goal_family_true_at_winning_state": null,
+        "reason": "No level-1 oracle sequence found within the configured bounds."
+      }
+    },
+    {
+      "game_id": "re86",
+      "seed": 0,
+      "solved_level_1": false,
+      "solution_length": null,
+      "solution": null,
+      "expanded_nodes": 4445,
+      "depth_reached": 6,
+      "search_stop": "depth_limit",
+      "time_budget_seconds": 120.0,
+      "trace": [],
+      "cyrus_log_analysis": {
+        "available": true,
+        "control_learner_matched_solution_mover": null,
+        "proposed_goal_family_true_at_winning_state": null,
+        "reason": "No level-1 oracle sequence found within the configured bounds."
+      }
+    }
+  ]
+}

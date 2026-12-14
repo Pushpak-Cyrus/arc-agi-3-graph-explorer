@@ -1,0 +1,121 @@
+{
+  "created_utc": "2026-12-07T05:03:58.347448+00:00",
+  "seed": 0,
+  "search_order": false,
+  "e5_adaptive_budget": true,
+  "budgets": [
+    5000
+  ],
+  "games": [
+    "re86"
+  ],
+  "development_games": [
+    "ar25",
+    "cn04",
+    "dc22",
+    "ls20",
+    "re86"
+  ],
+  "headline_metric": "environment-confirmed levels_completed and scorecard_score",
+  "resets_count_toward_scorecard_actions": true,
+  "system2_learning_observers_disabled": true,
+  "results": [
+    {
+      "game_id": "re86",
+      "split": "dev",
+      "seed": 0,
+      "budget": 5000,
+      "system2_takeover": false,
+      "frontier_mode": true,
+      "search_order": false,
+      "e5_adaptive_budget": true,
+      "learned_ranking": false,
+      "relational_planner": false,
+      "levels_completed": 0,
+      "peak_levels_completed": 0,
+      "official_scorecard_levels_completed": 0,
+      "first_level_action": null,
+      "scorecard_score": 0.0,
+      "actions_including_resets": 2825,
+      "resets": 27,
+      "game_over_resets": 27,
+      "frontier_resets": 0,
+      "zero_length_attempt_count": 0,
+      "full_game_resets": 0,
+      "reset_after_reset_count": 0,
+      "average_replay_length_per_attempt": 0.9285714285714286,
+      "replay_attempt_intervals": 28,
+      "final_state": "NOT_FINISHED",
+      "end_reason": "harness_or_agent_limit",
+      "exception": null,
+      "trace_path": null,
+      "action_trace_path": "research\\system2\\2026-12-05\\e5-adaptive-budget-verified-re86\\20261205T042336Z\\fresh_memory\\re86_system1_seed0_cap5000\\action_trace.jsonl",
+      "memory_dir": "research\\system2\\2026-12-05\\e5-adaptive-budget-verified-re86\\20261205T042336Z\\fresh_memory\\re86_system1_seed0_cap5000",
+      "environment_baseline_actions": [
+        26,
+        42,
+        86,
+        108,
+        189,
+        139,
+        424,
+        241
+      ],
+      "runtime_seconds": 175221.86,
+      "unique_states": 2482,
+      "state_action_pairs_tried": 2772,
+      "frontier_replay_actions": 26,
+      "unique_states_per_1000_actions": 878.5840707964602,
+      "new_experiments": 2772,
+      "experiments_per_reset": 102.66666666666667,
+      "replay_actions": 26,
+      "replay_fraction": 0.009203539823008849,
+      "attempt_lengths": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        98
+      ],
+      "attempt_count": 1402,
+      "internal_zero_length_frontier_attempt_count": 0,
+      "no_op_action_signatures": 0,
+      "frontier_root_hash": "2fd4aeb4e07b8f566f4686dbd5dd9047",
+      "e5_level_action_estimates": [
+        {
+          "level": 1,
+          "estimated_limit": 50,
+          "source": "fallback_no_shrinking_edge_bar",
+          "sample_count": 4,
+          "game_over_count": 27
+        }
+      ],
+      "e5_game_over_counts": {
+        "1": 27
+      }
+    }
+  ]
+}

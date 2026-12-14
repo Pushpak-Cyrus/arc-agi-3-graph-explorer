@@ -1,0 +1,4148 @@
+{
+  "created_utc": "2026-10-31T08:01:23.391314+00:00",
+  "dev_games_only": [
+    "cd82",
+    "sp80",
+    "tu93"
+  ],
+  "max_depth": 35,
+  "max_nodes_per_game": 200000,
+  "time_limit_seconds_per_game": 300.0,
+  "diagnostic_only_not_agent_code_or_eval": true,
+  "results": [
+    {
+      "game_id": "cd82",
+      "seed": 0,
+      "solved_level_1": true,
+      "solution_length": 5,
+      "solution": [
+        [
+          3,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          5,
+          null,
+          null
+        ]
+      ],
+      "expanded_nodes": 1956,
+      "depth_reached": 4,
+      "search_stop": "solution_found",
+      "time_budget_seconds": 300.0,
+      "trace": [
+        {
+          "step": 1,
+          "action_signature": [
+            3,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 15,
+              "shape_hash_before": "ae4a84bbc48841c23011f80b043e4cc471ffab088f5302763294b68e514e0ff7",
+              "shape_hash_after": "9c3a98296dff62394515b4052d7a56281bceb9a6594eb12e669fe7ea01138673",
+              "before_center_rc": [
+                28.0,
+                31.5
+              ],
+              "after_center_rc": [
+                29.24,
+                22.24
+              ],
+              "delta_rc": [
+                1.24,
+                -9.26
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "c1622b419cec516660017f66a70d5aa82c6057a7e67b09b037354350d8fada36",
+              "shape_hash_after": "61445aecb1d3fbf8152a8cac1247359ce124c34ecf66351533c9ffddf011553d",
+              "before_center_rc": [
+                63.0,
+                31.5
+              ],
+              "after_center_rc": [
+                63.0,
+                31.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 2,
+              "shape_hash_before": "5d2cb6999378fa8a6ecc90c1f2e5a0dbef78d9a06afa1c4262683b4a60ad5ce7",
+              "shape_hash_after": "4df4253a40fb0ff284cc23078e535d1f198f203467284be810a581de586d90a6",
+              "before_center_rc": [
+                26.4,
+                31.5
+              ],
+              "after_center_rc": [
+                27.91,
+                20.91
+              ],
+              "delta_rc": [
+                1.51,
+                -10.59
+              ]
+            }
+          ],
+          "changed_pixels": 201,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 2,
+          "action_signature": [
+            2,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 15,
+              "shape_hash_before": "9c3a98296dff62394515b4052d7a56281bceb9a6594eb12e669fe7ea01138673",
+              "shape_hash_after": "daca906087e59bf9e9cc6cbf48aad9e156e038e8c9779d3a19d2b31b2c089c65",
+              "before_center_rc": [
+                29.24,
+                22.24
+              ],
+              "after_center_rc": [
+                38.5,
+                21.0
+              ],
+              "delta_rc": [
+                9.26,
+                -1.24
+              ]
+            },
+            {
+              "color": 2,
+              "shape_hash_before": "4df4253a40fb0ff284cc23078e535d1f198f203467284be810a581de586d90a6",
+              "shape_hash_after": "b796ed135e59b8f49126449904b22d60e48027b2528b13b3d883d070114b940d",
+              "before_center_rc": [
+                27.91,
+                20.91
+              ],
+              "after_center_rc": [
+                38.5,
+                19.4
+              ],
+              "delta_rc": [
+                10.59,
+                -1.51
+              ]
+            }
+          ],
+          "changed_pixels": 200,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 3,
+          "action_signature": [
+            2,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 15,
+              "shape_hash_before": "daca906087e59bf9e9cc6cbf48aad9e156e038e8c9779d3a19d2b31b2c089c65",
+              "shape_hash_after": "c971789d298da89bbd1d2e690d2cfc5ad53b3e469a7255aeb763f7156b29f91b",
+              "before_center_rc": [
+                38.5,
+                21.0
+              ],
+              "after_center_rc": [
+                47.76,
+                22.24
+              ],
+              "delta_rc": [
+                9.26,
+                1.24
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "61445aecb1d3fbf8152a8cac1247359ce124c34ecf66351533c9ffddf011553d",
+              "shape_hash_after": "6a91bd82209492cbedf76f3f5a561707b16db413fe8fce4dcaf5c5c15b9a1433",
+              "before_center_rc": [
+                63.0,
+                31.0
+              ],
+              "after_center_rc": [
+                63.0,
+                30.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 2,
+              "shape_hash_before": "b796ed135e59b8f49126449904b22d60e48027b2528b13b3d883d070114b940d",
+              "shape_hash_after": "6f8e2f87940e0d43b718d05086b5728acd35846b3b2d90e0cbf6687c64a7dd73",
+              "before_center_rc": [
+                38.5,
+                19.4
+              ],
+              "after_center_rc": [
+                49.09,
+                20.91
+              ],
+              "delta_rc": [
+                10.59,
+                1.51
+              ]
+            }
+          ],
+          "changed_pixels": 201,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 4,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 15,
+              "shape_hash_before": "c971789d298da89bbd1d2e690d2cfc5ad53b3e469a7255aeb763f7156b29f91b",
+              "shape_hash_after": "ae4a84bbc48841c23011f80b043e4cc471ffab088f5302763294b68e514e0ff7",
+              "before_center_rc": [
+                47.76,
+                22.24
+              ],
+              "after_center_rc": [
+                49.0,
+                31.5
+              ],
+              "delta_rc": [
+                1.24,
+                9.26
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "6a91bd82209492cbedf76f3f5a561707b16db413fe8fce4dcaf5c5c15b9a1433",
+              "shape_hash_after": "814396e70fa7720b31f9880dea5a21741dd1512bd1057468098a2ef3a3289386",
+              "before_center_rc": [
+                63.0,
+                30.5
+              ],
+              "after_center_rc": [
+                63.0,
+                30.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 2,
+              "shape_hash_before": "6f8e2f87940e0d43b718d05086b5728acd35846b3b2d90e0cbf6687c64a7dd73",
+              "shape_hash_after": "847f39164f463dbfe89a330805c4a296d963e9f905937f9ef721075478a42a4d",
+              "before_center_rc": [
+                49.09,
+                20.91
+              ],
+              "after_center_rc": [
+                50.6,
+                31.5
+              ],
+              "delta_rc": [
+                1.51,
+                10.59
+              ]
+            }
+          ],
+          "changed_pixels": 201,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 5,
+          "action_signature": [
+            5,
+            null,
+            null
+          ],
+          "levels_completed": 1,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 0,
+              "shape_hash_before": "adffc0edc61eada8c14adf7aff912da02a12595a9ab5426bed993c38e34b7d3a",
+              "shape_hash_after": "f8f3135bf0b133c7ebd02f2d8bd29236c093ce2626f8b761353a784876b2c8fd",
+              "before_center_rc": [
+                38.5,
+                31.5
+              ],
+              "after_center_rc": [
+                36.0,
+                31.5
+              ],
+              "delta_rc": [
+                -2.5,
+                0.0
+              ]
+            }
+          ],
+          "changed_pixels": 50,
+          "level_advance_frame_captured": true
+        }
+      ],
+      "cyrus_log_analysis": {
+        "available": true,
+        "cyrus_system2_log": "research\\system2\\clean_evaluation_2026-10-30\\20261030T061632Z\\fresh_memory\\cd82_takeover_off_ranking_off_seed0\\system2.jsonl",
+        "logged_candidate_name_count": 12,
+        "logged_hypotheses_true_at_winning_state": [
+          {
+            "name": "contact(0,15)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(0,3)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(0,4)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(15,0)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(15,2)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(15,4)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(2,15)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(3,0)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(3,4)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(4,0)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(4,15)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(4,3)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          }
+        ],
+        "proposed_goal_family_true_at_winning_state": true,
+        "verified_effects_in_clean_log": 0,
+        "verified_solution_mover_matches": [],
+        "control_learner_matched_solution_mover": false
+      }
+    },
+    {
+      "game_id": "sp80",
+      "seed": 0,
+      "solved_level_1": true,
+      "solution_length": 4,
+      "solution": [
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          5,
+          null,
+          null
+        ]
+      ],
+      "expanded_nodes": 621,
+      "depth_reached": 3,
+      "search_stop": "solution_found",
+      "time_budget_seconds": 300.0,
+      "trace": [
+        {
+          "step": 1,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "62079bb7c182bbab9a4388b969ce0028c3062a5ee8090512880c8a0d162d2d14",
+              "shape_hash_after": "62079bb7c182bbab9a4388b969ce0028c3062a5ee8090512880c8a0d162d2d14",
+              "before_center_rc": [
+                17.5,
+                21.5
+              ],
+              "after_center_rc": [
+                17.5,
+                25.5
+              ],
+              "delta_rc": [
+                0.0,
+                4.0
+              ]
+            },
+            {
+              "color": 14,
+              "shape_hash_before": "c1622b419cec516660017f66a70d5aa82c6057a7e67b09b037354350d8fada36",
+              "shape_hash_after": "6a91bd82209492cbedf76f3f5a561707b16db413fe8fce4dcaf5c5c15b9a1433",
+              "before_center_rc": [
+                0.0,
+                31.5
+              ],
+              "after_center_rc": [
+                0.0,
+                30.5
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            }
+          ],
+          "changed_pixels": 34,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 2,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "62079bb7c182bbab9a4388b969ce0028c3062a5ee8090512880c8a0d162d2d14",
+              "shape_hash_after": "62079bb7c182bbab9a4388b969ce0028c3062a5ee8090512880c8a0d162d2d14",
+              "before_center_rc": [
+                17.5,
+                25.5
+              ],
+              "after_center_rc": [
+                17.5,
+                29.5
+              ],
+              "delta_rc": [
+                0.0,
+                4.0
+              ]
+            },
+            {
+              "color": 14,
+              "shape_hash_before": "6a91bd82209492cbedf76f3f5a561707b16db413fe8fce4dcaf5c5c15b9a1433",
+              "shape_hash_after": "5de9bbe8efe5327bb748875c0eb4a992e83f29246978b8ea1d21b4a8fc3fb03f",
+              "before_center_rc": [
+                0.0,
+                30.5
+              ],
+              "after_center_rc": [
+                0.0,
+                29.5
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "d34b139aad54fc1dc025c9a08457efbb9c51ecd7dd6f8ed38da7287192c35c2a",
+              "shape_hash_after": "a02360dd4a46358197c8b6ce7eacd6dfc15bef4452cbfb28ec70814ff19a42ca",
+              "before_center_rc": [
+                0.0,
+                62.5
+              ],
+              "after_center_rc": [
+                0.0,
+                61.5
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            }
+          ],
+          "changed_pixels": 34,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 3,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "62079bb7c182bbab9a4388b969ce0028c3062a5ee8090512880c8a0d162d2d14",
+              "shape_hash_after": "62079bb7c182bbab9a4388b969ce0028c3062a5ee8090512880c8a0d162d2d14",
+              "before_center_rc": [
+                17.5,
+                29.5
+              ],
+              "after_center_rc": [
+                17.5,
+                33.5
+              ],
+              "delta_rc": [
+                0.0,
+                4.0
+              ]
+            },
+            {
+              "color": 14,
+              "shape_hash_before": "5de9bbe8efe5327bb748875c0eb4a992e83f29246978b8ea1d21b4a8fc3fb03f",
+              "shape_hash_after": "93110b4ca469d3327b1d80c52080ea50ab1119889499607278afca53a0730229",
+              "before_center_rc": [
+                0.0,
+                29.5
+              ],
+              "after_center_rc": [
+                0.0,
+                28.5
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "a02360dd4a46358197c8b6ce7eacd6dfc15bef4452cbfb28ec70814ff19a42ca",
+              "shape_hash_after": "5296321cc724c2ffd44f049ba74e7ad8d362cd677f1342b33c476d7d6b20b296",
+              "before_center_rc": [
+                0.0,
+                61.5
+              ],
+              "after_center_rc": [
+                0.0,
+                60.5
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            }
+          ],
+          "changed_pixels": 34,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 4,
+          "action_signature": [
+            5,
+            null,
+            null
+          ],
+          "levels_completed": 1,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 14,
+              "shape_hash_before": "93110b4ca469d3327b1d80c52080ea50ab1119889499607278afca53a0730229",
+              "shape_hash_after": "fa8b87c9b756dfcc578a9d98b245b8dc647ad440a52c64f38e02a000af3f6453",
+              "before_center_rc": [
+                0.0,
+                28.5
+              ],
+              "after_center_rc": [
+                0.0,
+                27.0
+              ],
+              "delta_rc": [
+                0.0,
+                -1.5
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "4e6b280f6ec976883a43668064a03b6569e3b8d5fb0671d60dd0d9d1a5c2d6c1",
+              "shape_hash_after": "d88bb26e5fa970fb2557c384f718874c73b1c9a6322260e08270db92545fbc19",
+              "before_center_rc": [
+                5.5,
+                37.5
+              ],
+              "after_center_rc": [
+                28.26,
+                33.78
+              ],
+              "delta_rc": [
+                22.76,
+                -3.72
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "5296321cc724c2ffd44f049ba74e7ad8d362cd677f1342b33c476d7d6b20b296",
+              "shape_hash_after": "a43dd6b4ee53b1bde2b50b8a6be25e42d29504d004e0fc96466bf0d52181d7e1",
+              "before_center_rc": [
+                0.0,
+                60.5
+              ],
+              "after_center_rc": [
+                0.0,
+                59.0
+              ],
+              "delta_rc": [
+                0.0,
+                -1.5
+              ]
+            }
+          ],
+          "changed_pixels": 691,
+          "level_advance_frame_captured": true
+        }
+      ],
+      "cyrus_log_analysis": {
+        "available": true,
+        "cyrus_system2_log": "research\\system2\\clean_evaluation_2026-10-30\\20261030T061632Z\\fresh_memory\\sp80_takeover_off_ranking_off_seed0\\system2.jsonl",
+        "logged_candidate_name_count": 15,
+        "logged_hypotheses_true_at_winning_state": [
+          {
+            "name": "cleared(11)",
+            "kind": "cleared",
+            "logged_weight": 0.0,
+            "logged_status": "untested"
+          },
+          {
+            "name": "cleared(9)",
+            "kind": "cleared",
+            "logged_weight": 0.0,
+            "logged_status": "untested"
+          },
+          {
+            "name": "contact(14,4)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(4,14)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(4,6)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(6,4)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          }
+        ],
+        "proposed_goal_family_true_at_winning_state": true,
+        "verified_effects_in_clean_log": 0,
+        "verified_solution_mover_matches": [],
+        "control_learner_matched_solution_mover": false
+      }
+    },
+    {
+      "game_id": "tu93",
+      "seed": 0,
+      "solved_level_1": true,
+      "solution_length": 18,
+      "solution": [
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          3,
+          null,
+          null
+        ],
+        [
+          3,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null
+        ]
+      ],
+      "expanded_nodes": 2114,
+      "depth_reached": 17,
+      "search_stop": "solution_found",
+      "time_budget_seconds": 300.0,
+      "trace": [
+        {
+          "step": 1,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "shape_hash_after": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "before_center_rc": [
+                16.0,
+                15.88
+              ],
+              "after_center_rc": [
+                16.0,
+                21.88
+              ],
+              "delta_rc": [
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "c1622b419cec516660017f66a70d5aa82c6057a7e67b09b037354350d8fada36",
+              "shape_hash_after": "61445aecb1d3fbf8152a8cac1247359ce124c34ecf66351533c9ffddf011553d",
+              "before_center_rc": [
+                63.0,
+                31.5
+              ],
+              "after_center_rc": [
+                63.0,
+                31.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                16.0,
+                17.0
+              ],
+              "after_center_rc": [
+                16.0,
+                23.0
+              ],
+              "delta_rc": [
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                16.0,
+                22.0
+              ],
+              "after_center_rc": [
+                16.0,
+                16.0
+              ],
+              "delta_rc": [
+                0.0,
+                -6.0
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 2,
+          "action_signature": [
+            2,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "shape_hash_after": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "before_center_rc": [
+                16.0,
+                21.88
+              ],
+              "after_center_rc": [
+                21.88,
+                22.0
+              ],
+              "delta_rc": [
+                5.88,
+                0.12
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "61445aecb1d3fbf8152a8cac1247359ce124c34ecf66351533c9ffddf011553d",
+              "shape_hash_after": "814396e70fa7720b31f9880dea5a21741dd1512bd1057468098a2ef3a3289386",
+              "before_center_rc": [
+                63.0,
+                31.0
+              ],
+              "after_center_rc": [
+                63.0,
+                30.0
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                16.0,
+                23.0
+              ],
+              "after_center_rc": [
+                23.0,
+                22.0
+              ],
+              "delta_rc": [
+                7.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                22.0,
+                22.0
+              ],
+              "after_center_rc": [
+                16.0,
+                22.0
+              ],
+              "delta_rc": [
+                -6.0,
+                0.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "3a87b0040472b5fcba5e3e2fedc102e32f0e594c897a176214c1b131ea88bfa3",
+              "before_center_rc": [
+                63.0,
+                63.0
+              ],
+              "after_center_rc": [
+                63.0,
+                62.0
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            }
+          ],
+          "changed_pixels": 20,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 3,
+          "action_signature": [
+            2,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "shape_hash_after": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "before_center_rc": [
+                21.88,
+                22.0
+              ],
+              "after_center_rc": [
+                27.88,
+                22.0
+              ],
+              "delta_rc": [
+                6.0,
+                0.0
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "814396e70fa7720b31f9880dea5a21741dd1512bd1057468098a2ef3a3289386",
+              "shape_hash_after": "5de9bbe8efe5327bb748875c0eb4a992e83f29246978b8ea1d21b4a8fc3fb03f",
+              "before_center_rc": [
+                63.0,
+                30.0
+              ],
+              "after_center_rc": [
+                63.0,
+                29.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                23.0,
+                22.0
+              ],
+              "after_center_rc": [
+                29.0,
+                22.0
+              ],
+              "delta_rc": [
+                6.0,
+                0.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                28.0,
+                22.0
+              ],
+              "after_center_rc": [
+                22.0,
+                22.0
+              ],
+              "delta_rc": [
+                -6.0,
+                0.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "3a87b0040472b5fcba5e3e2fedc102e32f0e594c897a176214c1b131ea88bfa3",
+              "shape_hash_after": "a02360dd4a46358197c8b6ce7eacd6dfc15bef4452cbfb28ec70814ff19a42ca",
+              "before_center_rc": [
+                63.0,
+                62.0
+              ],
+              "after_center_rc": [
+                63.0,
+                61.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 4,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "shape_hash_after": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "before_center_rc": [
+                27.88,
+                22.0
+              ],
+              "after_center_rc": [
+                28.0,
+                27.88
+              ],
+              "delta_rc": [
+                0.12,
+                5.88
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "5de9bbe8efe5327bb748875c0eb4a992e83f29246978b8ea1d21b4a8fc3fb03f",
+              "shape_hash_after": "19a86cfb17bb14e2d7d8d9b7a912bfb799514907991d762de49a6a0ed4f61fdc",
+              "before_center_rc": [
+                63.0,
+                29.5
+              ],
+              "after_center_rc": [
+                63.0,
+                29.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                29.0,
+                22.0
+              ],
+              "after_center_rc": [
+                28.0,
+                29.0
+              ],
+              "delta_rc": [
+                -1.0,
+                7.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                28.0,
+                28.0
+              ],
+              "after_center_rc": [
+                28.0,
+                22.0
+              ],
+              "delta_rc": [
+                0.0,
+                -6.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "a02360dd4a46358197c8b6ce7eacd6dfc15bef4452cbfb28ec70814ff19a42ca",
+              "shape_hash_after": "98534b02aac2055cc770d284c4a78d620697dfea963a1c130973f2f305326a68",
+              "before_center_rc": [
+                63.0,
+                61.5
+              ],
+              "after_center_rc": [
+                63.0,
+                61.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 5,
+          "action_signature": [
+            1,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "shape_hash_after": "23e3be17b498f7fba467d084268c28b085d109a6ab230c7c2a633bb03410529a",
+              "before_center_rc": [
+                28.0,
+                27.88
+              ],
+              "after_center_rc": [
+                22.12,
+                28.0
+              ],
+              "delta_rc": [
+                -5.88,
+                0.12
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "19a86cfb17bb14e2d7d8d9b7a912bfb799514907991d762de49a6a0ed4f61fdc",
+              "shape_hash_after": "93110b4ca469d3327b1d80c52080ea50ab1119889499607278afca53a0730229",
+              "before_center_rc": [
+                63.0,
+                29.0
+              ],
+              "after_center_rc": [
+                63.0,
+                28.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                28.0,
+                29.0
+              ],
+              "after_center_rc": [
+                21.0,
+                28.0
+              ],
+              "delta_rc": [
+                -7.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                22.0,
+                28.0
+              ],
+              "after_center_rc": [
+                22.0,
+                34.0
+              ],
+              "delta_rc": [
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                22.0,
+                34.0
+              ],
+              "after_center_rc": [
+                22.0,
+                40.0
+              ],
+              "delta_rc": [
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                22.0,
+                40.0
+              ],
+              "after_center_rc": [
+                22.0,
+                46.0
+              ],
+              "delta_rc": [
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                22.0,
+                46.0
+              ],
+              "after_center_rc": [
+                28.0,
+                46.0
+              ],
+              "delta_rc": [
+                6.0,
+                0.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                28.0,
+                46.0
+              ],
+              "after_center_rc": [
+                34.0,
+                46.0
+              ],
+              "delta_rc": [
+                6.0,
+                0.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                34.0,
+                46.0
+              ],
+              "after_center_rc": [
+                40.0,
+                46.0
+              ],
+              "delta_rc": [
+                6.0,
+                0.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                40.0,
+                46.0
+              ],
+              "after_center_rc": [
+                46.0,
+                40.0
+              ],
+              "delta_rc": [
+                6.0,
+                -6.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                46.0,
+                40.0
+              ],
+              "after_center_rc": [
+                28.0,
+                28.0
+              ],
+              "delta_rc": [
+                -18.0,
+                -12.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "98534b02aac2055cc770d284c4a78d620697dfea963a1c130973f2f305326a68",
+              "shape_hash_after": "5296321cc724c2ffd44f049ba74e7ad8d362cd677f1342b33c476d7d6b20b296",
+              "before_center_rc": [
+                63.0,
+                61.0
+              ],
+              "after_center_rc": [
+                63.0,
+                60.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 6,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "23e3be17b498f7fba467d084268c28b085d109a6ab230c7c2a633bb03410529a",
+              "shape_hash_after": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "before_center_rc": [
+                22.12,
+                28.0
+              ],
+              "after_center_rc": [
+                22.0,
+                33.88
+              ],
+              "delta_rc": [
+                -0.12,
+                5.88
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "93110b4ca469d3327b1d80c52080ea50ab1119889499607278afca53a0730229",
+              "shape_hash_after": "7a4f825683005937383d8b15f45d94e755e0a8f7b3485f930c509009de79a054",
+              "before_center_rc": [
+                63.0,
+                28.5
+              ],
+              "after_center_rc": [
+                63.0,
+                27.5
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                21.0,
+                28.0
+              ],
+              "after_center_rc": [
+                22.0,
+                35.0
+              ],
+              "delta_rc": [
+                1.0,
+                7.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                22.0,
+                34.0
+              ],
+              "after_center_rc": [
+                22.0,
+                28.0
+              ],
+              "delta_rc": [
+                0.0,
+                -6.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "5296321cc724c2ffd44f049ba74e7ad8d362cd677f1342b33c476d7d6b20b296",
+              "shape_hash_after": "9c50f12bd9bf1f0b4412d0c54243dda0953cc20c45f7e71a53e53f41da5355bf",
+              "before_center_rc": [
+                63.0,
+                60.5
+              ],
+              "after_center_rc": [
+                63.0,
+                59.5
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            }
+          ],
+          "changed_pixels": 20,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 7,
+          "action_signature": [
+            2,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "shape_hash_after": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "before_center_rc": [
+                22.0,
+                33.88
+              ],
+              "after_center_rc": [
+                27.88,
+                34.0
+              ],
+              "delta_rc": [
+                5.88,
+                0.12
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "7a4f825683005937383d8b15f45d94e755e0a8f7b3485f930c509009de79a054",
+              "shape_hash_after": "fa8b87c9b756dfcc578a9d98b245b8dc647ad440a52c64f38e02a000af3f6453",
+              "before_center_rc": [
+                63.0,
+                27.5
+              ],
+              "after_center_rc": [
+                63.0,
+                27.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                22.0,
+                35.0
+              ],
+              "after_center_rc": [
+                29.0,
+                34.0
+              ],
+              "delta_rc": [
+                7.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                28.0,
+                34.0
+              ],
+              "after_center_rc": [
+                22.0,
+                34.0
+              ],
+              "delta_rc": [
+                -6.0,
+                0.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "9c50f12bd9bf1f0b4412d0c54243dda0953cc20c45f7e71a53e53f41da5355bf",
+              "shape_hash_after": "a43dd6b4ee53b1bde2b50b8a6be25e42d29504d004e0fc96466bf0d52181d7e1",
+              "before_center_rc": [
+                63.0,
+                59.5
+              ],
+              "after_center_rc": [
+                63.0,
+                59.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 8,
+          "action_signature": [
+            2,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "shape_hash_after": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "before_center_rc": [
+                27.88,
+                34.0
+              ],
+              "after_center_rc": [
+                33.88,
+                34.0
+              ],
+              "delta_rc": [
+                6.0,
+                0.0
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "fa8b87c9b756dfcc578a9d98b245b8dc647ad440a52c64f38e02a000af3f6453",
+              "shape_hash_after": "937fbbabdf0d11a89cbc3a0fa53ec230ace7d93fa37e6017ce15a3b4a85e09df",
+              "before_center_rc": [
+                63.0,
+                27.0
+              ],
+              "after_center_rc": [
+                63.0,
+                26.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                29.0,
+                34.0
+              ],
+              "after_center_rc": [
+                35.0,
+                34.0
+              ],
+              "delta_rc": [
+                6.0,
+                0.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                34.0,
+                34.0
+              ],
+              "after_center_rc": [
+                28.0,
+                34.0
+              ],
+              "delta_rc": [
+                -6.0,
+                0.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "a43dd6b4ee53b1bde2b50b8a6be25e42d29504d004e0fc96466bf0d52181d7e1",
+              "shape_hash_after": "72124aba6bbea7d351e8cd4d481d7039dd09d0e8e90808f184129239e0c81295",
+              "before_center_rc": [
+                63.0,
+                59.0
+              ],
+              "after_center_rc": [
+                63.0,
+                58.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 9,
+          "action_signature": [
+            3,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "shape_hash_after": "8e481465f2e592ce0a9c9a2d742cfd8c0bed808374ede145ec0476aadaa75ba7",
+              "before_center_rc": [
+                33.88,
+                34.0
+              ],
+              "after_center_rc": [
+                34.0,
+                28.12
+              ],
+              "delta_rc": [
+                0.12,
+                -5.88
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "937fbbabdf0d11a89cbc3a0fa53ec230ace7d93fa37e6017ce15a3b4a85e09df",
+              "shape_hash_after": "32263b9413fde394a809d574794f7f0993b38669cdeb8cf0d6ce47e8a0210895",
+              "before_center_rc": [
+                63.0,
+                26.5
+              ],
+              "after_center_rc": [
+                63.0,
+                25.5
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                35.0,
+                34.0
+              ],
+              "after_center_rc": [
+                34.0,
+                27.0
+              ],
+              "delta_rc": [
+                -1.0,
+                -7.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "72124aba6bbea7d351e8cd4d481d7039dd09d0e8e90808f184129239e0c81295",
+              "shape_hash_after": "b47252b0de1c0006a07a8eb2461284a79dd81d862ba3d053b2064133ed0e3965",
+              "before_center_rc": [
+                63.0,
+                58.5
+              ],
+              "after_center_rc": [
+                63.0,
+                57.5
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                34.0,
+                28.0
+              ],
+              "after_center_rc": [
+                34.0,
+                34.0
+              ],
+              "delta_rc": [
+                0.0,
+                6.0
+              ]
+            }
+          ],
+          "changed_pixels": 20,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 10,
+          "action_signature": [
+            3,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "8e481465f2e592ce0a9c9a2d742cfd8c0bed808374ede145ec0476aadaa75ba7",
+              "shape_hash_after": "8e481465f2e592ce0a9c9a2d742cfd8c0bed808374ede145ec0476aadaa75ba7",
+              "before_center_rc": [
+                34.0,
+                28.12
+              ],
+              "after_center_rc": [
+                34.0,
+                22.12
+              ],
+              "delta_rc": [
+                0.0,
+                -6.0
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "32263b9413fde394a809d574794f7f0993b38669cdeb8cf0d6ce47e8a0210895",
+              "shape_hash_after": "08a1c448b4301bff5f8c00130a48ad4616019d76097103459db071d4d8acd51e",
+              "before_center_rc": [
+                63.0,
+                25.5
+              ],
+              "after_center_rc": [
+                63.0,
+                25.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                34.0,
+                27.0
+              ],
+              "after_center_rc": [
+                34.0,
+                21.0
+              ],
+              "delta_rc": [
+                0.0,
+                -6.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "b47252b0de1c0006a07a8eb2461284a79dd81d862ba3d053b2064133ed0e3965",
+              "shape_hash_after": "c211ed743d0e10c0522f5867790faa7d975621bd68e5762e7892dfbf7a3d6f03",
+              "before_center_rc": [
+                63.0,
+                57.5
+              ],
+              "after_center_rc": [
+                63.0,
+                57.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                34.0,
+                22.0
+              ],
+              "after_center_rc": [
+                34.0,
+                28.0
+              ],
+              "delta_rc": [
+                0.0,
+                6.0
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 11,
+          "action_signature": [
+            2,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "8e481465f2e592ce0a9c9a2d742cfd8c0bed808374ede145ec0476aadaa75ba7",
+              "shape_hash_after": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "before_center_rc": [
+                34.0,
+                22.12
+              ],
+              "after_center_rc": [
+                39.88,
+                22.0
+              ],
+              "delta_rc": [
+                5.88,
+                -0.12
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "08a1c448b4301bff5f8c00130a48ad4616019d76097103459db071d4d8acd51e",
+              "shape_hash_after": "ba5f211481bee358014be33a8cd383fc249f9204109d84d115865d1440ccb9e4",
+              "before_center_rc": [
+                63.0,
+                25.0
+              ],
+              "after_center_rc": [
+                63.0,
+                24.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                34.0,
+                21.0
+              ],
+              "after_center_rc": [
+                41.0,
+                22.0
+              ],
+              "delta_rc": [
+                7.0,
+                1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "c211ed743d0e10c0522f5867790faa7d975621bd68e5762e7892dfbf7a3d6f03",
+              "shape_hash_after": "4619a19d1b865465002c419ad8a8ccff3cf0f14b9b39a038e3cee1b42b7af0fd",
+              "before_center_rc": [
+                63.0,
+                57.0
+              ],
+              "after_center_rc": [
+                63.0,
+                56.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                40.0,
+                22.0
+              ],
+              "after_center_rc": [
+                34.0,
+                22.0
+              ],
+              "delta_rc": [
+                -6.0,
+                0.0
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 12,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "shape_hash_after": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "before_center_rc": [
+                39.88,
+                22.0
+              ],
+              "after_center_rc": [
+                40.0,
+                27.88
+              ],
+              "delta_rc": [
+                0.12,
+                5.88
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "ba5f211481bee358014be33a8cd383fc249f9204109d84d115865d1440ccb9e4",
+              "shape_hash_after": "f6be93e3aacb72b7a25f36a41f9efee7f3626dc6c76562d5cadba5e4b7bfec61",
+              "before_center_rc": [
+                63.0,
+                24.5
+              ],
+              "after_center_rc": [
+                63.0,
+                24.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                41.0,
+                22.0
+              ],
+              "after_center_rc": [
+                40.0,
+                29.0
+              ],
+              "delta_rc": [
+                -1.0,
+                7.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "4619a19d1b865465002c419ad8a8ccff3cf0f14b9b39a038e3cee1b42b7af0fd",
+              "shape_hash_after": "9f27682d001106135596169c0d017958da5b8377f12c0bcb85352b27b09b88b5",
+              "before_center_rc": [
+                63.0,
+                56.5
+              ],
+              "after_center_rc": [
+                63.0,
+                56.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                40.0,
+                28.0
+              ],
+              "after_center_rc": [
+                40.0,
+                22.0
+              ],
+              "delta_rc": [
+                0.0,
+                -6.0
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 13,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "shape_hash_after": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "before_center_rc": [
+                40.0,
+                27.88
+              ],
+              "after_center_rc": [
+                40.0,
+                33.88
+              ],
+              "delta_rc": [
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "f6be93e3aacb72b7a25f36a41f9efee7f3626dc6c76562d5cadba5e4b7bfec61",
+              "shape_hash_after": "c535a35661ee2fbee720b53cd12a61b5f06c056523aa2548e825554e2711b4f5",
+              "before_center_rc": [
+                63.0,
+                24.0
+              ],
+              "after_center_rc": [
+                63.0,
+                23.0
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                40.0,
+                29.0
+              ],
+              "after_center_rc": [
+                40.0,
+                35.0
+              ],
+              "delta_rc": [
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "9f27682d001106135596169c0d017958da5b8377f12c0bcb85352b27b09b88b5",
+              "shape_hash_after": "88489b66e663646d80ea50075ada272439008962068e2bd5752ffd6cca165cbe",
+              "before_center_rc": [
+                63.0,
+                56.0
+              ],
+              "after_center_rc": [
+                63.0,
+                55.0
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                40.0,
+                34.0
+              ],
+              "after_center_rc": [
+                40.0,
+                28.0
+              ],
+              "delta_rc": [
+                0.0,
+                -6.0
+              ]
+            }
+          ],
+          "changed_pixels": 20,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 14,
+          "action_signature": [
+            2,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "shape_hash_after": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "before_center_rc": [
+                40.0,
+                33.88
+              ],
+              "after_center_rc": [
+                45.88,
+                34.0
+              ],
+              "delta_rc": [
+                5.88,
+                0.12
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "c535a35661ee2fbee720b53cd12a61b5f06c056523aa2548e825554e2711b4f5",
+              "shape_hash_after": "3f99619d5bd4c1a56129a46536fd8b087bac27e369ecb7326f04aa16c526182d",
+              "before_center_rc": [
+                63.0,
+                23.0
+              ],
+              "after_center_rc": [
+                63.0,
+                22.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                40.0,
+                35.0
+              ],
+              "after_center_rc": [
+                47.0,
+                34.0
+              ],
+              "delta_rc": [
+                7.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "88489b66e663646d80ea50075ada272439008962068e2bd5752ffd6cca165cbe",
+              "shape_hash_after": "83450a893f37bbb9d1cf34c47296b2e3bf38d96c9c08a4bb9870f1710e81e2b5",
+              "before_center_rc": [
+                63.0,
+                55.0
+              ],
+              "after_center_rc": [
+                63.0,
+                54.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                46.0,
+                34.0
+              ],
+              "after_center_rc": [
+                40.0,
+                34.0
+              ],
+              "delta_rc": [
+                -6.0,
+                0.0
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 15,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "shape_hash_after": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "before_center_rc": [
+                45.88,
+                34.0
+              ],
+              "after_center_rc": [
+                46.0,
+                39.88
+              ],
+              "delta_rc": [
+                0.12,
+                5.88
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "3f99619d5bd4c1a56129a46536fd8b087bac27e369ecb7326f04aa16c526182d",
+              "shape_hash_after": "dfe03ffb47ce32854d7c0daca0c1c4d0270d86f2a06108e518a9608d989d8fab",
+              "before_center_rc": [
+                63.0,
+                22.5
+              ],
+              "after_center_rc": [
+                63.0,
+                22.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                47.0,
+                34.0
+              ],
+              "after_center_rc": [
+                46.0,
+                41.0
+              ],
+              "delta_rc": [
+                -1.0,
+                7.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "83450a893f37bbb9d1cf34c47296b2e3bf38d96c9c08a4bb9870f1710e81e2b5",
+              "shape_hash_after": "43bcbd7d65d2ccd8a948fc2ff23b2ea0cfb2440261a6d2dd10808fb2a2093588",
+              "before_center_rc": [
+                63.0,
+                54.5
+              ],
+              "after_center_rc": [
+                63.0,
+                54.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                46.0,
+                40.0
+              ],
+              "after_center_rc": [
+                46.0,
+                34.0
+              ],
+              "delta_rc": [
+                0.0,
+                -6.0
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 16,
+          "action_signature": [
+            1,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "shape_hash_after": "23e3be17b498f7fba467d084268c28b085d109a6ab230c7c2a633bb03410529a",
+              "before_center_rc": [
+                46.0,
+                39.88
+              ],
+              "after_center_rc": [
+                40.12,
+                40.0
+              ],
+              "delta_rc": [
+                -5.88,
+                0.12
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "dfe03ffb47ce32854d7c0daca0c1c4d0270d86f2a06108e518a9608d989d8fab",
+              "shape_hash_after": "131833635a139e1176fde7b3257f222b949e53e5d31404ae2f5480362b9d01ed",
+              "before_center_rc": [
+                63.0,
+                22.0
+              ],
+              "after_center_rc": [
+                63.0,
+                21.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                46.0,
+                41.0
+              ],
+              "after_center_rc": [
+                39.0,
+                40.0
+              ],
+              "delta_rc": [
+                -7.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "43bcbd7d65d2ccd8a948fc2ff23b2ea0cfb2440261a6d2dd10808fb2a2093588",
+              "shape_hash_after": "74c161cfd1e01dadf0c7aa7cbc4c86ad9a9caf792342528f77179beb2e155eb6",
+              "before_center_rc": [
+                63.0,
+                54.0
+              ],
+              "after_center_rc": [
+                63.0,
+                53.5
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                40.0,
+                40.0
+              ],
+              "after_center_rc": [
+                40.0,
+                46.0
+              ],
+              "delta_rc": [
+                0.0,
+                6.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                40.0,
+                46.0
+              ],
+              "after_center_rc": [
+                46.0,
+                40.0
+              ],
+              "delta_rc": [
+                6.0,
+                -6.0
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 17,
+          "action_signature": [
+            4,
+            null,
+            null
+          ],
+          "levels_completed": 0,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 9,
+              "shape_hash_before": "23e3be17b498f7fba467d084268c28b085d109a6ab230c7c2a633bb03410529a",
+              "shape_hash_after": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "before_center_rc": [
+                40.12,
+                40.0
+              ],
+              "after_center_rc": [
+                40.0,
+                45.88
+              ],
+              "delta_rc": [
+                -0.12,
+                5.88
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "131833635a139e1176fde7b3257f222b949e53e5d31404ae2f5480362b9d01ed",
+              "shape_hash_after": "532dfbf4c453a6ef9d5c4ae618aaf0c9cec73daec8f41213acd76ba60f0de7be",
+              "before_center_rc": [
+                63.0,
+                21.5
+              ],
+              "after_center_rc": [
+                63.0,
+                20.5
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                39.0,
+                40.0
+              ],
+              "after_center_rc": [
+                40.0,
+                47.0
+              ],
+              "delta_rc": [
+                1.0,
+                7.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "74c161cfd1e01dadf0c7aa7cbc4c86ad9a9caf792342528f77179beb2e155eb6",
+              "shape_hash_after": "6452755a59dc9874256e8dd98f32d378ff4c9bf1163582436b28804583e00dd0",
+              "before_center_rc": [
+                63.0,
+                53.5
+              ],
+              "after_center_rc": [
+                63.0,
+                52.5
+              ],
+              "delta_rc": [
+                0.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                40.0,
+                46.0
+              ],
+              "after_center_rc": [
+                40.0,
+                40.0
+              ],
+              "delta_rc": [
+                0.0,
+                -6.0
+              ]
+            }
+          ],
+          "changed_pixels": 20,
+          "level_advance_frame_captured": false
+        },
+        {
+          "step": 18,
+          "action_signature": [
+            2,
+            null,
+            null
+          ],
+          "levels_completed": 1,
+          "state": "NOT_FINISHED",
+          "moved_objects": [
+            {
+              "color": 14,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                46.0,
+                46.0
+              ],
+              "after_center_rc": [
+                43.0,
+                46.0
+              ],
+              "delta_rc": [
+                -3.0,
+                0.0
+              ]
+            },
+            {
+              "color": 9,
+              "shape_hash_before": "64c4f38ad31eb03c4ea2c5130a58c804635150a32dfca79742921e104622f2a7",
+              "shape_hash_after": "fcb617efa5e8f75a8d358192c51de5622ce6d77f2c59769642a67dbc180c1a5f",
+              "before_center_rc": [
+                40.0,
+                45.88
+              ],
+              "after_center_rc": [
+                45.88,
+                46.0
+              ],
+              "delta_rc": [
+                5.88,
+                0.12
+              ]
+            },
+            {
+              "color": 6,
+              "shape_hash_before": "532dfbf4c453a6ef9d5c4ae618aaf0c9cec73daec8f41213acd76ba60f0de7be",
+              "shape_hash_after": "64d1298c19732990acce588360264554dd1330e48197cac979967790eed344e0",
+              "before_center_rc": [
+                63.0,
+                20.5
+              ],
+              "after_center_rc": [
+                63.0,
+                20.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            },
+            {
+              "color": 2,
+              "shape_hash_before": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "shape_hash_after": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+              "before_center_rc": [
+                43.0,
+                46.0
+              ],
+              "after_center_rc": [
+                40.0,
+                46.0
+              ],
+              "delta_rc": [
+                -3.0,
+                0.0
+              ]
+            },
+            {
+              "color": 4,
+              "shape_hash_before": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "shape_hash_after": "299b55e838725f5a7fc70e1cdeb4b9bb470abebedb4c94ddb8eb745ce27afb67",
+              "before_center_rc": [
+                40.0,
+                47.0
+              ],
+              "after_center_rc": [
+                47.0,
+                46.0
+              ],
+              "delta_rc": [
+                7.0,
+                -1.0
+              ]
+            },
+            {
+              "color": 0,
+              "shape_hash_before": "6452755a59dc9874256e8dd98f32d378ff4c9bf1163582436b28804583e00dd0",
+              "shape_hash_after": "f1851c5a2bb7b74246f0139d7532445b3543ff1d7e7e160517e6d7a85dd1bd99",
+              "before_center_rc": [
+                63.0,
+                52.5
+              ],
+              "after_center_rc": [
+                63.0,
+                52.0
+              ],
+              "delta_rc": [
+                0.0,
+                -0.5
+              ]
+            }
+          ],
+          "changed_pixels": 19,
+          "level_advance_frame_captured": true
+        }
+      ],
+      "cyrus_log_analysis": {
+        "available": true,
+        "cyrus_system2_log": "research\\system2\\clean_evaluation_2026-10-30\\20261030T061632Z\\fresh_memory\\tu93_takeover_off_ranking_off_seed0\\system2.jsonl",
+        "logged_candidate_name_count": 14,
+        "logged_hypotheses_true_at_winning_state": [
+          {
+            "name": "contact(0,2)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(0,6)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(2,0)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(2,9)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(4,9)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(6,0)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(9,2)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "contact(9,4)",
+            "kind": "contact",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "relation('aligned_column', (1, 64, 4, 2), (33, 33, 2, 3))",
+            "kind": "relation",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          },
+          {
+            "name": "relation('near', (1, 64, 4, 2), (33, 33, 2, 3))",
+            "kind": "relation",
+            "logged_weight": 0.0,
+            "logged_status": "observed_unconfirmed"
+          }
+        ],
+        "proposed_goal_family_true_at_winning_state": true,
+        "verified_effects_in_clean_log": 77,
+        "verified_solution_mover_matches": [
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 5,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 6,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 7,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 8,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 9,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 10,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 11,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 1,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              6,
+              0
+            ],
+            "model_trials": 12,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          },
+          {
+            "action_id": 2,
+            "shape_hash": "324fd663c2e23e8ef8e31b6b2ea2354395a435b8dd5baaf13fc9848441661f63",
+            "vector_rc": [
+              -6,
+              0
+            ],
+            "model_trials": 13,
+            "model_prequential_accuracy": 1.0
+          }
+        ],
+        "control_learner_matched_solution_mover": true
+      }
+    }
+  ]
+}

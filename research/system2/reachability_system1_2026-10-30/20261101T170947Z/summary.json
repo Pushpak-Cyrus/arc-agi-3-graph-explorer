@@ -1,0 +1,123 @@
+{
+  "created_utc": "2026-11-01T17:48:28.711993+00:00",
+  "seed": 0,
+  "budgets": [
+    5000
+  ],
+  "games": [
+    "cd82",
+    "sp80",
+    "tu93"
+  ],
+  "development_games": [
+    "ar25",
+    "cn04",
+    "dc22",
+    "ls20",
+    "re86"
+  ],
+  "headline_metric": "environment-confirmed levels_completed and scorecard_score",
+  "resets_count_toward_scorecard_actions": true,
+  "system2_learning_observers_disabled": true,
+  "results": [
+    {
+      "game_id": "cd82",
+      "split": "held_out",
+      "seed": 0,
+      "budget": 5000,
+      "system2_takeover": false,
+      "learned_ranking": false,
+      "relational_planner": false,
+      "levels_completed": 0,
+      "first_level_action": null,
+      "scorecard_score": 0.0,
+      "actions_including_resets": 5000,
+      "resets": 49,
+      "final_state": "NOT_FINISHED",
+      "end_reason": "action_cap",
+      "exception": null,
+      "trace_path": null,
+      "memory_dir": "research\\system2\\reachability_system1_2026-10-30\\20261101T170947Z\\fresh_memory\\cd82_system1_seed0_cap5000",
+      "environment_baseline_actions": [
+        55,
+        8,
+        41,
+        21,
+        23,
+        23
+      ],
+      "runtime_seconds": 153.5779999999795,
+      "unique_states": 1115,
+      "state_action_pairs_tried": 4951,
+      "no_op_action_signatures": 61,
+      "frontier_root_hash": "4ddebf4a8d6e901d947f4be3e23ff8fe"
+    },
+    {
+      "game_id": "sp80",
+      "split": "held_out",
+      "seed": 0,
+      "budget": 5000,
+      "system2_takeover": false,
+      "learned_ranking": false,
+      "relational_planner": false,
+      "levels_completed": 0,
+      "first_level_action": null,
+      "scorecard_score": 0.0,
+      "actions_including_resets": 5000,
+      "resets": 161,
+      "final_state": "NOT_FINISHED",
+      "end_reason": "action_cap",
+      "exception": null,
+      "trace_path": null,
+      "memory_dir": "research\\system2\\reachability_system1_2026-10-30\\20261101T170947Z\\fresh_memory\\sp80_system1_seed0_cap5000",
+      "environment_baseline_actions": [
+        39,
+        58,
+        25,
+        148,
+        96,
+        152
+      ],
+      "runtime_seconds": 138.3279999999795,
+      "unique_states": 424,
+      "state_action_pairs_tried": 4839,
+      "no_op_action_signatures": 0,
+      "frontier_root_hash": "e775c895cf2e1626091debb30649e3d3"
+    },
+    {
+      "game_id": "tu93",
+      "split": "held_out",
+      "seed": 0,
+      "budget": 5000,
+      "system2_takeover": false,
+      "learned_ranking": false,
+      "relational_planner": false,
+      "levels_completed": 2,
+      "first_level_action": 3050,
+      "scorecard_score": 0.003959338733581962,
+      "actions_including_resets": 5000,
+      "resets": 130,
+      "final_state": "NOT_FINISHED",
+      "end_reason": "action_cap",
+      "exception": null,
+      "trace_path": "research\\system2\\reachability_system1_2026-10-30\\20261101T170947Z\\fresh_memory\\tu93_system1_seed0_cap5000\\winning_trace.jsonl",
+      "memory_dir": "research\\system2\\reachability_system1_2026-10-30\\20261101T170947Z\\fresh_memory\\tu93_system1_seed0_cap5000",
+      "environment_baseline_actions": [
+        19,
+        16,
+        34,
+        42,
+        123,
+        80,
+        14,
+        23,
+        111
+      ],
+      "runtime_seconds": 2028.375,
+      "unique_states": 1958,
+      "state_action_pairs_tried": 4870,
+      "no_op_action_signatures": 0,
+      "frontier_root_hash": "36af9ab43d573e5354d68146dfabf2a8"
+    }
+  ]
+}
