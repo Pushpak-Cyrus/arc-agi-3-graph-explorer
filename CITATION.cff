@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or its evidence archive, please cite it as below."
+title: "CYRUS: graph-based exploration agent for ARC-AGI-3 (code and evaluation tooling)"
+type: software
+authors:
+  - family-names: "Kumar"
+    given-names: "Pushpak"
+    orcid: "https://orcid.org/0009-0004-3637-6760"
+repository-code: "https://github.com/Pushpak-Cyrus/arc-agi-3-graph-explorer"
+version: "cyrus-final-2026-12-07"
+date-released: "2026-12-14"
+keywords:
+  - ARC-AGI-3
+  - graph exploration
+  - negative results
+  - evaluation
+  - reproducibility
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24982382"
+    description: "Zenodo archive of raw run folders, diagnostics and recovered artifacts"
+preferred-citation:
+  type: article
+  title: "Graph-Based Exploration on ARC-AGI-3: Search-Order Ablations and Evaluation Pitfalls"
+  authors:
+    - family-names: "Kumar"
+      given-names: "Pushpak"
+      orcid: "https://orcid.org/0009-0004-3637-6760"
+  year: 2026
+  notes: "Preprint in preparation."
